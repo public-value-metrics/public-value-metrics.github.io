@@ -69,6 +69,10 @@ export const HERO = {
   "tagline": "Matemáticas, ejemplos y razonamiento del valor público para ingenieros de software.",
   "translations": "Traducciones: "
  },
+ "es-mx": {
+  "tagline": "Matemáticas, ejemplos y razonamiento del valor público para ingenieros de software.",
+  "translations": "Traducciones: "
+ },
  "et-001": {
   "tagline": "Avaliku väärtuse matemaatika, näited ja arutlused tarkvarainseneridele.",
   "translations": "Tõlked: "
@@ -86,6 +90,10 @@ export const HERO = {
   "translations": "Käännökset: "
  },
  "fr-001": {
+  "tagline": "Mathématiques, exemples et raisonnement de la valeur publique pour les ingénieurs logiciels.",
+  "translations": "Traductions: "
+ },
+ "fr-ca": {
   "tagline": "Mathématiques, exemples et raisonnement de la valeur publique pour les ingénieurs logiciels.",
   "translations": "Traductions: "
  },
@@ -158,6 +166,10 @@ export const HERO = {
   "translations": "Tłumaczenia: "
  },
  "pt-001": {
+  "tagline": "Matemática, exemplos e raciocínio sobre valor público para engenheiros de software.",
+  "translations": "Traduções: "
+ },
+ "pt-br": {
   "tagline": "Matemática, exemplos e raciocínio sobre valor público para engenheiros de software.",
   "translations": "Traduções: "
  },
@@ -251,22 +263,24 @@ export const ENDONYMS = {
  "bn-bd": "বাংলা (বাংলাদেশ)",
  "cs-001": "Čeština",
  "cy-001": "Cymraeg",
- "cy-gb": "Cymraeg (Y Deyrnas Unedig)",
+ "cy-gb": "Cymraeg (Prydain Fawr)",
  "da-001": "Dansk",
  "de-001": "Deutsch",
  "de-de": "Deutsch (Deutschland)",
  "el-001": "Ελληνικά",
  "en-001": "English",
- "en-gb": "English (United Kingdom)",
- "en-gb-oxendict": "English (United Kingdom, Oxford spelling)",
+ "en-gb": "English (Great Britain)",
+ "en-gb-oxendict": "English (Great Britain, Oxford spelling)",
  "en-us": "English (United States)",
  "es-001": "Español",
  "es-es": "Español (España)",
+ "es-mx": "Español (México)",
  "et-001": "Eesti",
  "et-et": "Eesti (Eesti)",
  "fi-001": "Suomi",
  "fi-fi": "Suomi (Suomi)",
  "fr-001": "Français",
+ "fr-ca": "Français (Canada)",
  "fr-fr": "Français (France)",
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
@@ -285,6 +299,7 @@ export const ENDONYMS = {
  "nl-nl": "Nederlands (Nederland)",
  "pl-001": "Polski",
  "pt-001": "Português",
+ "pt-br": "Português (Brasil)",
  "pt-pt": "Português (Portugal)",
  "ro-001": "Română",
  "ru-001": "Русский",
