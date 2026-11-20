@@ -94,7 +94,7 @@ New here? Start with [public value](locales/en-gb-oxendict/topics/public-value/)
 
 ## Locales
 
-This book is maintained in fifty-six locales, tracked across directories with a [`.locale-peer-id`](https://github.com/SixArm/locale-help) file so translations of the same topic can be found regardless of slug spelling. The English locales (`en-gb-oxendict`, `en-gb`, `en-001`, `en-us`) use the `topics/` directory and English slugs; every other locale translates the `topics/` directory name and each topic's slug into its own language and script (for example `locales/cs-001/témata/veřejná-hodnota/`):
+This book is maintained in sixty-seven locales, tracked across directories with a [`.locale-peer-id`](https://github.com/SixArm/locale-help) file so translations of the same topic can be found regardless of slug spelling. The English locales (`en-gb-oxendict`, `en-gb`, `en-001`, `en-us`) use the `topics/` directory and English slugs; every other locale translates the `topics/` directory name and each topic's slug into its own language and script (for example `locales/cs-001/témata/veřejná-hodnota/`):
 
 - `en-gb-oxendict` — English (Great Britain, Oxford spelling) — the canonical locale this README links into
 - `en-001` — English (World)
@@ -118,6 +118,7 @@ This book is maintained in fifty-six locales, tracked across directories with a 
 - `ja-jp` — 日本語 (Japan)
 - `ja-001` — 日本語 (World) — content-identical to `ja-jp`; this book has no Japan-specific subject matter
 - `ar-eg` — العربية (Egypt) — content-identical to `ar-001`; this book has no Egypt-specific subject matter
+- `ar-dz`, `ru-by`, `bn-in`, `id-my` — regional adaptations of `ar-001`, `ru-001`, `bn-001`, `id-001` (vocabulary only; same peer ids; AI-assisted, pending native review; `ru-by` has no differences yet)
 - `bn-bd` — বাংলা (Bangladesh) — content-identical to `bn-001`
 - `hi-in` — हिन्दी (India) — content-identical to `hi-001`
 - `es-es` — Español (Spain) — content-identical to `es-001`

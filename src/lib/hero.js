@@ -9,11 +9,19 @@ export const HERO = {
   "tagline": "رياضيات القيمة العامة وأمثلتها ومنطقها لمهندسي البرمجيات.",
   "translations": "الترجمات: "
  },
+ "ar-dz": {
+  "tagline": "رياضيات القيمة العامة وأمثلتها ومنطقها لمهندسي البرمجيات.",
+  "translations": "الترجمات: "
+ },
  "bn-001": {
   "tagline": "সফটওয়্যার প্রকৌশলীদের জন্য জনমূল্যের গণিত, উদাহরণ ও যুক্তি।",
   "translations": "অনুবাদ: "
  },
  "bn-bd": {
+  "tagline": "সফটওয়্যার প্রকৌশলীদের জন্য জনমূল্যের গণিত, উদাহরণ ও যুক্তি।",
+  "translations": "অনুবাদ: "
+ },
+ "bn-in": {
   "tagline": "সফটওয়্যার প্রকৌশলীদের জন্য জনমূল্যের গণিত, উদাহরণ ও যুক্তি।",
   "translations": "অনুবাদ: "
  },
@@ -29,6 +37,10 @@ export const HERO = {
   "tagline": "Mathemateg gwerth cyhoeddus, enghreifftiau a rhesymu ar gyfer peirianwyr meddalwedd.",
   "translations": "Cyfieithiadau: "
  },
+ "cy-ar": {
+  "tagline": "Mathemateg gwerth cyhoeddus, enghreifftiau a rhesymu ar gyfer peirianwyr meddalwedd.",
+  "translations": "Cyfieithiadau: "
+ },
  "da-001": {
   "tagline": "Matematik, eksempler og ræsonnement om offentlig værdi til softwareingeniører.",
   "translations": "Oversættelser: "
@@ -38,6 +50,10 @@ export const HERO = {
   "translations": "Übersetzungen: "
  },
  "de-de": {
+  "tagline": "Mathematik, Beispiele und Argumentation zum öffentlichen Wert für Softwareingenieure.",
+  "translations": "Übersetzungen: "
+ },
+ "de-at": {
   "tagline": "Mathematik, Beispiele und Argumentation zum öffentlichen Wert für Softwareingenieure.",
   "translations": "Übersetzungen: "
  },
@@ -109,6 +125,10 @@ export const HERO = {
   "tagline": "सॉफ़्टवेयर इंजीनियरों के लिए सार्वजनिक मूल्य का गणित, उदाहरण और तर्क।",
   "translations": "अनुवाद: "
  },
+ "hi-np": {
+  "tagline": "सॉफ़्टवेयर इंजीनियरों के लिए सार्वजनिक मूल्य का गणित, उदाहरण और तर्क।",
+  "translations": "अनुवाद: "
+ },
  "hu-001": {
   "tagline": "Közérték-matematika, példák és érvelés szoftvermérnököknek.",
   "translations": "Fordítások: "
@@ -118,6 +138,10 @@ export const HERO = {
   "translations": "Terjemahan: "
  },
  "id-id": {
+  "tagline": "Matematika nilai publik, contoh, dan penalaran bagi insinyur perangkat lunak.",
+  "translations": "Terjemahan: "
+ },
+ "id-my": {
   "tagline": "Matematika nilai publik, contoh, dan penalaran bagi insinyur perangkat lunak.",
   "translations": "Terjemahan: "
  },
@@ -189,6 +213,10 @@ export const HERO = {
   "tagline": "Математика общественной ценности, примеры и рассуждения для программных инженеров.",
   "translations": "Переводы: "
  },
+ "ru-by": {
+  "tagline": "Математика общественной ценности, примеры и рассуждения для программных инженеров.",
+  "translations": "Переводы: "
+ },
  "sv-001": {
   "tagline": "Matematik, exempel och resonemang om offentligt värde för mjukvaruingenjörer.",
   "translations": "Översättningar: "
@@ -249,6 +277,10 @@ export const HERO = {
   "tagline": "面向软件工程师的公共价值数学、案例与推理。",
   "translations": "翻译： "
  },
+ "zh-th": {
+  "tagline": "面向软件工程师的公共价值数学、案例与推理。",
+  "translations": "翻译： "
+ },
  "zh-tw": {
   "tagline": "面向軟體工程師的公共價值數學、案例與推理。",
   "translations": "翻譯： "
@@ -259,14 +291,18 @@ export const HERO = {
 export const ENDONYMS = {
  "ar-001": "العربية",
  "ar-eg": "العربية (مصر)",
+ "ar-dz": "العربية - الجزائر",
  "bn-001": "বাংলা",
  "bn-bd": "বাংলা (বাংলাদেশ)",
+ "bn-in": "বাংলা - ভারত",
  "cs-001": "Čeština",
  "cy-001": "Cymraeg",
  "cy-gb": "Cymraeg (Prydain Fawr)",
+ "cy-ar": "Cymraeg (Ariannin)",
  "da-001": "Dansk",
  "de-001": "Deutsch",
  "de-de": "Deutsch (Deutschland)",
+ "de-at": "Deutsch (Österreich)",
  "el-001": "Ελληνικά",
  "en-001": "English",
  "en-gb": "English (Great Britain)",
@@ -284,9 +320,11 @@ export const ENDONYMS = {
  "fr-fr": "Français (France)",
  "hi-001": "हिन्दी",
  "hi-in": "हिन्दी (भारत)",
+ "hi-np": "हिन्दी (नेपाल)",
  "hu-001": "Magyar",
  "id-001": "Bahasa Indonesia",
  "id-id": "Bahasa Indonesia (Indonesia)",
+ "id-my": "Bahasa Indonesia - Malaysia",
  "is-001": "Íslenska",
  "is-is": "Íslenska (Ísland)",
  "it-001": "Italiano",
@@ -304,6 +342,7 @@ export const ENDONYMS = {
  "ro-001": "Română",
  "ru-001": "Русский",
  "ru-ru": "Русский (Россия)",
+ "ru-by": "Русский - Беларусь",
  "sv-001": "Svenska",
  "sv-se": "Svenska (Sverige)",
  "sw-001": "Kiswahili",
@@ -319,5 +358,6 @@ export const ENDONYMS = {
  "vi-vn": "Tiếng Việt (Việt Nam)",
  "zh-001": "中文",
  "zh-cn": "简体中文",
+ "zh-th": "简体中文 (泰国)",
  "zh-tw": "繁體中文"
 };
