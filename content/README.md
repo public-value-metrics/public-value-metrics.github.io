@@ -94,7 +94,7 @@ New here? Start with [public value](locales/en-gb-oxendict/topics/public-value/)
 
 ## Locales
 
-This book is maintained in 131 locales, tracked across directories with a [`.locale-peer-id`](https://github.com/SixArm/locale-help) file so translations of the same topic can be found regardless of slug spelling. The English locales (`en-gb-oxendict`, `en-gb`, `en-001`, `en-us`) use the `topics/` directory and English slugs; every other locale translates the `topics/` directory name and each topic's slug into its own language and script (for example `locales/cs-001/témata/veřejná-hodnota/`):
+This book is maintained in 144 locales, tracked across directories with a [`.locale-peer-id`](https://github.com/SixArm/locale-help) file so translations of the same topic can be found regardless of slug spelling. The English locales (`en-gb-oxendict`, `en-gb`, `en-001`, `en-us`) use the `topics/` directory and English slugs; every other locale translates the `topics/` directory name and each topic's slug into its own language and script (for example `locales/cs-001/témata/veřejná-hodnota/`):
 
 - `en-gb-oxendict` — English (Great Britain, Oxford spelling) — the canonical locale this README links into
 - `en-001` — English (World)
@@ -163,6 +163,8 @@ This book is maintained in 131 locales, tracked across directories with a [`.loc
 - `bg-001` — Български (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `bg-bg` — Български (България) — regional adaptation of `bg-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `bh-001` — भोजपुरी (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `bho-001` — भोजपुरी (World) — Bhojpuri under its ISO 639-3 code; content-identical to `bh-001`; AI-assisted, pending native review
+- `bho-in` — भोजपुरी (भारत) — content-identical to `bho-001`; AI-assisted, pending native review
 - `cs-cz` — Čeština (Česko) — regional adaptation of `cs-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `cy-ar` — Cymraeg (Ariannin) — sibling-copy draft of `cy-gb` with codes and URLs rewritten; AI-assisted, pending native review
 - `da-dk` — Dansk (Danmark) — regional adaptation of `da-001` (light regional edits; same peer ids); AI-assisted, pending native review
@@ -174,6 +176,7 @@ This book is maintained in 131 locales, tracked across directories with a [`.loc
 - `eu-001` — Euskara (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `eu-es` — Euskara (Espainia) — regional adaptation of `eu-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `fa-001` — فارسی (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `fa-ir` — فارسی (Iran) — content-identical to `fa-001`; this book has no Iran-specific subject matter; AI-assisted, pending native review
 - `fr-be` — Français (Belgique) — regional adaptation of `fr-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `fr-lu` — Français (Luxembourg) — regional adaptation of `fr-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `ga-001` — Gaeilge (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
@@ -181,7 +184,9 @@ This book is maintained in 131 locales, tracked across directories with a [`.loc
 - `gd-001` — Gàidhlig (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `gd-gb` — Gàidhlig (An Rìoghachd Aonaichte) — regional adaptation of `gd-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `gu-001` — ગુજરાતી (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `gu-in` — ગુજરાતી (India) — content-identical to `gu-001`; this book has no India-specific subject matter; AI-assisted, pending native review
 - `ha-001` — Hausa (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `ha-ng` — Hausa (Nigeria) — content-identical to `ha-001`; this book has no Nigeria-specific subject matter; AI-assisted, pending native review
 - `he-001` — עברית (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `hi-np` — हिन्दी (नेपाल) — sibling-copy draft of `hi-in` with codes and URLs rewritten; AI-assisted, pending native review
 - `hr-001` — Hrvatski (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
@@ -191,6 +196,7 @@ This book is maintained in 131 locales, tracked across directories with a [`.loc
 - `km-001` — ភាសាខ្មែរ (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `km-kh` — ភាសាខ្មែរ (កម្ពុជា) — regional adaptation of `km-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `kn-001` — ಕನ್ನಡ (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `kn-in` — ಕನ್ನಡ (India) — content-identical to `kn-001`; this book has no India-specific subject matter; AI-assisted, pending native review
 - `kw-001` — Kernewek (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `kw-gb` — Kernewek (Rywvaneth Unys) — regional adaptation of `kw-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `lb-001` — Lëtzebuergesch (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
@@ -202,6 +208,7 @@ This book is maintained in 131 locales, tracked across directories with a [`.loc
 - `lv-001` — Latviešu (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `lv-lv` — Latviešu (Latvija) — regional adaptation of `lv-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `mr-001` — मराठी (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `mr-in` — मराठी (India) — content-identical to `mr-001`; this book has no India-specific subject matter; AI-assisted, pending native review
 - `ms-001` — Bahasa Melayu (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `mt-001` — Malti (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `mt-mt` — Malti (Malta) — regional adaptation of `mt-001` (light regional edits; same peer ids); AI-assisted, pending native review
@@ -210,6 +217,7 @@ This book is maintained in 131 locales, tracked across directories with a [`.loc
 - `nl-be` — Nederlands (België) — regional adaptation of `nl-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `pa-001` — ਪੰਜਾਬੀ (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `pcm-001` — Naijá (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `pcm-ng` — Naijá (Nigeria) — content-identical to `pcm-001`; this book has no Nigeria-specific subject matter; AI-assisted, pending native review
 - `pl-pl` — Polski (Polska) — regional adaptation of `pl-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `ro-ro` — Română (România) — regional adaptation of `ro-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `sco-001` — Scots (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
@@ -219,10 +227,15 @@ This book is maintained in 131 locales, tracked across directories with a [`.loc
 - `sl-001` — Slovenščina (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `sl-si` — Slovenščina (Slovenija) — regional adaptation of `sl-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `ta-001` — தமிழ் (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `ta-in` — தமிழ் (India) — content-identical to `ta-001`; this book has no India-specific subject matter; AI-assisted, pending native review
 - `te-001` — తెలుగు (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `te-in` — తెలుగు (India) — content-identical to `te-001`; this book has no India-specific subject matter; AI-assisted, pending native review
 - `tl-001` — Filipino (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `tl-ph` — Filipino (Pilipinas) — content-identical to `tl-001`; this book has no Philippines-specific subject matter; AI-assisted, pending native review
 - `wuu-001` — 吴语 (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `wuu-cn` — 吴语 (China) — content-identical to `wuu-001`; this book has no China-specific subject matter; AI-assisted, pending native review
 - `yue-001` — yue-001 (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `yue-hk` — 粵語 (Hong Kong) — content-identical to `yue-001`; this book has no Hong Kong-specific subject matter; AI-assisted, pending native review
 - `zh-th` — 简体中文 (泰国) — sibling-copy draft of `zh-cn` with codes and URLs rewritten; AI-assisted, pending native review
 
 See [locale-help](https://github.com/SixArm/locale-help) for the conventions this repo follows: locale directory naming, slug format, and the `.locale-peer-id` cross-locale tracking file.

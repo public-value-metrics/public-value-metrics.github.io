@@ -524,6 +524,58 @@ export const HERO = {
  "yue-001": {
   "tagline": "專為軟件工程師而設嘅公共價值數學、例子同推理。",
   "translations": "翻譯："
+ },
+ "bho-001": {
+  "tagline": "सॉफ्टवेयर इंजीनियरन खातिर सार्वजनिक मूल्य के गणित, उदाहरण आ तर्क।",
+  "translations": "अनुवाद: "
+ },
+ "bho-in": {
+  "tagline": "सॉफ्टवेयर इंजीनियरन खातिर सार्वजनिक मूल्य के गणित, उदाहरण आ तर्क।",
+  "translations": "अनुवाद: "
+ },
+ "fa-ir": {
+  "tagline": "ریاضیات ارزش عمومی، مثال‌ها و استدلال‌ها برای مهندسان نرم‌افزار.",
+  "translations": "ترجمه‌ها: "
+ },
+ "gu-in": {
+  "tagline": "સોફ્ટવેર એન્જિનિયરો માટે જાહેર મૂલ્યનું ગણિત, ઉદાહરણો અને તર્ક.",
+  "translations": "અનુવાદો: "
+ },
+ "ha-ng": {
+  "tagline": "Lissafi, misalai da hujjoji kan ƙimar jama'a ga injiniyoyin manhaja.",
+  "translations": "Fassarori: "
+ },
+ "kn-in": {
+  "tagline": "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂಜಿನಿಯರ್‌ಗಳಿಗಾಗಿ ಸಾರ್ವಜನಿಕ ಮೌಲ್ಯದ ಗಣಿತ, ಉದಾಹರಣೆಗಳು ಮತ್ತು ತರ್ಕ.",
+  "translations": "ಅನುವಾದಗಳು: "
+ },
+ "mr-in": {
+  "tagline": "सॉफ्टवेअर अभियंत्यांसाठी सार्वजनिक मूल्याचे गणित, उदाहरणे आणि तर्क.",
+  "translations": "भाषांतरे: "
+ },
+ "pcm-ng": {
+  "tagline": "Public value maths, examples and reasoning for software engineers.",
+  "translations": "Translations: "
+ },
+ "ta-in": {
+  "tagline": "மென்பொருள் பொறியாளர்களுக்கான பொது மதிப்புக் கணிதம், எடுத்துக்காட்டுகள், நியாயப்படுத்தல்.",
+  "translations": "மொழிபெயர்ப்புகள்: "
+ },
+ "te-in": {
+  "tagline": "సాఫ్ట్‌వేర్ ఇంజనీర్ల కోసం ప్రజా విలువ గణితం, ఉదాహరణలు, తర్కం.",
+  "translations": "అనువాదాలు: "
+ },
+ "tl-ph": {
+  "tagline": "Matematika, mga halimbawa, at pangangatwiran ng public value para sa mga software engineer.",
+  "translations": "Mga salin: "
+ },
+ "wuu-cn": {
+  "tagline": "为软件工程师准备个公共价值数学、例子搭推理。",
+  "translations": "翻译: "
+ },
+ "yue-hk": {
+  "tagline": "專為軟件工程師而設嘅公共價值數學、例子同推理。",
+  "translations": "翻譯："
  }
 };
 
@@ -603,15 +655,20 @@ export const ENDONYMS = {
  "bg-001": "Български",
  "bg-bg": "Български (България)",
  "bh-001": "भोजपुरी",
+ "bho-001": "भोजपुरी",
+ "bho-in": "भोजपुरी (भारत)",
  "eu-001": "Euskara",
  "eu-es": "Euskara (Espainia)",
  "fa-001": "فارسی",
+ "fa-ir": "فارسی (ایران)",
  "ga-001": "Gaeilge",
  "ga-ie": "Gaeilge (Éire)",
  "gd-001": "Gàidhlig",
  "gd-gb": "Gàidhlig (An Rìoghachd Aonaichte)",
  "gu-001": "ગુજરાતી",
+ "gu-in": "ગુજરાતી (ભારત)",
  "ha-001": "Hausa",
+ "ha-ng": "Hausa (Najeriya)",
  "he-001": "עברית",
  "hr-001": "Hrvatski",
  "hr-hr": "Hrvatski (Hrvatska)",
@@ -619,6 +676,7 @@ export const ENDONYMS = {
  "km-001": "ភាសាខ្មែរ",
  "km-kh": "ភាសាខ្មែរ (កម្ពុជា)",
  "kn-001": "ಕನ್ನಡ",
+ "kn-in": "ಕನ್ನಡ (ಭಾರತ)",
  "kw-001": "Kernewek",
  "kw-gb": "Kernewek (Rywvaneth Unys)",
  "lb-001": "Lëtzebuergesch",
@@ -630,6 +688,7 @@ export const ENDONYMS = {
  "lv-001": "Latviešu",
  "lv-lv": "Latviešu (Latvija)",
  "mr-001": "मराठी",
+ "mr-in": "मराठी (भारत)",
  "ms-001": "Bahasa Melayu",
  "mt-001": "Malti",
  "mt-mt": "Malti (Malta)",
@@ -637,13 +696,17 @@ export const ENDONYMS = {
  "nb-no": "Norsk bokmål (Norge)",
  "pa-001": "ਪੰਜਾਬੀ",
  "pcm-001": "Naijá",
+ "pcm-ng": "Naijá (Naijiria)",
  "sk-001": "Slovenčina",
  "sk-sk": "Slovenčina (Slovensko)",
  "sl-001": "Slovenščina",
  "sl-si": "Slovenščina (Slovenija)",
  "ta-001": "தமிழ்",
+ "ta-in": "தமிழ் (இந்தியா)",
  "te-001": "తెలుగు",
+ "te-in": "తెలుగు (భారతదేశం)",
  "wuu-001": "吴语",
+ "wuu-cn": "吴语 (中国)",
  "cs-cz": "Čeština (Česko)",
  "da-dk": "Dansk (Danmark)",
  "el-cy": "Ελληνικά (Κύπρος)",
@@ -657,7 +720,9 @@ export const ENDONYMS = {
  "ro-ro": "Română (România)",
  "en-ie": "English (Ireland)",
  "tl-001": "Filipino",
+ "tl-ph": "Filipino (Pilipinas)",
  "sco-001": "Scots",
  "sco-gb": "Scots (Unitit Kinrick)",
- "yue-001": "粵語"
+ "yue-001": "粵語",
+ "yue-hk": "粵語 (香港)"
 };
