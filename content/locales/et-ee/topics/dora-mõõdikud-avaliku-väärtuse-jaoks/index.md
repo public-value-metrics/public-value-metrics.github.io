@@ -1,69 +1,61 @@
 # DORA mõõdikud avaliku väärtuse jaoks
 
-DORA (DevOps Research and Assessment) mõõdikud — deployment-frekvents, lead-time muudatusteLe, change-failure-rate, ja aeg teenuse-taastamiSeKs, pluss usaldusVäärsus viiendaKs — on tarkvara-tööStusE kõige rohkem valideeritud tarne-jõuDluSe-benchmarkid. Tõlgituna avaliku-sektori-vastutusE-termineiSSE, on igaüKs otseNe proksi selleLe, kui kiiresti, ja kui ohutult, avalik väärtus jõuaB kodanikuNi.
+DORA (DevOps Research and Assessment) mõõdikud — juurutussagedus, muudatuste läbimise aeg, muudatuste nurjumise määr ja teenuse taastamise aeg ning viienda mõõdikuna töökindlus — on tarkvaratööstuse kõige paremini valideeritud tarne tulemuslikkuse võrdlusalused. Avaliku sektori vastutuse keelde tõlgituna on igaüks neist otsene asendusnäitaja sellele, kui kiiresti ja kui ohutult avalik väärtus kodanikuni jõuab.
 
 ## Miks see on oluline
 
-DORA dekaadiLinE uuring, avaldatuD aastaselt *Accelerate State of DevOps Report*'iNa (Forsgren'i, Humble'i, ja Kim'i metodoloogia, nüüD veDatuD Google Cloud'i poolt), klastErdab meeskonnaD eliiTiKs, kõrgeKs, keskmiseKs, ja madalaKs tootaJaiKs. EliiT-meeskonnad deployivaD nõudmiSeL, võtavad alla päeva commitist produktsioonini, ebaõnnestuvaD roughLy 5 %-l muudatusteST, ja taastuvaD alla tunniGa; madalaD tootaJaD deployivaD kuuSSiniSeLt või harvemiNi, võtavaD kuiD, ebaõnnestuvaD ligikaudu 40 %-l muudatusteST, ja taastuvaD nädalaTeGa. Valitsuses ei ole need inseneri-vaniteedi-mõõdikud: Government Digital Service'i Service Standard nõuab, et meeskonnad "itereerivaD ja paranDavaD sagedaSti" ja saaKsiD vastata kiiresti kasutaja-vajaDusELe, ja osakonnad, mis ei saaB deployida ohutult ja sagedaSti, on strukturaalSelt suuteTuD sedA standardIt täitmaKs, ükskõik, mida nende kasutaja-uuring ütleb. Cabinet Office'i oma digitaalse-efektiivsusE-töö leiuS, kodanikU lükkamine ebaõnnestunuD või aeglaseST digiTaalseST transaktsiooniST telefoni- või paberi-kanaliSSE on kuluKAs — GDS'i 2012 Digital Efficiency Report hinnaS mõned digiTaalseD transaktsioonid maksVaD vaid 20p vastu telefoni- või näost-näGu-kontaktiDeLe maksvaTeLe kuni £8,62 — nii et muudatusE-ebaõnnestumine avalikuLe-vendaTuD teenuseS ei maksA ainult inseneri-aega, see lükkab reaalSeid naelu kontaktiKesKusE-eelArveLe (vaata [kanalivahetuSE-säästud](../kanalivahetuse-säästud/)).
+DORA kümme aastat kestnud uurimistöö, mida avaldatakse igal aastal aruandena *Accelerate State of DevOps Report* (Forsgreni, Humble'i ja Kimi metoodika, mida nüüd viib läbi Google Cloud), jagab meeskonnad tippude, kõrge, keskmise ja madala tulemuslikkusega rühmadeks. Tippmeeskonnad juurutavad vajaduse järgi, jõuavad sissekandest tootmiseni vähem kui päevaga, nende muudatustest nurjub ligikaudu 5 % ja nad taastuvad vähem kui tunniga; madala tulemuslikkusega meeskonnad juurutavad kord kuus või harvemini, vajavad kuid, nende muudatustest nurjub umbes 40 % ja nad taastuvad nädalatega. Valitsuses ei ole need inseneride edevusmõõdikud: Government Digital Service'i teenusestandard nõuab, et meeskonnad „itereeriksid ja parandaksid sageli“ ning suudaksid kasutajate vajadustele kiiresti reageerida, ja ministeeriumid, mis ei suuda turvaliselt ja sageli juurutada, on struktuurselt võimetud seda standardit täitma, ükskõik mida nende kasutajauuringud ütlevad. Cabinet Office'i enda digitaalse tõhususe töö leidis, et kodaniku tõukamine nurjunud või aeglasest digitaalsest tehingust telefoni- või paberikanalisse on kallis — GDS-i 2012. aasta Digital Efficiency Report hindas, et mõned digitaalsed tehingud maksavad vaid 20 penni, samas kui telefoni- või silmast silma kontaktid maksavad kuni £8,62 —, nii et muudatuse nurjumine avalikkusele suunatud teenuses ei maksa ainult inseneriaega, vaid lükkab päris naelu kõnekeskuse eelarvesse (vt [kanalivahetuse säästud](../kanalivahetuse-säästud/)).
 
 ## Arvutus
 
 ```
-Deployment-frekvents   = produktsiooni-deploy'd / aeg
-Lead-time muudatusteLe = t(deploy) − t(commit), mediaan
-Change-failure-rate    = ebaõnnestunuD muudatused / koGu
-                        muudatused × 100
-Aeg-taastamiSeKs (MTTR) = t(taastatud) − t(ebaõnnestumine),
-                        mediaan
-UsaldusVäärsus          = SLO-saavutamine (saadaVuS, latentSuS,
-                        korrektSuS)
+Juurutussagedus             = tootmisjuurutused / aeg
+Muudatuste läbimise aeg     = t(juurutus) − t(sissekanne), mediaan
+Muudatuste nurjumise määr   = nurjunud muudatused / kõik muudatused × 100
+Taastamise aeg (MTTR)       = t(taastatud) − t(tõrge), mediaan
+Töökindlus                  = SLO saavutamine (kättesaadavus, latentsus, korrektsus)
 ```
 
-AvaLiku-väärtuSe tõlgendused:
+Avaliku väärtuse tõlked:
 
 ```
-Lead-time       → nädalad pipeline'is × CoD, vaata viivituse-
-                  kulu-avalikes-programmides
-EbaõnnestumisE-määr → kodanikuLe-vendaTuD-incidentI-määr: CFR
-                  × kulu redirecteeritud kontaktiKesKusE-
-                  kõne kohta (või ebaõnnestunuD statutoorsE-
-                  transaktsiooni kohta)
-TaastuMisE-aeg  → teenuse-katkestuSe-kahju: MTTR ×
-                  (nõuDed/taotlused blokeeritud tunni kohta)
-                  × allaVoolu-kulu või heaolu-kadu ühiku kohta
-UsaldusVäärsus  → kasu-rabat: teenus 99%-liseGa saaDaVuseGa
-                  tarnib ≈ 0,99 oma modelleeritud kasuST —
-                  tarne-analoog kasutuselevõtu- või
-                  compliance-puudujäägiLe
+Läbimise aeg   → nädalad torustikus × CoD, vt cost-of-delay-in-public-programmes
+Nurjumismäär   → kodanikele suunatud intsidentide määr: CFR × kulu ümber
+                 suunatud kõnekeskuse kõne kohta (või nurjunud seadusjärgse tehingu kohta)
+Taastamise aeg → teenusekatkestuse kahju: MTTR × (tunnis blokeeritud
+                 taotlused) × hilisem kulu või heaolukadu ühiku kohta
+Töökindlus     → kasu diskont: 99 % kättesaadavusega teenus annab
+                 ≈ 0,99 oma modelleeritud kasust — tarne vaste
+                 kasutuselevõtu või nõuetele vastavuse puudujäägile
 ```
 
 ## Läbitöötatud näide
 
-Kohaliku omavalitsuse toetuSe-nõuDeTe-portaali-meeskond, enne ja pärast tarne-inseneri-investeeringut:
+Kohaliku omavalitsuse toetustaotluste portaali meeskond enne ja pärast tarneinseneeria investeeringut:
 
 ```
                     Enne        Pärast
-Deploys             kuuSiniseLt nädalaselT
-Lead-time           8 nädalaT   5 päeVa
-CFR                 30%         10%
-MTTR                3 päeVa     4 tunDi
+Juurutused          kord kuus   kord nädalas
+Läbimise aeg        8 nädalat   5 päeva
+CFR                 30 %        10 %
+MTTR                3 päeva     4 tundi
 ```
 
-Meeskond tarnib ligikaudu 25 paranDuST/aastas, keskmine väärtus £8000/nädal ([viivituSE kulu](../viivituse-kulu-avalikes-programmides/)). Lead-time'i lühenDamine roughLy 7,3 nädalA võrra tõmbab igA paranDusE kasu-vooGu edasI: 25 × 7,3 × 8000 ≈ **£1 460 000/aastas** väärtust tarnitud varaseMalt. EbaõnnestumisE-määraL: 25 × (0,30 − 0,10) = 5 vähem ebaõnnestunuD muudatust/aastas; igA ebaõnnestunuD muudatus avalikul portaalil redirecteerib tüüpiliselt hinnanguliselt 2000 kodanikku telefoni-kanaliSSE £8,62 vastu 20p-le, netoKulu roughLy £8,42 × 2000 ≈ £16 840 incidentI kohta, nii et 5 incidentI väldimine säästab ≈ **£84 200/aastas**. Tarne-inseneri-investeering on väärtustatuD samAs valuutaS, kui mistahes muu avaliku-väärtuse-juhtum.
+Meeskond tarnib umbes 25 parandust aastas, keskmise väärtusega £8000 nädalas ([viivituse kulu](../viivituse-kulu-avalikes-programmides/)). Läbimise aja lühendamine ligikaudu 7,3 nädala võrra toob iga parenduse kasuvoo ettepoole: 25 × 7,3 × 8000 ≈ **£1 460 000 aastas** varem tarnitud väärtust. Nurjumismäära poolelt: 25 × (0,30 − 0,10) = 5 nurjunud muudatust aastas vähem; iga nurjunud muudatus avalikus portaalis suunab hinnanguliselt 2000 kodanikku telefonikanalisse hinnaga £8,62 20 penni asemel, netokuluga ligikaudu £8,42 × 2000 ≈ £16 840 intsidendi kohta, nii et 5 intsidendi vältimine säästab ≈ **£84 200 aastas**. Tarneinseneeria investeeringut väärtustatakse samas vääringus nagu mis tahes muud avaliku väärtuse juhtumit.
 
-## Läbitöötatud näide jätkub: usaldusVäärsus
+## Läbitöötatud näide jätkub: töökindlus
 
-Kui portaal jookseb 97 %-liSeGa saaDaVuseGa, selle asemel, et saavutada eesmärgiKs seatud 99,5 %, ja igA protsendipunkt seisakU-aega modelleeritaKse 2 %-liseKs kaotatuD nõudeTeST hüljaMisE tõttu, tarnib teenus roughLy 0,975 oma modelleeritud £2M/aasta-kasuST — £50 000/aasta-kasu-rabat, mida puhas-uptime-dashboard mitte kunagi ei eksponeeri.
+Kui portaal töötab 97 % kättesaadavusega sihiks seatud 99,5 % asemel ja iga seisakuprotsendipunkt on modelleeritud kui 2 % loobumise tõttu kaotatud taotlustest, annab teenus ligikaudu 0,975 oma modelleeritud £2 miljoni aastasest kasust — £50 000 aastane kasu diskont, mida puhas tööaja töölaud kunagi esile ei too.
 
 ## Seos tarkvaraarendusega
 
-DORA-mõõdikud on avaliku teenuse operatiivseD mõõdikud erineVateS rõivasteS: lead-time kaardistub [teenuseStandardideLe ja transaktsiooni-mõõdikuteLe](../teenusestandardid-ja-transaktsioonimõõdikud/); change-failure-rate kaardistub uuestiTöö- ja kaebuSe-määrAdeLe; MTTR kaardistub, kui kauaks statutoorNe teenus on taotlejaTeLe kättesaamatu. ParanDuS-tehnikaD liiguvaD mõlemaS suunaS, sest mõlemad on jäRJekorrA-süsteemid vastutuSE-piirangute all — vaata [flow-mõõdikud riiklikus tarnes](../flow-mõõdikud-statslikus-tarnes/) alusOleva jäRJekorrA-aritmeetika jaoks. Märka ka DORA 2025. aasta fundIt, et AI-adoptsioon korreleerub kõrgeMaGa throughput'iGa, kuid *halvemaGa* stabiilsuSeGa — interventsioon nii efikaasiGa, kui kõrvalEfektiDeGa, mis on täpselt netokasu-analüüs, millE läbiB sellE peatükI [AI-produktiivsuS](../ai-produktiivsus-avalikus-sektoris/)-teema.
+DORA mõõdikud on avaliku teenuse tegevusmõõdikud teistes riietes: läbimise aeg vastab [teenusestandarditele ja tehingumõõdikutele](../teenusestandardid-ja-tehingumõõdikud/); muudatuste nurjumise määr vastab ümbertöö- ja kaebuste määradele; MTTR vastab sellele, kui kaua seadusjärgne teenus taotlejatele kättesaamatu on. Parendusvõtted kanduvad üle mõlemas suunas, sest mõlemad on vastutuspiirangute all olevad järjekorrasüsteemid — vt aluseks oleva järjekorramatemaatika kohta [voomõõdikud valitsuse tarnes](../voomõõdikud-valitsuse-tarnes/). Pange tähele ka DORA 2025. aasta tulemust, et AI kasutuselevõtt on seotud suurema läbilaskevõime, kuid *halvema* stabiilsusega — sekkumine, millel on nii tõhusus kui ka kõrvalmõjud, mis on täpselt see netokasu analüüs, mille selle rühma teema [AI tootlikkus](../ai-tootlikkus-avalikus-sektoris/) läbi teeb.
 
 ## Lõksud
 
-- **Mõõdiku-manipulatsioon.** Deploy-loenDuste inflatSioon no-op-väljaanDeTeGa, või hotFixide väljaJätmine muudatuSe-ebaõnnestumise-loenDust. Defineeri sündmused nii täpselt, kui statutoorNe teenuseStandard defineerib "edukA transaktsiooni."
-- **Tvär-osakondliKud liiGaTabelid.** DORA-klastrid võrdlevaD tarne-praktikaid, ei teenuseid erinevateGa riski-profiiliDeGa; maksu-maksE-süsteem, hinnatuD "kõrgeKs," võib olla õige positsioon, kus "eliiT" oleKs vastutusEtu assuranc-nõuDeiD arvestades.
-- **Üksiku mõõdiku optimeerimine üksi.** Kiirus ühEta change-failure-rate'iTa on klassikaline throughput-stabiilsuse-trade-off — raporteeri kõik neli koos, ei üksiku skooriNa.
+- **Mõõdikutega mängimine**: juurutuste arvu paisutamine tühjade väljalasetega või kiirparanduste väljajätmine muudatuste nurjumise arvestusest. Määratlege sündmused sama täpselt, nagu seadusjärgne teenusestandard määratleb „eduka tehingu“.
+- **Ministeeriumideülesed edetabelid**: DORA rühmad võrdlevad tarnepraktikaid, mitte erineva riskiprofiiliga teenuseid; „kõrge“ hinnanguga maksude tasumise süsteem võib olla õige hoiak seal, kus „tipp“ oleks kindlustamisnõudeid arvestades hoolimatu.
+- **Ainult ühe mõõdiku optimeerimine**: kiirus ilma muudatuste nurjumise määrata on klassikaline läbilaskevõime ja ebastabiilsuse vahetuskaup — raporteerige kõiki nelja koos, mitte ühe skoorina.
 
 ## Allikad
 

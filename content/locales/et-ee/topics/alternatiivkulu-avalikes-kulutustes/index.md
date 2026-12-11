@@ -1,49 +1,47 @@
 # Alternatiivkulu avalikes kulutustes
 
-AlternatiivKulu on parima alternatiivi väärtus, millest loobutakse, kui avalik organ kohustab raha, personaliAega, või poliitilist kapitali ühele variandile teise asemel. Fikseeritud eelArvega osakonnas on iga nael, mis kulutatakse ühele programmile, nael, mida ei saa kulutada järgmisele parimale programmile — otsuse tegelik kulu ei ole see, mida ta kulutab, vaid see, mida ta tõrjub.
+Alternatiivkulu on parima loobutud alternatiivi väärtus, kui avalik asutus pühendab raha, töötajate aega või poliitilist kapitali ühele variandile teise asemel. Fikseeritud eelarvega ministeeriumis on iga ühele programmile kulutatud nael nael, mida ei saa kulutada järgmisele parimale programmile — otsuse tegelik kulu ei ole see, mida see kulutab, vaid see, mida see välja tõrjub.
 
 ## Miks see on oluline
 
-Avalikud eelArved on kuluLimiteeritud kulutusÜlevaatuse perioodi jooksul, nii et — erinevalt kasvavast eraFirmast — valitsuse osakond ei saa lihtsalt "leida rohkem raha" hea idee jaoks; selle rahastamine tähendab midagi muud rahastamata jätmist. HM Treasury Green Book käsitleb seda fundamentaalsena: igat hinnangut nõutakse võrdlema interventsiooni "do minimum" (tee minimum) baasJoonega *ja* samu ressursse realistlike alternatiivKasutustega, täpselt sellepärast, et Treasury kulutusMeeskonna tegelik küsimus ei ole kunagi "on see hea?" vaid "on see parem kui mida muud saaks selle raha eest ostA?" Green Booki tuumHindamisPrintsiip — et avalikud ressursid peaksid voolama interventsiooni, millel on kõrgeim neto sotsiaalne väärtus naela kohta — on alternatiivKulu poliitikana sõnastatud.
+Avalikud eelarved on kulutuste ülevaatuse perioodi sees rahaliselt piiratud, nii et — erinevalt kasvavast eraettevõttest — ei saa ministeerium hea idee jaoks lihtsalt „rohkem raha leida“; selle rahastamine tähendab millegi muu rahastamisest loobumist. HM Treasury Green Book käsitleb seda alusena: iga hindamine peab võrdlema sekkumist „minimaalse tegevuse“ lähtealusega *ja* sama ressursi realistlike alternatiivsete kasutusviisidega, just seepärast, et Treasury kulumeeskonna tegelik küsimus ei ole kunagi „kas see on hea?“, vaid „kas see on parem kui see, mida selle rahaga veel osta saaks?“ Green Booki keskne hindamispõhimõte — avalikud ressursid peaksid voolama sekkumisse, millel on naela kohta suurim sotsiaalne netoväärtus — on poliitikana sõnastatud alternatiivkulu.
 
-Seda on lihtne öelda ja raske rakendada, sest "järgmine parim alternatiiv" on harva ühes äriJuhtumis nähtav. 2 miljoni naela noorteTöötusGrandiProgrammi võrreldakse äriJuhtumis millegi mittetegemisega — kuid ausa võrdlusAlusena peaks olema järgmine parim noorteTöötusInterventsioon, või tõepoolest järgmine parim 2 miljoni naela kasutus kõikjal portfellis, sealhulgas mitte-töötusega seotud kulutused. Magenta Book (HM Treasury, 2020) hoiatab selgeSõnaliselt, et hindamised, mis võrdlevad "interventsiooniga" "interventsioonita"-ga, alaHindavad latti, mille interventsioon peab läbima, sest "ilma selle interventsioonita" ei ole sama kui "ilma mitteMillegagi" — vabastatud raha rahastab midagi muud.
+Seda on lihtne öelda ja raske rakendada, sest „järgmine parim alternatiiv“ on ühes äriloogikas harva nähtav. £2 miljoni suurust noorte tööhõive toetusprogrammi võrreldakse äriloogikas mitte millegi tegemisega — kuid aus võrdlusalus on järgmine parim noorte tööhõive sekkumine või tõepoolest järgmine parim £2 miljoni kasutus kõikjal portfellis, sealhulgas tööhõiveväliste kulude seas. Magenta Book (HM Treasury, 2020) hoiatab selgesõnaliselt, et hindamised, mis võrdlevad olukorda „sekkumisega“ olukorraga „sekkumiseta“, alahindavad latti, mille sekkumine peab ületama, sest „ilma selle sekkumiseta“ ei ole sama mis „üldse mitte millegagi“ — vabanenud raha rahastab midagi muud.
 
 ## Arvutus
 
 ```
-A valimise alternatiivKulu = parima loobutud alternatiivi B
-                             väärtus
+A valimise alternatiivkulu = parima loobutud alternatiivi B väärtus
 
-A neto avalik väärtus = väärtus(A) − väärtus(B), mitte
-                        väärtus(A) − 0
+A avalik netoväärtus = väärtus(A) − väärtus(B), mitte väärtus(A) − 0
 ```
 
-Universaalset formulat ei ole, sest loobutud alternatiiv on konteksti-spetsiifiline, kuid distsipliin generaliseerub: identifitseeri realistlik järgmine parim kasutus samale eelArveReale (mitte idealiseeritud "ei tee midagi"), hinda see samal alusel (monetiseeritud, kus võimalik, [sotsiaalse kulu-kasu-analüüsi](../sotsiaalse-kulu-kasu-analüüs/) kohaselt), ja lahuta.
+Universaalset valemit ei ole, sest loobutud alternatiiv sõltub kontekstist, kuid distsipliin üldistub: tuvastage sama eelarverea realistlik järgmine parim kasutus (mitte idealiseeritud „mitte midagi teha“), väärtustage see samal alusel (võimaluse korral rahaliselt, [sotsiaalse kulu-tulu analüüsi](../sotsiaalne-kulu-tulu-analüüs/) järgi) ja lahutage.
 
 ## Läbitöötatud näide
 
-**Osakonna eelArveRida**: 5 miljoni naela digiTransformatsiooniFond saab rahastada täpselt üht kahest ettepanekust sel majandusAastal.
+**Ministeeriumi eelarverida**: £5 miljoni suurune digipöörde fond saab sel eelarveaastal rahastada täpselt ühte kahest ettepanekust.
 
-- *Variant A*: uus juhtumiHaldusPlatvorm, monetiseeritud kasu 7,2 miljonit naela 5 aasta jooksul (efektiivsusSäästud pluss kiirem juhtumiLahendus).
-- *Variant B*: identiteedikinnitusTeenus, mida jagavad kolm osakonda, monetiseeritud kasu 6,4 miljonit naela 5 aasta jooksul.
+- *Variant A*: uus juhtumihaldusplatvorm, rahaliselt väärtustatud kasu £7,2 miljonit 5 aasta jooksul (tõhususe sääst pluss kiirem juhtumite lahendamine).
+- *Variant B*: kolme ministeeriumi vahel jagatud isikutuvastusteenus, rahaliselt väärtustatud kasu £6,4 miljonit 5 aasta jooksul.
 
-Naiivne äriJuhtum A jaoks võrdleb 7,2 miljoni naela kasu 5 miljoni naela kuluga ja raporteerib 1,44:1 kasu-kulu-suhte — ilmselt tugev. Kuid sest A ja B konkureerivad sama 5 miljoni naela eest, on A valimise alternatiivKulu B 6,4 miljoni naela loobutud kasu. *Neto* juhtum A kasuks üle realistliku alternatiivi on ainult 7,2m − 6,4m = 0,8 miljonit naela, mitte täis 7,2 miljoni naela pealKiri. Kui kolmas variant, C, pakuks 7,5 miljonit naela kasu sama 5 miljoni naela eest, hävitaks A rahastamine C üle 0,3 miljonit naela avalikku väärtust, isegi kui A oma äriJuhtum näeb isoleeritult täielikult õigustatud välja.
+Naiivne äriloogika A jaoks võrdleb £7,2 miljonit kasu £5 miljoni kuluga ja raporteerib kasu-kulu suhteks 1,44 : 1 — näiliselt tugev. Kuid kuna A ja B konkureerivad samade £5 miljoni pärast, on A valimise alternatiivkulu B loobutud £6,4 miljoni suurune kasu. A *neto*argument realistliku alternatiivi suhtes on ainult £7,2 mln − £6,4 mln = £0,8 miljonit, mitte kogu £7,2 miljoni suurune pealkirjanumber. Kui kolmas variant C pakuks samade £5 miljoni eest £7,5 miljonit kasu, hävitaks A rahastamine C asemel £0,3 miljonit avalikku väärtust, kuigi A enda äriloogika paistab eraldi võetuna täielikult põhjendatud.
 
-**Kohaliku omavalitsuse personaliAeg**: linna kolme-liikmeline andmeMeeskond saab ehitada kas eluasemeOotenimekirjaDashboard'i (hinnanguliselt säästab 400 ametnikuTundi/aastas, väärtustatud 28 £/tund = 11 200 £/aastas) või toetusePettuseTriaaziRiista (hinnanguliselt väldib 85 000 £/aastas valeMakseid). DashboardI ehitamisel on alternatiivKulu 85 000 £/aastas loobutud, mitte lihtsalt andmeMeeskonna palgaKulu — "tasuta" sisemise ehituse tegelik kulu on palju suurem kasu, mida meeskond oleks saanud toota mujal.
+**Kohaliku omavalitsuse töötajate aeg**: nõukogu kolmeliikmeline andmemeskond saab ehitada kas eluasemejärjekorra töölaua (hinnanguliselt säästab 400 ametnikutundi aastas, väärtusega £28 tunnis = £11 200 aastas) või toetuspettuste triaažitööriista (hinnanguliselt ennetab £85 000 aastas ebaõigeid makseid). Töölaua ehitamise alternatiivkulu on £85 000 aastas loobutud kasu, mitte ainult andmemeskonna palgakulu — „tasuta“ sisemise arenduse tegelik kulu on palju suurem kasu, mida meeskond oleks võinud mujal toota.
 
 ## Seos tarkvaraarendusega
 
-InseneriKapatsiteet avalikus organis on isegi piiratud eelArve — sprindiKapatsiteet, mitte naelad — ja täpselt sama distsipliin rakendub otse:
+Inseneride võimekus avalikus asutuses on ise piiratud eelarve — sprindi maht, mitte naelad — ja sama distsipliin kehtib otse:
 
-- Nimeta alati võrdlusAlus: funktsiooni äriJuhtum peaks ütlema, mida muud samad meeskond-nädalad saaksid tarnida, mitte ainult tema oma tulu.
-- Käsitle "meil on inseneriKapatsiteeti üleJäänud" alternatiivKulu-analüüsi algusena, mitte lõpuna — vaba kapatsiteet omab endiselt parimat alternatiivKasutust, isegi kui see kasutus on tehnilisteVõlgade tagasimaksmine (vaata [tehniline võlg kui avaliku väärtuse erosioon](../tehniline-võlg-kui-avaliku-väärtuse-erosioon/)).
-- Ühenda see otse [value for money](../raha-eest-saadav-väärtus/)'ga: VFM "economy" test on mõttetu ausa alternatiivKulu-võrdlusAluseta, ja [viivituskulu avalikes programmides](../viivituse-kulu-avalikes-programmides/)'ga, mis hindab samasse loobutud-alternatiivi-loogika ajaDimensiooni.
+- Nimetage alati võrdlusalus: funktsiooni äriloogika peaks ütlema, mida sama meeskonna nädalad veel tarnida võiksid, mitte ainult selle enda tulu.
+- Käsitlege lauset „meil on vaba inseneri võimekust“ alternatiivkulu analüüsi alguse, mitte lõpuna — vabal võimekusel on ikkagi parim alternatiivne kasutus, isegi kui see kasutus on tehnilise võla tasumine (vt [tehniline võlg kui avaliku väärtuse kulumine](../tehniline-võlg-kui-avaliku-väärtuse-kulumine/)).
+- Siduge see otse teemaga [raha eest saadav väärtus](../raha-eest-saadav-väärtus/): VFM-i „säästlikkuse“ test on ilma ausa alternatiivkulu võrdlusaluseta mõttetu; ja teemaga [viivituse kulu avalikes programmides](../viivituse-kulu-avalikes-programmides/), mis hinnastab sama loobutud alternatiivi loogika ajamõõdet.
 
 ## Lõksud
 
-- **"Ei tee midagi" võrdlemine järgmise parima alternatiivi asemel.** Green Book nõuab "do minimum" baasJoont täpselt sellepärast, et tegelik alternatiivKulu on harva null; äriJuhtum, mis läbib ainult "ei tee midagi" latti, ei ole näidanud, et see edestab realistlikku alternatiivi.
-- **Osakondade-vahelise konkurentsi ignoreerimine samale potile.** EelArveReAd, mis näevad ühe direktoraadi sees piiratuna välja, konkureerivad sageli kõrgemal tasemel (kulutusÜlevaate, kapitaliProgrammi), kus tegelik alternatiivKulu realiseerub.
-- **Eeldamine, et vabastatud personaliAeg omab null edasist väärtust.** "Säästetud" aeg loob väärtust ainult, kui see rakendub midagi väärtuslikku; kui alternatiivKasutus ei eksisteeri, on sääst nominaalne.
+- **Võrdlemine „mitte midagi tegemisega“ järgmise parima alternatiivi asemel.** Green Book nõuab „minimaalse tegevuse“ lähtealust just seepärast, et tegelik alternatiivkulu on harva null; äriloogika, mis ületab ainult „mitte midagi tegemise“ lati, ei ole näidanud, et see ületab realistliku alternatiivi.
+- **Ministeeriumidevahelise konkurentsi eiramine sama raha pärast.** Eelarveread, mis paistavad ühe direktoraadi sees sihtotstarbelised, konkureerivad sageli kõrgemal tasandil (kulutuste ülevaatus, kapitaliprogramm), kus tegelik alternatiivkulu realiseerub.
+- **Eeldus, et vabanenud töötajate ajal pole edasist väärtust.** „Säästetud“ aeg loob väärtust ainult siis, kui see suunatakse millegi väärtusliku juurde; kui alternatiivset kasutust ei ole, on sääst teoreetiline.
 
 ## Allikad
 
@@ -51,6 +49,4 @@ InseneriKapatsiteet avalikus organis on isegi piiratud eelArve — sprindiKapats
   <https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government>
 - HM Treasury, "The Magenta Book: Central Government Guidance on Evaluation" (2020).
   <https://www.gov.uk/government/publications/the-magenta-book>
-- Claxton K, et al. "Methods for the estimation of the NICE cost-effectiveness threshold." Health
-  Technology Assessment, 2015;19(14) — the canonical empirical demonstration of opportunity cost as
-  a binding constraint in a fixed public budget. <https://www.journalslibrary.nihr.ac.uk/hta/hta19140/>
+- Claxton K, et al. "Methods for the estimation of the NICE cost-effectiveness threshold." Health Technology Assessment, 2015;19(14) — kanooniline empiiriline näide alternatiivkulust kui siduvast piirangust fikseeritud avalikus eelarves. <https://www.journalslibrary.nihr.ac.uk/hta/hta19140/>

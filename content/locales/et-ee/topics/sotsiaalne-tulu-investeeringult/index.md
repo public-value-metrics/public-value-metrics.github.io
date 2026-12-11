@@ -1,58 +1,52 @@
 # Sotsiaalne tulu investeeringult (SROI)
 
-Sotsiaalne tulu investeeringult on raamistik laiA väärtuseKontseptsiooni — sotsiaalne, keskkonnaLinE, ja majanDusLinE — mõõtmiSeKs, monetiseerimiSeKs, ja arvestamiSeKs, ja selle väljendamiSeKs suhteNa investeeritud ressursside vastu, näiteks "1,44 £ sotsiaalset väärtust iga investeeritud 1 £ eest". Seda disainiti laiendaDES finantsArvestuSe loogikat tulemuSteLe, mida turg ei hinnasta, kaotaMaTa arvestuSe distsipliini: iga number SROI-s peab olema jälgitAv sidusgrupi-defineeritud tulemuSeNi, tõenDuSBaasiNi, ja selgeSõnaliseNi kohanduSeNi sellE jaoks, mis oleks juhtunud niikuinii.
+Sotsiaalne tulu investeeringult on raamistik laia väärtusmõiste — sotsiaalse, keskkonnaalase ja majandusliku — mõõtmiseks, rahaks arvestamiseks ja arvestuses kajastamiseks ning selle väljendamiseks suhtarvuna investeeritud ressursside suhtes, näiteks „£1,44 sotsiaalset väärtust iga investeeritud £1 kohta“. See loodi finantsarvestuse loogika laiendamiseks tulemustele, mida turud ei hinnasta, kaotamata arvestuse distsipliini: iga SROI number peab olema jälgitav huvirühmade määratletud tulemuseni, tõendusbaasini ja selgesõnalise korrigeerimiseni selle osas, mis oleks juhtunud niikuinii.
 
 ## Miks see on oluline
 
-SROI-d vedaB Social Value UK ja Social Value International, SROI-Network'i järeltulija-organid, mille "A Guide to Social Return on Investment" (2012) on veel referentsMetodoloogia. Raamistik toetub seitsmeLe printsiibiLe — kaasA sidusgruPid, mõista, mis muutub, väärtusta asju, mis loevad, inklude ainult sellE, mis on materiaalne, ei üle-väidA, ole transparentne, ja verifitseeri tulemus — ja see on printsiip viis, "ei üle-väidA," mida enamik SROI-raporteid tegelikkuseS rikuB. Suhe, mis on toodetud surnudKaalu- ja omistamisE-kohanduSte vahele jätmiseGa, ei ole SROI; see on marketing-number SROI-riietes. TarkvaraInsenerid, kes ehitavad raporteerimisRiistaD heategevusorganisatsioonideLe, sotsiaalseteLe ettevõtteteLe, või tellijaTeLe, vajavad teadmist erinevuSest, sest riist kas jõustaB distsipliini või teeb selle vahele jätmise lihtsaKs.
+SROI-d hoiavad Social Value UK ja Social Value International, SROI Networki järglasorganisatsioonid, mille „A Guide to Social Return on Investment“ (2012) on endiselt võrdlusmetoodika. Raamistik toetub seitsmele põhimõttele — kaasake huvirühmi, mõistke, mis muutub, väärtustage olulisi asju, kaasake ainult olulist, ärge liialdage, olge läbipaistev ja kontrollige tulemust —, ja just viienda põhimõtte, „ärge liialdage“, juures kukub enamik praktikas leiduvaid SROI aruandeid läbi. Surnud kaalu ja omistamise korrigeerimise vahele jätmisega saadud suhtarv ei ole SROI; see on SROI riietesse rõivastatud turundusnumber. Heategevusorganisatsioonidele, sotsiaalsetele ettevõtetele või tellijatele aruandlustööriistu ehitavad tarkvarainsenerid peavad vahet teadma, sest tööriist kas jõustab distsipliini või teeb selle vahelejätmise lihtsaks.
 
 ## Arvutus
 
-SROI sõltub [muutuseTeooriast](../muutuse-teooria/), et identifitseerida, millised tulemused on ulatuses, ja väljendab need, kasutaDES sama vastutusAhelat kui [logikMudel](../logiline-mudel/):
+SROI sõltub [muutuse teooriast](../muutuse-teooria/), et tuvastada, millised tulemused on ulatuses, ja väljendab neid sama vastutusahela abil nagu [loogikamudel](../loogikamudel/):
 
 ```
-SROI suhe = Tulemuste tänapäeva väärtus / Sisendite väärtus
+SROI suhtarv = tulemuste nüüdisväärtus / sisendite väärtus
 
 Protsess:
- 1. Kehtesta ulatus ja identifitseeri sidusgrupid, kelle
-    tulemused mõõdetakse
- 2. Kaardista tulemused (muutuseTeooria, tõendatuD
-    sidusgruppidEga, ei eeldatud)
- 3. Tõenda tulemused ja anna neile väärtus finantsPeoxiDE
-    kasutaDES
- 4. Kehtesta mõju: brutoVäärtus − surnudKaal − omistamine −
-    nihutamine, siis rakenda languSprotsent
- 5. Arvuta SROI: mõju netoTänapäeva-väärtus ÷ sisendite
-    väärtus
- 6. RaporTeeri, kasuta, ja manusta — suhe on kommunikatsiooni-
-    vahend, mitte lõppPunkt
+ 1. Määrake ulatus ja tuvastage huvirühmad, kelle tulemusi mõõdetakse
+ 2. Kaardistage tulemused (muutuse teooria, huvirühmadega tõendatud, mitte eeldatud)
+ 3. Tõendage tulemused ja andke neile väärtus finantsasendajate abil
+ 4. Tehke kindlaks mõju: brutoväärtus − surnud kaal − omistamine − väljatõrjumine, seejärel rakendage kahanemist
+ 5. Arvutage SROI: mõju nüüdispuhasväärtus ÷ sisendite väärtus
+ 6. Raporteerige, kasutage ja juurutage — suhtarv on suhtlusvahend, mitte lõpp-punkt
 ```
 
-SurnudKaal, omistamine, ja nihutamine on kaetud [täiendavuse ja surnud kaalu](../täiendavus-ja-surnud-kaal/) ja [nihutamise ja omistamise](../nihutamine-ja-omistamine/) all; kõik kolm eksisteerivad, et isoleerida tõeline [kontrafaktuaalne](../kontrafaktuaalne-analüüs/) mõju brutoTulemuSeSt.
+Surnud kaalu, omistamist ja väljatõrjumist käsitlevad teemad [täiendavus ja surnud kaal](../täiendavus-ja-surnud-kaal/) ning [väljatõrjumine ja omistamine](../väljatõrjumine-ja-omistamine/); kõik kolm on olemas selleks, et eraldada brutotulemusest tõeline [kontrafaktuaalne](../kontrafaktuaalne-analüüs/) mõju.
 
 ## Läbitöötatud näide
 
-**Kohaliku omavalitsuse tööHõiveProgramm**: aastane sisendKulu 250 000 £. KuuSKümmend osalejat liiguvad püsivaSSE tööHõiveSSE; finantsProksi tulemuSeLe (heaoluTõuS, vähendatud toetusSõltuvus, ja maksuTulu kombineeritud) on 8500 £ isiku kohta esimeseL aastaL — vaata [ühikukulu andmebaasid](../ühikukulu-andmebaasid/), kust sellised proksid tulevad.
+**Kohaliku omavalitsuse tööhõiveprogramm**: aastane sisendkulu £250 000. Kuuskümmend osalejat siirduvad püsivale tööle; selle tulemuse finantsasendaja (heaolu tõus, väiksem toetustest sõltumine ja maksutulu kokku) on esimesel aastal £8500 inimese kohta — vt [ühikukulude andmebaasid](../ühikukulude-andmebaasid/) selle kohta, kust sellised asendajad pärinevad.
 
-- BrutoTulemusE väärtus: 60 × 8500 £ = 510 000 £
-- Miinus surnudKaal (40 % oleks tõenäoliselt leidnud tööd ilma programmita): 510 000 £ × 0,60 = 306 000 £
-- Miinus omistamine (30 % allesJäänud muutuSeSt on muude asutuSte toetuSe tõttu): 306 000 £ × 0,70 = 214 200 £
-- Aasta 2 tulemus 30 % languSeGa: 214 200 £ × 0,70 = 149 940 £, diskonteeritud 3,5 %/aastaS (vaata [sotsiaalne diskontomäär](../sotsiaalne-diskontomäär/)): 149 940 £ ÷ 1,035 = 144 870 £
-- Mõju koguTänapäeva-väärtus: 214 200 £ + 144 870 £ = 359 070 £
-- **SROI suhe: 359 070 £ ÷ 250 000 £ = 1,44**, raporteeritud kui "1,44 £ sotsiaalset väärtust iga investeeritud 1 £ eest"
+- Tulemuse brutoväärtus: 60 × £8500 = £510 000
+- Miinus surnud kaal (40 % oleks tõenäoliselt leidnud töö ka ilma programmita): £510 000 × 0,60 = £306 000
+- Miinus omistamine (30 % ülejäänud muutusest tuleneb teiste asutuste toest): £306 000 × 0,70 = £214 200
+- 2. aasta tulemus 30 % kahanemisega: £214 200 × 0,70 = £149 940, diskonteeritud 3,5 % aastas (vt [sotsiaalne diskontomäär](../sotsiaalne-diskontomäär/)): £149 940 ÷ 1,035 = £144 870
+- Mõju nüüdisväärtus kokku: £214 200 + £144 870 = £359 070
+- **SROI suhtarv: £359 070 ÷ £250 000 = 1,44**, raporteeritud kui „£1,44 sotsiaalset väärtust iga investeeritud £1 kohta“
 
-**Heategevusorganisatsioon**: 60 000 £ sõprusTeenus vähendab üksindust 80 vanemaLe inimeseLe, väärtustatud proksiGa 1100 £/isik/aastas. BrutoVäärtus 88 000 £; pärast 35 % surnudKaalu ja 15 % omistamist, netoMõju on 88 000 £ × 0,65 × 0,85 = 48 620 £, SROI suhe 0,81 — alla breakeven, mis on seaduspärane ja kasulik tulemus, mitte ebaõnnestumine kirja panna.
+**Heategevusorganisatsioon**: £60 000 maksev sõbrateenus vähendab üksildust 80 eakal inimesel, väärtustatuna asendajaga £1100 inimese kohta aastas. Brutoväärtus £88 000; pärast 35 % surnud kaalu ja 15 % omistamist on netomõju £88 000 × 0,65 × 0,85 = £48 620, SROI suhtarv 0,81 — alla tasuvuspunkti, mis on õigustatud ja kasulik järeldus, mitte ebaõnnestumine, mida mitte kirja panna.
 
 ## Seos tarkvaraarendusega
 
-SROI-kalkulaator, mis lubab kasutajal sisestada tulemuste arve ja proksi-väärtusi, kuid millel pole kohustuslikKu väljA surnudKaalu, omistamise, või ühendatuD muutuseTeooria jaoks, toodab vaikimisi inflatsioonitud suhtarve, sest kohandusTE vahele jätmine on väikseiMa taKistuse tee. Ehita distsipliin skeemiSSE: iga tulemuse-rida peaks viitama sidusgruPiLe, tõendatuD koguSeLe, finantsProksiLe selle allikaGa, ja ei-valikuliseteLe surnudKaalu-/omistamise-väljadeLe. Vaata [tulemused versus väljundid](../tulemused-versus-väljundid/) distinktSiooni jaoks, millest SROI tulemuse-kaardistamine sõltub, ja [logikMudel](../logiline-mudel/) ahela jaoks, mida riist peaks peegeldama oma andmeMudeliS.
+SROI kalkulaator, mis laseb kasutajal sisestada tulemuste arvu ja asendajate väärtusi, kuid millel puudub kohustuslik väli surnud kaalu, omistamise või lingitud muutuse teooria jaoks, toodab vaikimisi paisutatud suhtarve, sest korrigeerimiste väljajätmine on vähima vastupanu tee. Ehitage distsipliin skeemi sisse: iga tulemusrida peaks viitama huvirühmale, tõendatud kogusele, finantsasendajale koos selle allikaga ning mittevalikulistele surnud kaalu/omistamise väljadele. Vt [tulemused versus väljundid](../tulemused-versus-väljundid/) eristuse kohta, millest SROI tulemuste kaardistamine sõltub, ja [loogikamudel](../loogikamudel/) ahela kohta, mida tööriist peaks oma andmemudelis peegeldama.
 
 ## Lõksud
 
-- **SurnudKaalu ja omistamise vahele jätmine.** PealKirjaSuhe nende kohandusTeta on brutoNäitaja, mitte netoMõju-näitaja, ja Social Value UK printsiibid nõuavad selgeSõnaliselt mõlemat.
-- **Suhtarve võrdlemine üle organisatsioonide.** SROI suhe sõltub ulatuSeSt ja proksi-valikuteSt, mis on tehtud juhtumi-kaupa; 4:1 suhte käsitlemine ühest raportist "parema" kui 2:1 suhte teiSeSt ignoreerib, et eeldused ei ole standardiseeritud nagu finantsArvestuSe suhtarv.
-- **Topelt-arvestamine kattuvateSt proksideST.** "Vähendatud üksindus"-proksi lao-tamine "parandatud mentaalne heaolu"-proksiGa sama kasusaajaDe jaoks võib topelt-väärtustada ühe alusOleva muutuse.
-- **SidusgruPide-kaasamise vahele jätmine.** Printsiip üks nõuab, et tulemused defineeritaKse koos nendeGa, kes neid kogevad, mitte eeldatuNa analüütiku poolt, kes mudelit ehitab.
+- **Surnud kaalu ja omistamise vahelejätmine.** Pealkirjasuhtarv ilma nende korrigeerimisteta on brutonäitaja, mitte netomõju näitaja, ja Social Value UK põhimõtted nõuavad selgesõnaliselt mõlemat.
+- **Suhtarvude võrdlemine organisatsioonide vahel.** SROI suhtarv sõltub juhtumipõhiselt tehtud ulatuse ja asendajate valikutest; ühe aruande 4 : 1 suhtarvu käsitlemine „paremana“ kui teise aruande 2 : 1 eirab seda, et eeldused ei ole standardiseeritud nagu finantsarvestuse suhtarv.
+- **Kattuvate asendajate topeltarvestus.** „Vähenenud üksilduse“ asendaja ja „parema vaimse heaolu“ asendaja kuhjamine samadele abisaajatele võib ühe aluseks oleva muutuse topelt väärtustada.
+- **Huvirühmade kaasamise vahelejätmine.** Esimene põhimõte nõuab, et tulemused määratletakse koos inimestega, kes neid kogevad, mitte et mudelit ehitav analüütik neid eeldab.
 
 ## Allikad
 

@@ -1,64 +1,59 @@
 # Kulu tulemuse kohta
 
-Kulu tulemuse kohta on koGu programmi-kulutuS jagatuD inimeste arvuGa, kes saavutavad defineeritud, meaningful muutuSe oma olukorraS — mitte arv, kes lihtsalt saiD teenust. See on teraVam efektiivsuse-mõõdik, mida rahastaja või tarneMeeskond saab kasutada, sest see sunniB eelNeva küsimuSe, mida enamik heategevusorganisatsioone vältiB: mis, täpselt, loeB edukS?
+Kulu tulemuse kohta on programmi kogukulu jagatud nende inimeste arvuga, kes saavutavad oma olukorras määratletud ja tähendusliku muutuse — mitte nende arvuga, kes said lihtsalt teenust. See on kõige teravam tõhususmõõdik, mida rahastaja või tarnemeeskond saab kasutada, sest see sunnib esitama eelküsimuse, mida enamik heategevusorganisatsioone väldib: mis täpselt loetakse eduks?
 
 ## Miks see on oluline
 
-ToiduPank saab raporteerida kahte väga erinevat numbrit samast aasta-raamatuPidamiSest. Kulu jaGatud toidupaketi kohta võib olla £15. Kulu leibkonna kohta, kes saavutab toiduKindlustatuSe — ei vaja enam erakorralist toidu-abi, verifitseeritud järel-kontrolli-punktiS — võib olla £340. Mõlemad on tõesed. Ainult üks ütleb rahastajaLe, kas raha töötab. Lünk nenDE vahel on lünk väljundi ja tulemuSe vahel: üle-aNtud pakeT on väljund; leibkond, mis ei ole enam kriiSiS, on tulemus. Vaata [tulemused versus väljundid](../tulemused-versus-väljundid/).
+Toidupank võib sama aasta raamatupidamisest esitada kaks väga erinevat numbrit. Kulu jagatud toidupaki kohta võib olla £15. Kulu leibkonna kohta, kes jõuab toiduga kindlustatuseni — ei vaja enam erakorralist toiduabi, kontrollitud järelkontrolli hetkel —, võib olla £340. Mõlemad on tõesed. Ainult üks neist ütleb rahastajale, kas raha toimib. Nendevaheline lõhe on väljundi ja tulemuse vaheline lõhe: üle antud pakk on väljund; leibkond, kes pole enam kriisis, on tulemus. Vt [tulemused versus väljundid](../tulemused-versus-väljundid/).
 
-Ühendkuningriigi kolmas sektor on kulutanud kaks dekaadi infrastruktuuri ehitamiSeKs, et sundiDA sellE distinktSiooni. New Philanthropy Capitali "nelja-pilari-lähenemine" heategevuSe efektiivsuSeLe küsib organisatsioonidELt selgeSõnaliselt oma tulemuste sõnastamist enne väljundeid, ja Inspiring Impact — Ühendkuningriigi rahastaja-tasakaalustatud mõjuMõõtmiSe koostöö — avaldab Outcomes Matrixi, mida mitmed grAndiTaotlused nüüd nõuavaD heategevusorganisatsioonidELt täitma. Trussell Trusti aastaNe "State of Hunger"-uuringuProgramm, mida vedaB koos Heriot-Watt University'GA, eksisteerib täpselt sellepärast, et pakeDiLoenDuD üksi ei ütle midagi selle kohta, kas inimesed põgenevaD toiduEbakindluSeST.
+Ühendkuningriigi kolmas sektor on kaks aastakümmet ehitanud taristut, et seda eristust peale sundida. New Philanthropy Capitali heategevuse tulemuslikkuse „nelja samba lähenemine“ palub organisatsioonidel selgesõnaliselt nimetada oma tulemused enne väljundeid, ja Inspiring Impact — rahastajate toetatud Ühendkuningriigi mõju mõõtmise koostöövõrgustik — avaldab tulemuste maatriksi (Outcomes Matrix), mille täitmist nõuavad nüüd paljud toetustaotlused. Trussell Trusti iga-aastane uuringuprogramm „State of Hunger“, mida tehakse koos Heriot-Watti ülikooliga, on olemas just seepärast, et pakkide arv üksi ei ütle midagi selle kohta, kas inimesed pääsevad toiduga kindlustamatusest.
 
-Kulu tulemuse kohta tähendab midagi vaid korD, kui olED fikseerinud kontrafaktuaali: tulemus, mis saavutataKse "niikuinii," ei ole tulemus, mille programm ostiS. Vaata [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/) ja [nihutamine ja omistamine](../nihutamine-ja-omistamine/).
+Kulu tulemuse kohta tähendab midagi alles siis, kui kontrafaktuaal on fikseeritud: „niikuinii“ saavutatud tulemus ei ole tulemus, mille programm ostis. Vt [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/) ja [väljatõrjumine ja omistamine](../väljatõrjumine-ja-omistamine/).
 
 ## Arvutus
 
 ```
-Kulu tulemuse kohta = koGu programmi-kulu / nende abiSaajate
-                      arv, kes saavutavad defineeritud
-                      tulemuse
+Kulu tulemuse kohta = programmi kogukulu / määratletud tulemuse saavutanud abisaajate arv
 
 kus:
-  KoGu programmi-kulu = otseNe tarne-kulu + fair osa
-                       üldKuluST
-  Defineeritud tulemus = eelSpetsifitseeritud, mõõdetAv
-                       olekumuutus (nt "toiduKindlustatud
-                       6-kuu-järel-kontrollis," mitte "saiS
-                       toidupaketi")
+  programmi kogukulu  = otsene tegevuskulu + õiglane osa üldkuludest
+  määratletud tulemus = eelnevalt kindlaks määratud, mõõdetav olukorra muutus
+                        (nt „toiduga kindlustatud 6 kuu järelkontrollil“,
+                        mitte „sai toidupaki“)
 ```
 
-Võrdle vastu [ühikukulu andmebaaSe](../ühikukulu-andmebaasid/) (nt sektorI-spetsiifiliseD ühikukulu-benchmarKid) selle hindamiSeKs, kas antud kulu tulemuse kohta on hea, keskmine, või kehv relatiivSelt sarnasteGa interventsioonideGa.
+Võrrelge [ühikukulude andmebaasidega](../ühikukulude-andmebaasid/) (nt sektoripõhised ühikukulude võrdlusalused), et otsustada, kas antud kulu tulemuse kohta on võrreldavate sekkumiste suhtes hea, keskmine või kehv.
 
 ## Läbitöötatud näide
 
-**ToiduPank, üks aasta**:
+**Toidupank, üks aasta**:
 
-- KoGu programmi-kulu: £450 000
-- Jagatud pakeTid: 30 000
-- Kulu pakeTi kohta (väljundi-mõõdik): £450 000 / 30 000 = **£15**
+- Programmi kogukulu: £450 000
+- Jagatud pakke: 30 000
+- Kulu paki kohta (väljundmõõdik): £450 000 / 30 000 = **£15**
 
-HeategevusOrganisatsioon käitab ka kuue-kuu-järel-kontrolli-uuringut leibkonDade sampliGa, leideS, et 35 % leibkonDadest, mis saiD kolm või rohkem pakeTit, raporteerivad, et ei vaja enam erakorralist toidu-abi, ja skoorivad üle toiduKindlustatuSe-tärskli standardsel toiduKindlustatuSe-uuringu-modulil. 1800 leibkonnast, kes saavad kolm-pluss pakeTi selle aasta, saavutab 630 selle tulemuSe.
+Heategevusorganisatsioon teeb ka leibkondade valimiga kuue kuu järelküsitluse ja leiab, et 35 % leibkondadest, kes said kolm või enam pakki, ütlevad, et ei vaja enam erakorralist toiduabi, ning ületavad standardse toiduga kindlustatuse küsitlusmooduli järgi toiduga kindlustatuse läve. 1800 leibkonnast, kes said sel aastal kolm või enam pakki, saavutab selle tulemuse 630.
 
 ```
-Kulu tulemuse kohta = £450 000 / 630 = £714 leibkonna kohta,
-mis saavutab toiduKindlustatuSe
+Kulu tulemuse kohta = £450 000 / 630 = £714 toiduga kindlustatuse saavutanud leibkonna kohta
 ```
 
-See £714-figuur on, mida rahastaja, kes võrdleb sedA heategevusorganisatsiooni kontant-ülekanDe-pilootprojektiGa või võlaNõustamiSe-teenuseGa, peaks kasutama — mitte £15. Kui sarnane kontant-ülekanDe-programm samaS regioonis saavutab toiduKindlustatuSe £500 leibkonna kohta, ei ole toiduPank obviously efektiivseM tee samaLe tulemuSele, isegi kui selle pr.-paketi-kulu näeb odav välja.
+Just £714, mitte £15, on number, mida peaks kasutama rahastaja, kes võrdleb seda heategevusorganisatsiooni rahaülekannete piloodi või võlanõustamisteenusega. Kui võrreldav rahaülekannete programm samas piirkonnas saavutab toiduga kindlustatuse £500 eest leibkonna kohta, ei ole toidupank ilmselgelt tõhusam tee sama tulemuseni, kuigi selle kulu paki kohta paistab odav.
 
 ## Seos tarkvaraarendusega
 
-Enamik juhtumiHalDuSe süsteeme on ehitatud väljundeid logima, sest väljundid on, mis juhtub transaktsiooni sees (pakeT üle-aNtuD, vorM esitatud). Tulemused juhtuvaD tavaliselt hiljem, sageli väljaspool süsteemi normaalSet jäädvustamiSe-aknaT, ja nõuavaD tahtLikKu disaini-otsust: ehita järel-kontrolli-mehhanism (uuringu-trigger, taasKontakti-töövoog, andme-sidumise-harjutuS) esmaKlassi-funktsiooniNa, mitte eelTulemuseNa, mis on boltitud aastaraporti jaoks. Insenerid, kes ehitavad grAndiHalDuSe- või juhtumiHaldusE-platvorme sektoriLe, peaksid käsitlema "mis on tulemuSe-sündmus, ja kuidas me selle vaatleme" nõuDe-küsimuSeNa, mis küsitakse enne andmeMudeli fikseerimist — palju raskem on retroFitteerida tulemuSe-väli kui väljundi-loenDur. Vaata [tulemused versus väljundid](../tulemused-versus-väljundid/) ja [logikMudel](../logiline-mudel/) selle nõuDe-vestluse struktureerimiSeKs, ja [kulu abiSaaja kohta](../kulu-abisaaja-kohta/) kiireMa, kruDeMa mõõdiku jaoks, mille järGi meeskonnad haaraVad, kui tulemuSe-jälgimine ei ole veel ehitatud.
+Enamik juhtumihaldussüsteeme on ehitatud väljundite logimiseks, sest väljundid on see, mis toimub tehingu sees (pakk antakse üle, vorm esitatakse). Tulemused toimuvad tavaliselt hiljem, sageli väljaspool süsteemi tavapärast andmekogumise akent, ja nõuavad teadlikku disainiotsust: ehitage järelkontrolli mehhanism (küsitluse käivitaja, taaskontakti töövoog, andmete linkimine) esmaklassilise funktsioonina, mitte aastaaruande jaoks külge poldatud järelmõttena. Sektori toetuste halduse või juhtumihalduse platvorme ehitavad insenerid peaksid käsitlema küsimust „mis on tulemussündmus ja kuidas me seda näeme“ nõuete küsimusena, mis esitatakse enne andmemudeli fikseerimist — tulemusvälja tagantjärele lisamine on palju raskem kui väljundiloenduri lisamine. Vt [tulemused versus väljundid](../tulemused-versus-väljundid/) ja [loogikamudel](../loogikamudel/) selle kohta, kuidas seda nõuete vestlust üles ehitada, ning [kulu abisaaja kohta](../kulu-abisaaja-kohta/) kiirema ja toorema mõõdiku kohta, mille poole meeskonnad sirutuvad, kui tulemuste jälgimist pole veel ehitatud.
 
 ## Lõksud
 
-- **VäljundiTe raporteerimine tulemuSteKs riietatuNa.** "Nähtud inimesed" ei ole "aidatud inimesed." Kui mõõdik saab olla toodetuD süsteemiLogiST ilma järel-kontakTita, on see peaaegu kindlasti väljund.
-- **NimetajaManipulatsioon.** Tulemuse-populatsiooni kitsEndamine "neiLe, kes lõpetasid programmi," vaikselt kukutab inimesed, kes langesid välJA — sageli raskeimAD juhtumid — ja infleerib ilmSe määra. Angma nimetaja kui kõik, kes alustasid, ei kõik, kes lõpetasid.
-- **Puudub kontrafaktuaal.** Kõigi, kes saavutasid tulemuSe, loeNdamine, sealhulgas need, kes oleKsid niikuinii, ülehindab, mida programm ostiS. Vaata [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/).
-- **Võrdlemine üle inkompatiibleD tulemuSe-definitsioonide.** "ToiduKindlustatud," mõõdetud valideeritud uuringu-moduliGa, ei ole võrreldAv "toiduKindlustatuGA," iseRaporteeritud rahulolu-vormiS; kulu-tulemuse-kohta-liiGaTabel on aus vaid, kui tulemuSe-definitsioonid sobivaD.
+- **Tulemusteks maskeeritud väljundite raporteerimine.** „Inimesed, kelleni jõuti“ ei ole „inimesed, keda aidati“. Kui mõõdiku saab toota süsteemilogist ilma järelkontaktita, on see peaaegu kindlasti väljund.
+- **Nimetajaga mängimine.** Tulemuse populatsiooni kitsendamine „programmi lõpetanuteks“ jätab vaikselt välja need, kes katkestasid — sageli kõige raskemad juhtumid — ja paisutab näilist määra. Esitage nimetajana kõik alustanud, mitte kõik lõpetanud.
+- **Kontrafaktuaali puudumine.** Kõigi tulemuse saavutanute loendamine, sealhulgas nende, kes oleks selle saavutanud niikuinii, liialdab sellega, mida programm ostis. Vt [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/).
+- **Ühildumatute tulemusmääratluste võrdlemine.** Valideeritud küsitlusmooduliga mõõdetud „toiduga kindlustatud“ ei ole võrreldav rahuloluvormis ise raporteeritud „toiduga kindlustatud“-ga; kulu tulemuse kohta edetabel on aus ainult siis, kui tulemusmääratlused ühtivad.
 
 ## Allikad
 
 - New Philanthropy Capital (NPC), "Four Pillar Approach" to charity effectiveness. <https://www.thinknpc.org/resource-hub/four-pillar-approach/>
 - Inspiring Impact, Outcomes Matrix and impact measurement resources. <https://inspiringimpact.org/>
 - Trussell Trust and Heriot-Watt University, "State of Hunger" research programme. <https://www.trusselltrust.org/state-of-hunger/>
-- GiveWell, "Our criteria" (cost-effectiveness as the leading criterion for charity recommendation). <https://www.givewell.org/how-we-work/our-criteria>
+- GiveWell, "Our criteria" (kulutõhusus kui heategevusorganisatsioonide soovitamise peamine kriteerium). <https://www.givewell.org/how-we-work/our-criteria>

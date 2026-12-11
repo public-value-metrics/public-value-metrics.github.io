@@ -1,61 +1,57 @@
 # Kulu abisaaja kohta
 
-Kulu abiSaaja kohta on koGu programmi-kulu jagatuD unikaalsE inimesTe arvuGa, kes saiD teenust — igaüKs, kes puutuS kokku, sõltumata sellest, kas nende olukord tegelikult muutuS. See on kiireiM efektiivsuSe-arv, mida organisatsioon saab toota, sest "keda me teenindasime" on peaaegu alati juba juhtumiHalDuSe-süsteemiS, samal ajal, kui "keda aidati" tavaliselt ei ole.
+Kulu abisaaja kohta on programmi kogukulu jagatud teenust saanud unikaalsete inimeste arvuga — kõik, keda puudutati, olenemata sellest, kas nende olukord tegelikult muutus. See on kiireim tõhususe number, mida organisatsioon suudab esitada, sest küsimuse „keda me teenindasime“ vastus on peaaegu alati juba juhtumihaldussüsteemis, küsimuse „keda aidati“ vastus aga tavaliselt mitte.
 
 ## Miks see on oluline
 
-Rahastajad küsivad kulu abiSaaja kohta pidevalt, ja kaitstaVatel põhjustEl: see on kohe saadaval, see on võrreldAv üle väga erineVatE programmiDe portfelli, ja see on aus ulatuSe kohta viisiL, kuidas tulemuSe-väited — mille verifitseerimine võtab kauem aega ja mida on lihtsam üleHindaDa — ei ole. Ühendkuningriigi Charities SORP (Statement of Recommended Practice), mis juhib, kuidas heategevusorganisatsioonid raporteerivad FRS 102 all, nõuab, et usaldusMeeste aastaraporTiD kirjelDaKsiD saavutusi vastu eesmärgiDeLe, kuid enamik väikseMaid heategevusorganisatsioone jätkab vaikimisi ulatuSe-põhisteD ühikukuluDeGa, sest need on odavaD toota ja audiTi-sõbraliKud.
+Rahastajad küsivad kulu abisaaja kohta pidevalt, ja põhjendatult: see on kohe olemas, see on võrreldav väga erinevate programmide portfellis ja see on haarde osas aus viisil, mida tulemusväited — mille kontrollimine võtab kauem ja mida on lihtsam paisutada — ei ole. Ühendkuningriigi Charities SORP (Statement of Recommended Practice), mis reguleerib heategevusorganisatsioonide aruandlust FRS 102 alusel, nõuab, et usaldusisikute aastaaruanded kirjeldaksid saavutusi eesmärkide suhtes, kuid enamiku väiksemate heategevusorganisatsioonide juhtimisarvestus kasutab endiselt vaikimisi haardel põhinevaid ühikukulusid, sest neid on odav koostada ja lihtne auditeerida.
 
-Ohtlik on käsitleda kulu abiSaaja kohta, nagu see vastaKs küsimuSeLe, mida see ei saa vastata: kas raha töötaS. Vaata [kulu tulemuse kohta](../kulu-tulemuse-kohta/) mõõdiku jaoks, mis seda tegelikult vastab, ja [tulemused versus väljundid](../tulemused-versus-väljundid/) alusOleva distinktSiooni jaoks. Kulu abiSaaja kohta on legitiimne triAazh- ja ulatuSe-mõõdik — see ütleb rahastajaLe, kui kaugele raha läheb — kuid madal kulu abiSaaja kohta võib tähendada kas genuine efektiivsust või teenust, mis on nii õhukE, et ei muuda midagi.
+Oht on käsitleda kulu abisaaja kohta nii, nagu vastaks see küsimusele, millele see vastata ei saa: kas raha toimis. Vt [kulu tulemuse kohta](../kulu-tulemuse-kohta/) mõõdiku kohta, mis sellele päriselt vastab, ja [tulemused versus väljundid](../tulemused-versus-väljundid/) aluseks oleva eristuse kohta. Kulu abisaaja kohta on õigustatud triaaži- ja haardemõõdik — see ütleb rahastajale, kui kaugele raha ulatub —, kuid madal kulu abisaaja kohta võib tähendada kas tõelist tõhusust või nii õhukest teenust, et see ei muuda midagi.
 
 ## Arvutus
 
 ```
-Kulu abiSaaja kohta = koGu programmi-kulu / unikaalsete
-                      teenindatuD inimeste arv
+Kulu abisaaja kohta = programmi kogukulu / teenindatud unikaalsete inimeste arv
 
-Kontrast:
-Kulu tulemuse kohta   = koGu programmi-kulu / inimeste arv,
-                      mis saavutab defineeritud tulemuSe
+Vastandus:
+Kulu tulemuse kohta = programmi kogukulu / määratletud tulemuse saavutanud inimeste arv
 
-Kulu abiSaaja kohta on alati ≤ kulu tulemuse kohta, sest
-tulemuSe-populatsioon on alamHulk (sageli väike) abiSaaja-
-populatsioonist.
+Kulu abisaaja kohta on alati ≤ kulu tulemuse kohta, sest tulemuse saavutanud
+inimesed on abisaajate alamhulk (sageli väike).
 ```
 
 ## Läbitöötatud näide
 
-**ToiduPank, sama aasta kui kulu-tulemuse-kohta-näide**:
+**Toidupank, sama aasta mis tulemuse kohta kulu näites**:
 
-- KoGu programmi-kulu: £450 000
-- UnikaalseD teenindatuD leibkonnad (kolm-pluss pakeTit): 1800
+- Programmi kogukulu: £450 000
+- Teenindatud unikaalsed leibkonnad (kolm või rohkem pakki): 1800
 
 ```
-Kulu abiSaaja kohta = £450 000 / 1800 = £250 teenindatuD
-leibkonna kohta
+Kulu abisaaja kohta = £450 000 / 1800 = £250 teenindatud leibkonna kohta
 ```
 
-Võrdle kahte mõõdikut kõrvuTi:
+Võrrelge kaht mõõdikut kõrvuti:
 
 | Mõõdik | Nimetaja | Tulemus |
 |---|---|---|
-| Kulu abiSaaja kohta | 1800 teenindatuD leibkonda | £250 |
-| Kulu tulemuse kohta | 630 leibkonda, mis saavutab toiduKindlustatuSe | £714 |
+| Kulu abisaaja kohta | 1800 teenindatud leibkonda | £250 |
+| Kulu tulemuse kohta | 630 toiduga kindlustatuse saavutanud leibkonda | £714 |
 
-Rahastaja, mis näeb ainult £250, võib jõuDa järeldusEle, et see on kõrgEsti efektiivne heategevusorganisatsioon. Rahastaja, mis näeb mõlemat numbrit, saab küsida kasulikuMa küsimuse: on lünk ulatuSe (1800) ja tulemuSe (630) vahel andmeKoguMiSe-lünk, disaini-lünk, või aus peegeldus sellEst, kui raske on toiduKindlustatuS saavutaDA toidu-abiGa üksi?
+Rahastaja, kes näeb ainult £250, võib järeldada, et tegemist on väga tõhusa heategevusorganisatsiooniga. Rahastaja, kes näeb mõlemat numbrit, saab esitada kasulikuma küsimuse: kas lõhe haarde (1800) ja tulemuse (630) vahel on andmekogumise lünk, disainilünk või aus peegeldus sellest, kui raske on toiduga kindlustatust saavutada ainult toiduabiga?
 
-**TööKoolitusE heategevusorganisatsioon, illustratiivne**: kulu abiSaaja kohta (registreeritud) = £2000; kulu tulemuse kohta (püsiV tööHõive 6 kuuGa) = £11 000, sest ainult 18 % registreerituTeST lõpetab programmi ja leiab püsiva töö. Kahe numbri lahkneMine faktoriL viis on levinud igaL puol, kus lõpetamiSe- või kestvuSe-määrad on madalaD — tööKoolitusE heategevusorganisatsioon ja toiduPank on struktuuriLiselt identiliseD siin.
+**Tööõppe heategevusorganisatsioon, illustratiivne**: kulu abisaaja (registreerunu) kohta = £2000; kulu tulemuse (püsiv töö 6 kuu möödudes) kohta = £11 000, sest ainult 18 % registreerunutest lõpetab programmi ja leiab püsiva töö. Kahe numbri viiekordne lahknemine on tavaline kõikjal, kus lõpetamis- või püsimismäär on madal — tööõppe heategevusorganisatsioon ja toidupank on siin struktuurilt identsed.
 
 ## Seos tarkvaraarendusega
 
-Kulu abiSaaja kohta on vaikemõõdik mittetulundusTarkvaraS, sest see on mõõdik, mis kuKub väljA abiSaaja-kirjest ühETa edasiSE tööTa: looL juhtum, logiL teenus, loeNdaL ridA. Süsteemi ehitamine, mis toetab ka kulu tulemuse kohta, tähendab tahtLikuLt teiSE esmaKlassi-entiteedi lisamist — tulemuSe-sündmuS, dateeritud ja defineeritud sõltumAtult teenuse-tarneST — ja vastuPane kiusatuSeLe laSta "juhtum suletuD" seista "tulemus saavutatud" eest. Grandi-halDuSe- või CRM-platVormi skoopimisel küsi, kumba kahEst mõõdikuST igA dashboard tegelikult näitab, ja märgista vastavalt; nende sammutamine üksikuSSE "impact"-paaniLiSe on üks levinuM tarkvaraTasandi-põhjus allPoolseTeST lõksuDeST. Vaata [ühikukulu andmebaaSid](../ühikukulu-andmebaasid/) mõlemA mõõdiku benchmarkimiSeKs, kord kui see on korrektSelt märgistatud.
+Kulu abisaaja kohta on mittetulundustarkvara vaikemõõdik, sest see tuleb abisaaja kirjest välja ilma lisatööta: looge juhtum, logige teenus, loendage read. Süsteemi ehitamine, mis toetab ka kulu tulemuse kohta, tähendab teise esmaklassilise olemi teadlikku lisamist — tulemussündmus, dateeritud ja määratletud teenuse osutamisest sõltumatult — ning kiusatusele vastupanu, et lasta „juhtum suletud“ seista „tulemus saavutatud“ asemel. Toetuste halduse või CRM-platvormi ulatuse määramisel küsige, kumba kahest mõõdikust iga töölaud tegelikult näitab, ja märgistage see vastavalt; nende kokkusulatamine ühte „mõju“ paani on tarkvara tasandil üks levinumaid allpool kirjeldatud lõksude põhjusi. Vt [ühikukulude andmebaasid](../ühikukulude-andmebaasid/) kumbagi mõõdiku võrdlemiseks, kui see on õigesti märgistatud.
 
 ## Lõksud
 
-- **Kulu abiSaaja kohta esitlemine impactiKs.** See mõõdab ulatuSt, mitte muutuSt. Märgista dashboardid ja raportid "kulu teenindatud inimese kohta," mitte "kulu aidatud inimese kohta."
-- **TopeltLoenDus üle programmiDe.** Isik, mis saab nii toidupaketid kui võlaNõustamiSe samaST heategevusorganisatsioonist, on üks abiSaaja, mitte kaks, kui nimetaja on mõeldud kirjelDaMa unikaalSt ulatuSt; otsusTa ja dokumenteeri, millist konventsiooni kasutataKse.
-- **Madalama numbri käsitlemine alati-paremaKs.** DropIn-lõuNaKlubi vÕiDaB alati intensiivSe juhtumiHalDuSe-teenuSe kulul abiSaaja kohta, sest odavam on puutuDA kokku kergeLt. See ei ütle midagi selle kohta, kumb toodab rohkem kestvat muutuSt naela kohta.
-- **NimetajaD, mis vahetatakse vaikselt üle raportide.** Kulu-abiSaaja-kohta-numbEr tsiteeritud ühes aastaraportis vastu "registreeritud" ja järgmises vastu "lõpetatud" ei ole võrreldAv aasta-aastalt; angma nimetaja iga korD.
+- **Kulu esitamine abisaaja kohta mõjuna.** See mõõdab haaret, mitte muutust. Märgistage töölauad ja aruanded „kulu teenindatud inimese kohta“, mitte „kulu aidatud inimese kohta“.
+- **Topeltarvestus programmide vahel.** Inimene, kes saab samalt heategevusorganisatsioonilt nii toidupakke kui ka võlanõustamist, on üks abisaaja, mitte kaks, kui nimetaja peab kirjeldama unikaalset haaret; otsustage ja dokumenteerige, millist tava kasutatakse.
+- **Madalama numbri käsitlemine alati paremana.** Avatud lõunaklubi võidab intensiivset juhtumikorraldusteenust kulus abisaaja kohta alati, sest kedagi kergelt puudutada maksab vähem. See ei ütle midagi selle kohta, kumb toob naela kohta kaasa püsivama muutuse.
+- **Nimetajate vaikne vahetamine aruannete vahel.** Kulu abisaaja kohta, mida ühes aastaaruandes esitatakse „registreerunute“ ja järgmises „lõpetanute“ alusel, ei ole aasta-aastalt võrreldav; nimetage nimetaja iga kord.
 
 ## Allikad
 

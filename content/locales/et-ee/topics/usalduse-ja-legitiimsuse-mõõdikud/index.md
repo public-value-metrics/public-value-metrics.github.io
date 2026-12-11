@@ -1,83 +1,70 @@
 # Usalduse ja legitiimsuse mõõdikud
 
-Legitiimsus ja toetus on üks kolmeST jalGaST Mark Moore'i "strateegiliseS kolmnurGaS" *Creating Public Value*'S (1995) — koos avaLikU väärtuse enDaGa ja operatiivSe kapatsiteediGa — ja see on jalg, mis jäetaKse kõige sagedamini mõõtmaTA, sest erinevalt eelArveSt või väljundi-loenDuSest, legitiimsuSel ei ole mingit obviousLt üksikut arvu kinnitatuD sellELe. Usalduse ja legitiimsuse mõõdikud on proksi-mõõdikuTe pere, mida valitsused kasutavad sellE lünga täiTmiSeKs: institutSioonILised usaldusuuringud, järelevalve-organi usalduShinnangud, kaebuse- ja apellatsioonI-andmed, ja poliitiliseD/seadusAndliKud toetuS-indikaatorid.
+Legitiimsus ja toetus on üks Mark Moore'i „strateegilise kolmnurga“ kolmest jalast raamatus *Creating Public Value* (1995) — avaliku väärtuse enda ja operatiivse võimekuse kõrval —, ja see on jalg, mis jääb kõige sagedamini mõõtmata, sest erinevalt eelarvest või väljundite arvust ei ole legitiimsusel ilmset ühte numbrit. Usalduse ja legitiimsuse mõõdikud on asendusmõõdikute perekond, mida valitsused selle lünga täitmiseks kasutavad: institutsionaalse usalduse küsitlused, järelevalveasutuste usaldushinnangud, kaebuste ja edasikaebuste andmed ning poliitilise/seadusandliku toetuse näitajad.
 
 ## Miks see on oluline
 
-Moore'i argument on, et avalik juht, kes tarnib rigi väärtust, kuid kaotab poliitilise ja avaliku legitiimsuse, kaotab aja jooksul autoriseeriva keskkonna, mida vajatakse selle tarnimise jätkamiSeKs — rahastamine kärbitaKse, mandaadid kitsEneVad, ja teenust jäetaKse nälga, ükskõik, kui head on selle tulemused. Legitiimsus ei ole seetõttu PR-eelMõtE, mis on boltitud tarne-scorecardiLe; see on kandEv sisend sellELe, kas missioon saaB üldSe jätkuda, mis on, miks see istuB koEkvivalentSe perspektiiviNa [avaliku väärtuse scorecard'is](../avaliku-väärtuse-scorecard/), mitte allMärkuSeNa. OECD "Trust in Government"-uuringu-programm on juhtiv tvär-rahvusLik katse sellE kvantifitseerimiSeKs: see jälgib kodanike osaKaalu üle OECD-liikmesRiikide, kes ütlevad, et omaVad usaldust oma rahvusLikuSSE valitsuSeSSE, ja selle pikaAjaline andmeStik näitab, usaldus on hästi tundLik šokkideLe — nii 2008-finantsKriis kui COVID-19-pandeemia tootsid järSkE rahvusLikU-tasandi kõikumiSi, sageli järGneDes ainult osalisELe taastumiSeLe, kusjuures OECD oma analüüs leiab konsistentSelt, et tajutuD *kompetentsus* (tarnib valitsus, mida see ütleb, et tarnib) ja tajutuD *õiglus/integriteeT* (nähtaKse valitsust tegutsemas korruptsioonita või favoritismiTa) on kaks tugevaimAD usaldus-figuuri driverIt, erinevaD rahulolusT mistahes üksiKU transaktsiooniGa. Valitsused üritavad üha enam operatsionaliseerida legitiimsuSt ka granulaarseMal tasandiL — Ühendkuningriigi sõltumAtud regulaatorid ja inspektoraadid (National Audit Office, Parliamentary and Health Service Ombudsman, sektorI-regulaatorid nagu Ofsted ja Care Quality Commission) funktsioneerivad institutsionaliseeritud legitiimsus-kontrolliDeNa, konverteeriDES "usaldab avalikkus veel sedA teenust" audiTeeritaVaTeKs hinnanguTeKs.
+Moore'i argument on, et avalik juht, kes toob päris väärtust, kuid kaotab poliitilise ja avaliku legitiimsuse, kaotab lõpuks volitava keskkonna, mida on vaja selle edasiseks pakkumiseks — rahastust kärbitakse, mandaate kitsendatakse ja teenus jääb nälga olenemata sellest, kui head on selle tulemused. Legitiimsus ei ole seega tarnetulemuskaardile külge poltitud suhtekorralduslik järelmõte; see on kandev sisend selle kohta, kas missioon saab üldse jätkuda, mistõttu on see [avaliku väärtuse tulemuskaardis](../avaliku-väärtuse-tulemuskaart/) võrdväärne vaatenurk, mitte joonealune märkus. OECD küsitlusprogramm „Trust in Government“ on juhtiv riikidevaheline katse seda kvantifitseerida: see jälgib nende kodanike osakaalu OECD liikmesriikides, kes ütlevad, et usaldavad oma riigi valitsust, ja selle pikaajalised andmed näitavad, et usaldus on šokkide suhtes väga tundlik — nii 2008. aasta finantskriis kui ka COVID-19 pandeemia tekitasid järske riigitasandi kõikumisi, millele järgnes sageli vaid osaline taastumine, kusjuures OECD analüüs leiab järjekindlalt, et tajutud *pädevus* (kas valitsus teeb seda, mida ütleb) ja tajutud *õiglus/aususus* (kas valitsust nähakse tegutsemas korruptsiooni ja soosimiseta) on usaldusnäitaja kaks tugevaimat mõjutajat, eraldiseisvana rahulolust ühegi üksiku tehinguga. Valitsused püüavad legitiimsust üha enam ka detailsemal tasandil operatsionaliseerida — Ühendkuningriigi sõltumatud regulaatorid ja inspektsioonid (National Audit Office, Parliamentary and Health Service Ombudsman, sektoriregulaatorid nagu Ofsted ja Care Quality Commission) toimivad institutsionaliseeritud legitiimsuskontrollidena, muutes küsimuse „kas avalikkus usaldab seda teenust endiselt“ auditeeritavateks hinnanguteks.
 
 ## Arvutus
 
-Usaldus ja legitiimsus on raamistikuLinE teema, mille kasutataVaD kvantitatiivseD proksiD on:
+Usaldus ja legitiimsus on raamistikukujuline teema, mille kasutatavad kvantitatiivsed asendajad on:
 
 ```
-InstitutSioonILine usaldusIndeks (OECD-stiiL)
-  = % uurinGu-respondenTideST, kes vastavad "jah"
-    usaldus-valitsuSeSSE-küsimuSeLe, jälgituD üle aja,
-    lahtiJaotatuD demograafiliSE grupI järGi
+Institutsionaalse usalduse indeks (OECD-stiilis)
+  = küsitlusele vastanute %, kes vastavad valitsuse usaldamise küsimusele „jah“,
+    jälgituna ajas, eristatuna demograafiliste rühmade kaupa
 
-Legitiimsuse-proksi-setT (mitte-ühEgi üksik arv asendab
-konstrukti):
-  - ÜlesHoitud kaebused 1000 teenuSe-kasutaja kohta
-    (ombudsmani või siseMise kaebuse-andmed)
-  - Juriidilise-läbivaatuSe/apellatsioonI eduKuse-määr
-    vastu organI otsustE
-  - SõltumAtu regulaatori/inspektoraadi-hinnang (nt
-    "suurepärane" kuni "ebapiisav"-bänDid)
-  - SeadusAndliKU/järelevalve-komitee usaldus-hääletused
-    või kriitiLiSE raporti-sagedus
-  - Teabevabaduse-taotluSe volümen ja avaldamiSe-/
-    keeldumiSe-määr, proksiNa tajutuD transparentsusELe
+Legitiimsuse asendajate kogum (ükski üksik number ei asenda konstrukti):
+  - Rahuldatud kaebused 1000 teenuse kasutaja kohta (ombudsmani või sisemised kaebuste andmed)
+  - Kohtuliku kontrolli / edasikaebuste edukuse määr asutuse otsuste vastu
+  - Sõltumatu regulaatori/inspektsiooni hinnang (nt vahemikud „suurepärane“ kuni „ebapiisav“)
+  - Seadusandliku/järelevalvekomisjoni usaldushääletused või kriitiliste aruannete sagedus
+  - Teabenõuete maht ning avalikustamise/keeldumise määr kui tajutud
+    läbipaistvuse asendaja
 
-Legitiimsus on korrobOreeritud, mitte arvutatuD: kaitstAv
-legitiimsuSe-hinnang trianguleerib mitu ülalOlevaST
-sõltumatA ühEst proksiST tuginemiSe asemel.
+Legitiimsust kinnitatakse, mitte ei arvutata: kaitstav legitiimsuse hindamine
+trianguleerib mitme ülaltoodu vahel, selle asemel et toetuda ühele asendajale.
 ```
 
 ## Läbitöötatud näide
 
-**RiikliK maksuAmet**: legitiimsuSe-triangulatSioon aastaSe avaliku-väärtuse-raporti jaoks.
+**Riiklik maksuamet**: legitiimsuse trianguleerimine iga-aastase avaliku väärtuse aruande jaoks.
 
 ```
-OECD-stiiL usaldus-proksi (osakondA-spetsiifiline usaldus-
-uuring):
-  58% respondentideST ütleb, et usaldaVad ametit "kohelDa
-  mind fair" (langenud 64%-lt kaks aastat varem)
+OECD-stiilis usalduse asendaja (ametipõhine usaldusküsitlus):
+  58 % vastanutest ütleb, et nad usaldavad ametit „kohtlema mind õiglaselt“ (kaks
+  aastat varem 64 %)
 
-KaebusE-andmed:
-  ÜlesHoitud kaebused: 4,2 1000 maksuMaksja-interaktsiooni
-  kohta (tõuSnud 3,1-lt 1000 kohta)
+Kaebuste andmed:
+  Rahuldatud kaebused: 4,2 1000 maksumaksjaga suhtluse kohta (varem 3,1 1000 kohta)
 
-OmbudsmanI-suunamised:
-  SuunamiSed sõltumAtuLe Adjudicator's Office'iLe: 1850
-  aastaS, millest 61% üleSHoitud täielikult või osaliselt
-  vastu ametiLe (tõuSnud 48%-lt eelmisel aastal)
+Ombudsmani suunamised:
+  Suunamised sõltumatusse Adjudicator's Office'isse: aasta jooksul 1850, millest
+  61 % rahuldati täielikult või osaliselt ameti vastu (eelmisel aastal 48 %)
 
-Loetuna kõigi kolme üle: usaldus langeb, üleSHoitud kaebused
-tõusevad, ja sõltumAtuD ombudsmani-fund koNVergeeruvaD
-ameti vastu üha enam — kolm sõltumatuD signaali, mis
-koNVergeeruvaD samale suunale, mis muudab selle
-usaldusVäärseKs legitiimsuSe-fundiKs, mitte noise'iKs üheS
-seeriaS.
+Kõiki kolme koos lugedes: usaldus langeb, rahuldatud kaebused kasvavad ja
+sõltumatu ombudsmani otsused on üha sagedamini ameti vastu —
+kolm sõltumatut signaali, mis koonduvad samas suunas, ja just see muudab
+selle usaldusväärseks legitiimsusjärelduseks, mitte müraks ühes aegreas.
 ```
 
-Üks nendest numbrideST, mis liigub, oleks nõrK tõenD; kolm sõltumatuD mõõdikut, mis liiguvad koos samal perioodil, on mustEr, mis muudab legitiimsuSe-väite kaitstavaKs.
+Ühe sellise näitaja liikumine oleks nõrk tõend; kolme sõltumatu mõõdiku koos liikumine sama perioodi jooksul on muster, mis muudab legitiimsusväite kaitstavaks.
 
 ## Seos tarkvaraarendusega
 
-Legitiimsuse-mõõdikud toodetakse harva üksikU meeskonna dashboardiST, mis on ise disaini-lektsioon: ehita raporteerimisPipelineid, mis saavad sisseVõtta ja ühildada andmeid sõltumatuTeST välisteST allikaTeST (ombudsmani-juhtumiSüsteemid, regulaatori-hinnangu-feedid, uuringu-teenuSepakkujaD), selle asemel, et arhitekteerida legitiimsuSe-raporteerimiSt ainult-sisemiSeKs mõõdikuKs, sest sisemiSelt-sourceeritud legitiimsuSe-väited ("hindame end usaldusVäärseKs") kannaVad vähE tõenDuSLikKu kaalU — sama sõltumatuSe-probleem, mida märgiti legitiimsuSe-perspektiiviLe [avaliku väärtuse scorecard'is](../avaliku-väärtuse-scorecard/). Kaebuste- ja apellatsioonI-andmePipelineid väärivaD sama andmeKvaliteedi-rangust kui mistahes tulemuSe-pipeline, mis toidab [tasumise-tulemuste-eest](../tasumine-tulemuste-eest-ja-sotsiaalsed-mõjuvõlakirjad/)-lepinguid, sest alaRaporteeritud või halvasti-kategoriseeritud kaebuse-andmestik vaikselt alaHindab legitiimsuSe-probleemi, enne kui see saab nähtavaKs usaldus-uuringuS aasta hiljem. Vaata [kodaniku rahulolu mõõdikud](../kodaniku-rahulolu-mõõdikud/) transaktsiooni-tasandi vastE jaoks sellELe institutsiooni-tasandi mõõdikuLe, ja [avalik väärtus](../avalik-väärtus/) Moore'i täieliku strateegiliSe-kolmnurga-raamistikU jaoks, millELe see jalg kuulub.
+Legitiimsusmõõdikuid toodab harva ühe meeskonna töölaud, ja see ongi disainiõppetund: ehitage aruandlustorud, mis suudavad vastu võtta ja ühildada andmeid sõltumatutest välisallikatest (ombudsmani juhtumihaldussüsteemid, regulaatorite hinnangute vood, küsitlusfirmad), selle asemel et kujundada legitiimsuse aruandlus ainult sisemise mõõdikuna, sest sisemiselt pärinevatel legitiimsusväidetel („hindame end usaldusväärseks“) on vähe tõendusjõudu — sama sõltumatuse probleem, mida märgiti [avaliku väärtuse tulemuskaardi](../avaliku-väärtuse-tulemuskaart/) legitiimsuse vaatenurga puhul. Kaebuste ja edasikaebuste andmetorud väärivad sama andmekvaliteedi rangust kui iga tulemustoru, mis toidab [tulemuste eest tasumise](../tasumine-tulemuste-eest-ja-sotsiaalse-mõju-võlakirjad/) lepinguid, sest alaraporteeritud või halvasti kategoriseeritud kaebuste andmestik alahindab vaikselt legitiimsusprobleemi, enne kui see aasta hiljem usaldusküsitluses nähtavaks muutub. Vt [kodanike rahulolu mõõdikud](../kodanike-rahulolu-mõõdikud/) selle institutsiooni tasandi mõõdiku tehingutasandi vaste kohta ja [avalik väärtus](../avalik-väärtus/) Moore'i täieliku strateegilise kolmnurga raamistiku kohta, kuhu see jalg kuulub.
 
 ## Lõksud
 
-- **Rahulolu käsitlemine proksi'na legitiimsuSeLe.** Kodanik saab olla rahul üksikU transaktsiooni interfeiSiGa, usaldamaTa institutSiooni üldSelt (või vastuPidi) — vaata [kodaniku rahulolu mõõdikud](../kodaniku-rahulolu-mõõdikud/) selle kohta, miks need kaks peavad olema raporteeritud eraldi.
-- **Tuginemine üksikuLe iseRaporteeritud mõõdikuLe.** Sisemiselt-juhitud usaldusuuring sõltumatuTa korrobOratSioonita (ombudsmani-andmed, regulaatori-hinnangud) on lihtsaLt lahutaDA iseHindamiSeNa; trianguleeri.
-- **Demograafilise lahtiJaotuSe ignoreerimine.** AgregeeritUD rahvusLikuD usaldus-numbrid võivad maskeerida teravalT lahkneVat legitiimsuSt spetsiifiliSte grupiDe seas (vanuSe, etnilisuSe, sissetuleku, või regiooni järGi) — OECD oma Trust-in-Government-väljaanded lahtiJaotuvad täpselt sellE põhjuSeL.
-- **Üheainsa šoki-põhjustuD dukkerti lugemine permanentSeKs trendiKs.** UsaldusE-numbrid liiguvad teravalt kriiside ümber (finantsKrahh, pandeemiad, high-profile-skandaaliD) ja taastuvaD osaLiselt; üksik post-šoki-andmePunkt ei peaks olema ekstrapoleeritud pikaAjaliSeKs languSeKs lisaAndmeTa.
+- **Rahulolu käsitlemine legitiimsuse asendajana**: kodanik võib olla rahul üksiku tehingu liidesega, usaldamata samal ajal institutsiooni tervikuna (või vastupidi) — vt [kodanike rahulolu mõõdikud](../kodanike-rahulolu-mõõdikud/) selle kohta, miks neid kahte tuleb raporteerida eraldi.
+- **Ühele enda raporteeritud mõõdikule tuginemine**: sisemiselt läbiviidud usaldusküsitlust ilma sõltumatu kinnituseta (ombudsmani andmed, regulaatori hinnangud) on lihtne kõrvale lükata enda hindamisena; trianguleerige.
+- **Demograafilise eristamise eiramine**: riiklikud koondusaldusnäitajad võivad varjata järsult lahknevat legitiimsust konkreetsetes rühmades (vanuse, etnilise kuuluvuse, sissetuleku või piirkonna järgi) — OECD enda Trust in Government väljaanded eristavad just sel põhjusel.
+- **Ühe šokist tingitud languse lugemine püsiva suundumusena**: usaldusnäitajad liiguvad kriiside ümber järsult (finantskrahhid, pandeemiad, kõrgetasemelised skandaalid) ja taastuvad osaliselt; ühte šokijärgset andmepunkti ei tohiks ilma rohkemate andmeteta pikaajaliseks languseks ekstrapoleerida.
 
 ## Allikad
 
-- Mark H. Moore, *Creating Public Value: Strategic Management in Government*, Harvard University
-  Press, 1995.
+- Mark H. Moore, *Creating Public Value: Strategic Management in Government*, Harvard University Press, 1995.
 - OECD, "Trust in Government." <https://www.oecd.org/en/topics/trust-in-government.html>
-- Parliamentary and Health Service Ombudsman, annual casework statistics.
+- Parliamentary and Health Service Ombudsman, iga-aastane juhtumistatistika.
   <https://www.ombudsman.org.uk/>

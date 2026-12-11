@@ -1,61 +1,51 @@
 # Sotsiaalse kapitali mõõdikud
 
-SotsiaalsE kapitali mõõdikud kvantifitseerivaD võrgustikud, usalduSe, ja kodaniku-osaleMise, mis laseVaD kogukonDaL ja institutsioonidEl funktsioneerida efektiivSelt — "ühendav kude," millel ei ole mingit rea mistahes balanSS-arveL, kuid mis nähtavalt kollapseerib kulu ja friktsiooni, kui kohal, ja nähtavalt tõstab selle, kui puudub. Moderne raamistuS tuleB Robert Putnam'i "Bowling Alone" (2000) raamatuST, mis eristaS binDimiSe-kapitali (sidemed sarnaseS grupiS) brändimiSe-kapitaliST (sidemed üle erinevaTe grupiDe); Ühendkuningriigi Office for National Statistics on sellest ajaST ehitanud seiSva indikaatori-setti selle jälgimiSeKs rahVuslikult.
+Sotsiaalse kapitali mõõdikud kvantifitseerivad võrgustikke, usaldust ja kodanikuosalust, mis võimaldavad kogukondadel ja institutsioonidel tõhusalt toimida — „sidekude“, millel pole üheski bilansis rida, kuid mis olemasolu korral kulusid ja hõõrdumist nähtavalt vähendab ning puudumisel nähtavalt suurendab. Kaasaegne raamistus pärineb Robert Putnami raamatust „Bowling Alone“ (2000), mis eristas siduvat kapitali (sidemed sarnase rühma sees) ühendavast kapitalist (sidemed erinevate rühmade vahel); Ühendkuningriigi Office for National Statistics on sestpeale loonud alalise näitajate kogumi selle riiklikuks jälgimiseks.
 
 ## Miks see on oluline
 
-Putnam'i keskne empiiriline väide — dokumenteeritud langeVaGa amerikA kodaniku-assotsiatSiooni-liikmesuSeGa, kiriku-kohalkäimisEGa, ja unioni-osaleMiSeGa üle hilise kahekümnenDa sajandi — oli, et sotsiaalne kapital prognoosib tulemusi, konventSionaalsEl ekonoomikal on raske seletaDa: madalaM kriminaalsuS, parem lapse-heaolu, efektiivseM kohalik valitsus, kiireM majanDuslik taastumine šokiDe järel. BinDimiSe-kapital (tugevaD sidemed tihEdaS grupiS) on hea vastastikuSeLe toeLe, kuid saaB kalkiNeeruDa insulaarsuSeKs; BrändimiSe-kapital (nõrgeMad sidemed üle erinevaTe grupiDe) on, mis tüüpiliselt korreleerub võimaluSeLe ligiPääsuGa, informatSiooni-vooGa, ja institutsionaalSe usalduSeGa. ONS võttiS seda piisavalt tõsiselT, et ehitada rahVuslik indikaatori-raamistik — selle "Social Capital in the UK"-seeria (<https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/socialcapitalintheuk/latest>) jälgib neli pilarit: personaalseD suhted, sotsiaalseD-võrgustikE-tugi, kodaniku-engagement, ja usaldus ja koopEratiivsED normid, igaüKs ehitatud väljaKujunenuD uuringuKüsimusteST (Community Life Survey, Understanding Society). RiiklikuTeLe digiTeenustELe on sotsiaalne kapital topelt-relevantne: see on nii tulemus, millE suunas mõned programmid proOvivaD ehitada (kogukonna-vastupanuvõime-rahastuS, sotsiaalnE recept-kirjutamine), kui sisend, mis määrab, kui hästi teenust tegelikult adopteeritakse — teenus, mis on rulliTuD kõrgE-usaldusE, hästi-võrgustatuD kogukonDaSSE, levib mouth-to-mouth viisil, mida identiliNe teenus madalA-usaldusE-alaL ei teeb.
+Putnami keskne empiiriline väide — dokumenteeritud USA kodanikuühenduste liikmeskonna, kirikus käimise ja ametiühingutes osalemise vähenemisega kahekümnenda sajandi lõpul — oli, et sotsiaalne kapital ennustab tulemusi, mida tavapärane majandusteadus vaevalt seletab: väiksem kuritegevus, parem laste heaolu, tõhusam kohalik omavalitsus, kiirem majanduslik taastumine pärast šokke. Siduv kapital (tugevad sidemed tihedalt seotud rühma sees) on hea vastastikuseks toeks, kuid võib kivistuda sissepoole pöördumiseks; ühendav kapital (nõrgemad sidemed erinevate rühmade vahel) on see, mis tavaliselt korreleerub juurdepääsuga võimalustele, teabevooga ja institutsionaalse usaldusega. ONS võttis seda piisavalt tõsiselt, et ehitada riiklik näitajate raamistik — tema sari „Social Capital in the UK“ (<https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/socialcapitalintheuk/latest>) jälgib nelja sammast: isiklikud suhted, sotsiaalse võrgustiku tugi, kodanikuosalus ning usaldus ja koostöönormid, millest igaüks on ehitatud väljakujunenud küsitlusküsimustest (Community Life Survey, Understanding Society). Avaliku sektori digiteenuste jaoks on sotsiaalne kapital kahekordselt asjakohane: see on nii tulemus, mida mõned programmid püüavad üles ehitada (kogukonna vastupanuvõime rahastus, sotsiaalne retsept), kui ka sisend, mis määrab, kui hästi teenus tegelikult kasutusele võetakse — kõrge usalduse ja hea võrgustikuga kogukonnas käivitatud teenus levib suust suhu viisil, mida identne teenus madala usaldusega piirkonnas ei tee.
 
 ## Arvutus
 
 ```
-ONS nelja-pilari-raamistik (indikaatorid, illustratiivseD):
+ONS-i nelja samba raamistik (näitajad, illustratiivsed):
 
-PersonaalseD suhted:        % kelLel on keegi, kelLe peal
-                            toetudA kriisiS
-SotsiaalseD-võrgustikE-
-  tugi:                      % kes saaKsiD laenata raha
-                            sõpradelt/perekonnaST, kui
-                            vajalik
-Kodaniku-engagement:         % kes vabaTahtlikuSid või
-                            võttiD kodaniku-tegevuse osa
-                            viimaseL 12 kuuL
-Usaldus ja koopEratiivseD
-  normid:                   % kes nõustuvaD "enamik
-                            inimesi saab usaldada"
+Isiklikud suhted:             % kellel on kriisis keegi, kellele toetuda
+Sotsiaalse võrgustiku tugi:   % kes saaksid vajadusel sõpradelt/perelt raha laenata
+Kodanikuosalus:               % kes tegid viimase 12 kuu jooksul vabatahtlikku tööd või kodanikutegevust
+Usaldus ja koostöönormid:     % kes nõustuvad, et „enamikku inimesi võib usaldada“
 
-Mitte ükS ONS-komposiiT-skoor ei ole avaldatuD — pilariD
-raporteeritakse eraldi, tahtLikuLt, sest nende aggregeerimine
-üheKs indeksiKs peiDaKs, millinE spetsiifiline pilar on nõrK.
+ONS ei avalda ühtegi koondskoori — sambaid raporteeritakse teadlikult
+eraldi, sest nende koondamine üheks indeksiks peidaks, milline konkreetne
+sammas on nõrk.
 
-Putnam'i binDimiSe-/brändimiSe-jaotuS (raamistik, ei formula):
-  binDimiSe-kapital ≈ sidemeTE densiteet homogeenseS grupiS
-  brändimiSe-kapital ≈ sidemeTE frekvents/tugevuS üle
-                       distinktSeteSt grupideSt
+Putnami siduva/ühendava jaotus (raamistik, mitte valem):
+  siduv kapital ≈ sidemete tihedus homogeense rühma sees
+  ühendav kapital ≈ sidemete sagedus/tugevus erinevate rühmade vahel
 ```
 
 ## Läbitöötatud näide
 
-**Kvartali sotsiaalsE-kapitali-snapShot**: Community-Life-Survey-stiiLinE poll kohaliKuST alaST leiuB 78 % omab kedagi, kelLe peal toetudA kriisiS (personaalseD suhted), 61 % saaKsiD laenata raha, kui vajalik (võrgustikU-tugi), 24 % vabaTahtlikuSid viimaseL aastaL (kodaniku-engagement), ja 41 % nõustuvaD "enamik inimesi saab usaldada" (usaldus ja normid) — versus rahVuslikuD keskmised roughLy 85 %, 70 %, 30 %, ja 45 % vastavalt (illustratiivne, kalibreeri vastu praeguSeLe ONS-bülletäänile). Ala alaIndekseerub igAl pilariL, kuid kõige teravaMalt usalduSeL (41 % vs. 45 % rahVuslik, 4-punkti-lünk) ja kodaniku-engagementiL (24 % vs. 30 %, 6-punkti-lünk) — flageeriDes kodaniku-engagementi, ei usalDust, suurimAKs relatiivsEKs puudujäägiKs, väärT sihitud investeeringut (kogukonna-grAndiProgramm, näiteks), ei generiList "ehita usaldust"-initsiatiivi.
+**Naabruskonna sotsiaalse kapitali hetkeülevaade**: Community Life Survey stiilis kohaliku piirkonna küsitlus leiab, et 78 %-l on kriisis keegi, kellele toetuda (isiklikud suhted), 61 % saaks vajadusel raha laenata (võrgustiku tugi), 24 % tegi möödunud aastal vabatahtlikku tööd (kodanikuosalus) ja 41 % nõustub, et „enamikku inimesi võib usaldada“ (usaldus ja normid) — võrreldes riiklike keskmistega vastavalt ligikaudu 85 %, 70 %, 30 % ja 45 % (illustratiivne, kalibreerige kehtiva ONS-i bülletääni järgi). Piirkond jääb alla igas sambas, kuid kõige teravamalt usalduses (41 % vs. 45 % riiklikult, 4-punktine lõhe) ja kodanikuosaluses (24 % vs. 30 %, 6-punktine lõhe) — tuues esile kodanikuosaluse, mitte usalduse, kui suurima suhtelise puudujäägi, mis väärib sihitud investeeringut (näiteks kogukonnatoetuste programm), mitte üldist „usalduse loomise“ algatust.
 
-**BinDimine vs. brändimine, teenuseDisain**: tööProgramm tihedalt-seotuD kogukonnas leiab, et suunamised reisivaD kiiresti kogukonna sees (kõrgE binDimise-kapital: sõna levib päevadeGa), kuid programm vaeVleB jõuDmiseGa elanikuTeNi väljaspool selle võrgustikku (madal brändimise-kapital: optagelse väljaspool tuumA-kogukonDa on läheDal nullile kuuDe järel). Fiks, mida see implitseerib, ei ole "rohkem marketingut," vaid tahtLikult ehitAda brändimiSe-sidemeid — partnerLuS organisatsioonideGa, mis istuVaD *väljaspool* olemasolevaT võrgustikKu, sest binDimiSe-kapital üksi ei saaKs lahendaDa brändimiSe-kapitali-probleemi.
+**Siduv vs. ühendav, teenuse disain**: tööhõiveprogramm tihedalt seotud kogukonnas leiab, et suunamised levivad kogukonna sees kiiresti (kõrge siduv kapital: sõna levib päevadega), kuid programm ei jõua hästi selle võrgustiku väliste elanikeni (madal ühendav kapital: kasutuselevõtt väljaspool põhikogukonda on kuude möödudes nullilähedane). Sellest tulenev lahendus ei ole „rohkem turundust“, vaid teadlikult ühendavate sidemete ehitamine — partnerlus organisatsioonidega, mis asuvad olemasolevast võrgustikust *väljaspool*, sest siduv kapital üksi ei suuda ühendava kapitali probleemi lahendada.
 
 ## Seos tarkvaraarendusega
 
-- DigiTaalseD platvormid, mis ruuTivaD vastastikust abi, vabaTahtlikuSt, või kogukonna-grAnte ("lokaalnE-ühendaja"-teenus, näiteks), ehitavaD literAalseLt brändimiSe-kapitali-infrastruktuuri; nende eduKuSe-mõõdik peaks olema tehtud ühenduste võrgustikU-mitmekesisus, ei lihtsalt transaktsioonI-loenDus — vaata [valitsus-kui-platVorm](../valitsus-kui-platvorm/) laieMa mustri jaoks infrastruktuuriST, millE peal teised ehitavaD väärtust.
-- Kus programmi muutuSe-teooria explicit sihib sotsiaalsEt kapitali tulemuSeNa (kogukonna-vastupanuvõime-fond, sotsiaalnE-recept-kirjutamise-teenus), peaks selle [muutuSe teooria](../muutuse-teooria/) ja [logikMudel](../logiline-mudel/) nimetama spetsiifilisE pilari (usaldus, kodaniku-engagement, võrgustikU-tugi), mida see eeldab liigutama, selle asemel, et kasutada diferentseerimaTa "ehita kogukonda"-tulemust, mida ei saaB mõõta vastu ONS-baasJoonele.
-- SotsiaalsE-kapitali-indikaatorid on kasulik õiglusE-lätS koos [Index of Multiple Deprivation'iGa](../mitmekordse-puuduse-indeks/): ala saaB olla sissetulek-puudulik, kuid sotsiaalselt rikas, või vastuPidi, ja need kaks osutaVaD väga erinevateLe interventsioonidELe.
+- Digiplatvormid, mis vahendavad vastastikust abi, vabatahtlikku tööd või kogukonnatoetusi (näiteks „kohaliku ühendaja“ teenus), ehitavad sõna otseses mõttes ühendava kapitali taristut; nende edumõõdik peaks olema loodud ühenduste võrgustiku mitmekesisus, mitte ainult tehingute arv — vt [valitsus kui platvorm](../valitsus-kui-platvorm/) laiema mustri kohta taristust, millele teised väärtust ehitavad.
+- Kui programmi muutuse teooria sihib sotsiaalset kapitali selgesõnaliselt tulemusena (kogukonna vastupanuvõime fond, sotsiaalse retsepti teenus), peaksid tema [muutuse teooria](../muutuse-teooria/) ja [loogikamudel](../loogikamudel/) nimetama konkreetse samba (usaldus, kodanikuosalus, võrgustiku tugi), mida see loodab liigutada, mitte eristamata „kogukonna ehitamise“ tulemust, mida ei saa ONS-i lähtetaseme suhtes mõõta.
+- Sotsiaalse kapitali näitajad on kasulik võrdsuse lääts [mitmekordse puuduse indeksi](../mitmekordse-puuduse-indeks/) kõrval: piirkond võib olla sissetuleku poolest puudust kannatav, kuid sotsiaalselt rikas, või vastupidi, ja need kaks osutavad väga erinevatele sekkumistele.
 
 ## Lõksud
 
-- **Nelja ONS-pilari kollapseerimine üheKs komposiiT-skooriKs.** ONS tahtLikult ei tee sedA; üksik numbEr peiDaB, millinE spetsiifiline pilar veab madalaT skoori, ja keskmistAmine maskeerib kogukonda, mis on kõrgE-usaldus, kuid kodaniKult-uEngageeritud versus üks, mis on vastuPidinE.
-- **Eeldamine, et sotsiaalne kapital on alati hea.** TihE binDimiSe-kapital insulaarseS grupiS saaB aktiivSelt resisteerida välisEle institutsioonideLe (sealhulgas riiklikuLe teenustELe); Putnam'i oma analüüs käsitleb binDimist ja brändimist erinevaTeKs hüveTeKs erinevateGa, mõnikord konflikteeruVateGa efektideGa.
-- **UuringU-põhisTe sotsiaalsE-kapitali-mõõdikuTe kasutamine reaalaegSe operatiivSe mõõdikuNa.** AlusOlevad uuringud (Community Life Survey, Understanding Society) jooksevaD aastaselt või harvemiNi; käsitle sotsiaalsE-kapitali-andmeId aeglaselt-liikuVa kontekstuaalsE indikaatoriNa, ei midagi, mida teenuse-dashboard saaB uuendaDA iga nädal.
+- **ONS-i nelja samba kokkusurumine üheks koondskooriks** — ONS teadlikult seda ei tee; üks number peidab, milline konkreetne sammas madalat tulemust põhjustab, ja keskmistamine varjab kogukonda, mis on kõrge usaldusega, kuid kodanikuna passiivne, võrreldes vastupidisega.
+- **Eeldus, et sotsiaalne kapital on alati hea** — tihe siduv kapital sissepoole pöördunud rühmas võib aktiivselt vastu seista välistele institutsioonidele (sealhulgas valitsuse teenustele); Putnami enda analüüs käsitleb siduvat ja ühendavat kapitali erinevate hüvedena, millel on erinevad, mõnikord vastuolulised mõjud.
+- **Küsitluspõhiste sotsiaalse kapitali mõõdikute kasutamine reaalajas operatiivmõõdikuna** — aluseks olevad küsitlused (Community Life Survey, Understanding Society) toimuvad kord aastas või harvemini; käsitlege sotsiaalse kapitali andmeid aeglaselt liikuva kontekstinäitajana, mitte millegi sellisena, mida teenuse töölaud saab iga nädal uuendada.
 
 ## Allikad
 
-- Putnam RD. "Bowling Alone: The Collapse and Revival of American Community." Simon & Schuster,
-  2000.
+- Putnam RD. "Bowling Alone: The Collapse and Revival of American Community." Simon & Schuster, 2000.
 - ONS. "Social capital in the UK: bulletins."
   <https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/socialcapitalintheuk/latest>
 - Department for Digital, Culture, Media & Sport. "Community Life Survey" (annual).

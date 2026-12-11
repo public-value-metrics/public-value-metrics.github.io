@@ -1,78 +1,70 @@
 # Kontrafaktuaalne analüüs
 
-Kontrafaktuaal on hinnang selle kohta, mis oleks juhtunud interventsiooni puudumisel. Selle puudumisel ei saa vaadeldud muutust programmi käivitamise järel eristada muutusest, mis oleks juhtunud niikuinii — ei kontrafaktuaali, ei efekti tõendIt, ükskõik kui veenvad enne-ja-pärast numbrid näivad. HM Treasury Magenta Book käsitleb usutava kontrafaktuaali konstrueerimist mõjuHindamise kesksE metodoloogilisE ülesandeNa, olulisema kui mistahes muu üksik disainiValik.
+Kontrafaktuaal on hinnang sellele, mis oleks juhtunud ilma sekkumiseta. Ilma selleta ei saa programmi käivitamise järel täheldatud muutust eristada muutusest, mis oleks toimunud niikuinii — ei kontrafaktuaali, ei tõendit mõjust, ükskõik kui veenvad „enne ja pärast“ numbrid ka ei paistaks. HM Treasury Magenta Book peab usaldusväärse kontrafaktuaali konstrueerimist mõjuhindamise keskseks metodoloogiliseks ülesandeks, mis on olulisem kui ükski teine üksik disainivalik.
 
 ## Miks see on oluline
 
-"Kuritegevus langes 15 % aastal pärast programmi sisseViimist" ei ole tõend, et programm töötas, kui sa ei tea, mis oleks kuritegevusega juhtunud ilma selleta — kuritegevus võis langeda 20 % niikuinii seoseta majanduslike või demograafiliste trendide tõttu, mis tähendab, et programm tegelikult tegi asjad halvemaks kontrafaktuaali suhtes, hoolimata raw numbri paranemisest. See on üks levinum analüütiline viga avaliku sektori ja sotsiaalsektori mõjuVäidetes: enne/pärast võrdluse eksitav käsitlemine põhjuslikkuse tõendina. Magenta Book on selgeSõnaline, et mõjuHindamine eksisteerib kontrafaktuaalse küsimuse vastamiseks — "mis erinevuse see interventsioon tegi?" — ja selle vastamine nõuab hindamist, mitte ainult kirjeldamist, maailmast, mis ei juhtunud.
+„Kuritegevus langes aasta jooksul pärast programmi käivitamist 15 %“ ei ole tõend, et programm toimis, kui te ei tea, mis oleks kuritegevusega ilma selleta juhtunud. Kuritegevus oleks võinud seosetute majanduslike või demograafiliste suundumuste tõttu langeda niikuinii 20 %, mis tähendab, et programm tegi kontrafaktuaaliga võrreldes asja tegelikult halvemaks, kuigi toornumber paranes. See on avaliku ja sotsiaalsektori mõjuväidete kõige levinum analüütiline viga: enne-pärast-võrdluse pidamine põhjuslikkuse tõendiks. Magenta Book ütleb selgesõnaliselt, et mõjuhindamine on olemas kontrafaktuaalsele küsimusele vastamiseks — „mis vahet see sekkumine tegi?“ — ning et sellele vastamine nõuab maailma, mida ei juhtunud, hindamist, mitte ainult kirjeldamist.
 
-Erinevad meetodid konstrueerivad kontrafaktuaali erineva usalduseAstmega, ja valitsuse hindamisJuhend rangjastab need vastavalt. JuhuslikustatuD KontrollituD Katsed (RCT-d), kus indiviidid või alad on juhuslikult määratud interventsiooni saama või mitte, toodavad tugevaimA kontrafaktuaali, sest juhuslikustamine kindlustab, et ravi- ja kontrollGrupid erinevad, keskmiselt, ainult interventsiooni saamise osas. Cabinet Office ja What Works Network on propageerinud RCT-sid üle Ühendkuningriigi avaliku poliitika alates 2012. aasta "Test, Learn, Adapt" raportist Behavioural Insights Team'ilt, täpselt sellepärast, et nõrgemad disainid on tundlikud segavaTeguriteLe — vaadeldud erinevus võib peegeldada, kes otsustas osaleda, mitte programmi efekti. Kus juhuslikustamine on ebaPraktiline või ebaEetiline (nagu see sageli on statutoorse õigustatuSE programmide puhul, või kogu-populatsiooni poliitikaMuutuste puhul), sätestab Magenta Book selgeSõnalise hierarhia nõrgematest, kuid ikkagi kasulikuST alternatiividest: sobitatud võrdlusGrupid, erinevuste-erinevuste (difference-in-differences) disainid, regressiooni-katkevus (regression discontinuity) sobivuSPiiride ümber, ja, viimase abinõuna, lihtne enne/pärast võrdlus — selgeLt märgistatud nõrgimA tõendiVormiNa, kalduv segama programmi efekti kõige muu efektiGa, mis muutus samal ajal.
+Eri meetodid konstrueerivad kontrafaktuaali eri kindlusega, ja valitsuse hindamisjuhised järjestavad need vastavalt. Randomiseeritud kontrollkatsed (RCT), kus inimesed või piirkonnad määratakse juhuslikult sekkumist saama või mitte, annavad tugevaima kontrafaktuaali, sest randomiseerimine tagab, et sekkumis- ja kontrollrühm erinevad keskmiselt ainult sekkumise saamise poolest. Cabinet Office ja What Works Network on edendanud RCT-sid kogu Ühendkuningriigi avalikus poliitikas alates Behavioural Insights Teami 2012. aasta aruandest „Test, Learn, Adapt“, just seepärast, et nõrgemad disainid on segavate tegurite suhtes haavatavad — täheldatud erinevus võib peegeldada seda, kes otsustas osaleda, mitte programmi mõju. Kui randomiseerimine on ebapraktiline või ebaeetiline (nagu see sageli on seadusjärgse õigusega programmide või kogu elanikkonda puudutavate poliitikamuudatuste puhul), esitab Magenta Book selge hierarhia nõrgematest, kuid siiski kasulikest alternatiividest: sobitatud võrdlusrühmad, erinevuste erinevuse (difference-in-differences) disainid, regressiooni katkemise disain abikõlblikkuse lävede ümber ja viimase abinõuna lihtne enne-pärast-võrdlus — selgelt märgitud kõige nõrgema tõendusvormina, mis kipub segi ajama programmi mõju kõige muu mõjuga, mis samal ajal muutus.
 
 ## Arvutus
 
-Kontrafaktuaalne raamistus, rakendatav kõigi meetodite üle:
+Kontrafaktuaalne raamistus, mis kehtib kõigi meetodite puhul:
 
 ```
-Hinnatud mõju = Tulemus(interventsiooniga) −
-                Tulemus(kontrafaktuaal: interventsioonita)
+Hinnanguline mõju = tulemus(sekkumisega) − tulemus(kontrafaktuaal: ilma sekkumiseta)
 
-EI:
-Hinnatud mõju ≠ Tulemus(pärast) − Tulemus(enne)   [segab
-                                   aega raviga]
+MITTE:
+Hinnanguline mõju ≠ tulemus(pärast) − tulemus(enne)   [ajab aja ja sekkumise segi]
 ```
 
-Erinevuste-erinevuste (difference-in-differences), üks levinumaiD kvaSi-eksperimentaalseiD disainE valitsuse hindamises, isoleerib raviEfekti lahutaDES võrdlusGrupi oma enne/pärast muutuse:
+Erinevuste erinevus, üks valitsuse hindamistes levinumaid kvaasieksperimentaalseid disaine, eraldab sekkumise mõju, lahutades võrdlusrühma enda enne-pärast-muutuse:
 
 ```
-DiD hinnang = [Tulemus(ravitud, pärast) − Tulemus(ravitud,
-              enne)] − [Tulemus(võrdlus, pärast) −
-              Tulemus(võrdlus, enne)]
+DiD-hinnang = [tulemus(sekkumisrühm, pärast) − tulemus(sekkumisrühm, enne)]
+            − [tulemus(võrdlusrühm, pärast) − tulemus(võrdlusrühm, enne)]
 ```
 
-See eemaldab mistahes trendi, mis on mõlemale grupile ühine (nt riiklik majandusNihe, mis mõjutab kõiki), jättes alles ainult diferentsiaalse muutuse, mis on omistatav interventsioonile.
+See eemaldab mõlemale rühmale ühise suundumuse (nt kõiki mõjutava riikliku majandusnihke), jättes alles ainult sekkumisele omistatava erineva muutuse.
 
 ## Läbitöötatud näide
 
-**TööHõiveProgramm, enne/pärast (nõrk disain)**: tööToetusSkeem raporteerib, et osaleja tööHõive tõusis 40 %-lt 55 %-le üle aasta — naiivne järeldus "+15 protsendipunkti programmi tõttu."
+**Tööhõiveprogramm, enne-pärast (nõrk disain)**: tööleaitamise skeem teatab, et osalejate tööhõive tõusis aastaga 40 %-lt 55 %-le — naiivne järeldus on „+15 protsendipunkti programmi tõttu“.
 
-**Sama programm, erinevuste-erinevused (tugevam disain)**: sobitatud võrdlusGrupp sarnasest mitte-osalejatest, võetud samaSt kohalikuSt tööTuruSt, näitab tööHõivet tõusvaNa 38 %-lt 47 %-le samal aastal (riiklik majanduse taastumine oli käimas).
+**Sama programm, erinevuste erinevus (tugevam disain)**: sarnastest mitteosalejatest samalt kohalikult tööturult koostatud sobitatud võrdlusrühma tööhõive tõusis sama aasta jooksul 38 %-lt 47 %-le (riigis oli käimas majanduse taastumine).
 
 ```
-Ravitud grupi muutus:  55% − 40% = +15 protsendipunkti
-Võrdlus grupi muutus:  47% − 38% = +9 protsendipunkti
+Sekkumisrühma muutus:  55 % − 40 % = +15 protsendipunkti
+Võrdlusrühma muutus:   47 % − 38 % = +9 protsendipunkti
 
-DiD hinnang (tõeline programmEfekt) = 15 − 9 = +6
-                                      protsendipunkti
+DiD-hinnang (programmi tegelik mõju) = 15 − 9 = +6 protsendipunkti
 ```
 
-Aus omistatav efekt on 6 protsendipunkti, mitte 15 — rohkem kui pool ilmsest enne/pärast paranemisest oleks juhtunud programmist sõltumata, mida veab sama majanduse-taastumine, mis tõstis võrdlusGruppi.
+Ausalt omistatav mõju on 6 protsendipunkti, mitte 15 — üle poole näilisest enne-pärast-paranemisest oleks toimunud programmist olenemata, ajendatuna samast majanduse taastumisest, mis tõstis ka võrdlusrühma.
 
-**Regressiooni-katkevus, sobivuSPiir**: toetusSkeem on saadaval ainult ettevõtetele alla 50 töötajaga. Tulemuste võrdlemine ettevõtteteLe vahetult alla piiri (45-49 töötajat, sobivad) nende vastu vahetult üle sellE (50-54 töötajat, mitteSobivad) annab usutava kontrafaktuaali, sest ettevõtted mõlemal pool arbitraarset administratiivset lõiKEpunkti on muidu sarnased — piir, mitte mingi alusOlev ettevõtteOmadus, määrab sobivuse. 2000 £ keskmine tulemuse erinevus kahe grupi vahel, vaadeldud ainult piiri juures, on omistatav toetuSeLe palju suurema usaldusega kui lihtne kõigi sobivate versus kõigi mitteSobivate ettevõtete võrdlus (mis erinevad süstemaatiliselt suuruseS).
+**Regressiooni katkemise disain, abikõlblikkuse lävi**: toetusskeem on saadaval ainult alla 50 töötajaga ettevõtetele. Lävest veidi allpool olevate ettevõtete (45–49 töötajat, abikõlblikud) ja veidi ülalpool olevate ettevõtete (50–54 töötajat, mitteabikõlblikud) tulemuste võrdlemine annab usaldusväärse kontrafaktuaali, sest suvalise haldusliku piiri kummalgi pool olevad ettevõtted on muus osas sarnased — abikõlblikkuse määrab lävi, mitte mõni ettevõtte sisuline omadus. Kahe rühma £2000 suurust keskmist tulemuste erinevust, mida täheldatakse ainult lävel, saab toetusele omistada palju suurema kindlusega kui kõigi abikõlblike ja kõigi mitteabikõlblike ettevõtete lihtsat võrdlust (mis erinevad süstemaatiliselt suuruse poolest).
 
 ## Seos tarkvaraarendusega
 
-Kontrafaktuaalne mõtlemine peaks kujundama, kuidas mõjuJälgimisSüsteemid ja hindamisTorustikud valitsuse ja sotsiaalsektori tarkvara jaoks on disainitud:
+Kontrafaktuaalne mõtlemine peaks kujundama seda, kuidas valitsuse ja sotsiaalsektori tarkvara mõju jälgimise süsteemid ja hindamistorustikud on üles ehitatud:
 
-- Ehita võrdlusGrupi jäädvustamine süsteemi algusest peale — registreerides, kes olid sobivad, kuid mitte registreeritud, või sobitatud mitte-osaleja kohort — selle retroFitteerimisE asemel pärast, kui programm on juba jooksnud ja ainult enne/pärast andmed eksisteerivad.
-- Kus juhuslikustamine on teostatav (faaSiline käivitamine, digiTeenus, mis on lubatud mõnele kasutajaLe enne teisi), instrumenteeri süsteem, et säilitada juhuslik määramine päritavaNa väljaNa; faaSiline käivitamine hävitab kogemata oma hindamisVäärtuse, kui määramisJärjekorda ei logita.
-- See on fundamentaalne meetod [mõjuHindamisMeetodite](../mõjuhindamise-meetodid/) taga ja on, mis eraldab seda [mõjuHindamisest versus protsessiHindamisest](../mõjuhindamine-versus-protsessihindamine/), millest viimane küsib, kas programm tarnitud kavatsetUd viisil, mitte kas see põhjustas efekti.
-- [Täiendavus ja surnud kaal](../täiendavus-ja-surnud-kaal/) ja [nihutamine ja omistamine](../nihutamine-ja-omistamine/) on mõlemad, oma tuumas, kontrafaktuaalsed küsimused — surnudKaal on "mis oleks see konkreetne tulemus olnud ilma interventsioonita", rakendatud kohanduse tasandil, mitte täieliku hindamisDisaini tasandil.
+- Ehitage võrdlusrühma andmete kogumine süsteemi algusest peale sisse — salvestades, kes olid abikõlblikud, kuid ei liitunud, või sobitatud mitteosalejate rühma —, selle asemel et lisada see tagantjärele, kui programm on juba toimunud ja olemas on ainult enne-pärast-andmed.
+- Kui randomiseerimine on teostatav (järkjärguline juurutamine, digiteenus, mis lülitatakse mõnele kasutajale sisse enne teisi), seadistage süsteem säilitama juhuslikku määramist päringuga loetava väljana; järkjärguline juurutamine hävitab oma hindamisväärtuse kogemata, kui määramise järjekorda ei logita.
+- See on [mõjuhindamise meetodite](../mõjuhindamise-meetodid/) alusmeetod ja see eristab neid teemast [mõjuhindamine versus protsessihindamine](../mõjuhindamine-versus-protsessihindamine/), mille viimane küsib, kas programm viidi ellu kavandatud viisil, mitte seda, kas see põhjustas mõju.
+- [Täiendavus ja surnud kaal](../täiendavus-ja-surnud-kaal/) ning [väljatõrjumine ja omistamine](../väljatõrjumine-ja-omistamine/) on mõlemad oma olemuselt kontrafaktuaalsed küsimused — surnud kaal on „milline oleks see konkreetne tulemus olnud ilma sekkumiseta“, rakendatuna korrektsiooni, mitte täieliku hindamisdisaini tasandil.
 
 ## Lõksud
 
-- **Enne/pärast käsitlemine põhjuslikkuse tõendiNa.** See on levinuM ja kõige tagajärJEkaM viga avaliku ja sotsiaalsektori mõjuRaporteerimises; enne/pärast muutus segab programmi efekti kõige muuga, mis muutus samal perioodil.
-- **VõrdlusGrupi kasutamine, mis erineb süstemaatiliselt ravitud grupist.** Sobitatud võrdlusGrupp peab olema tõepoolest sarnane asjakohaseL omadusteL (vaata [kontrafaktuaalse analüüsi](../kontrafaktuaalne-analüüs/) meetodite hierarhiat Magenta Bookis); programmi osalejate (kes liitusid, ja on sageli motiveeritumad) võrdlemine mitte-osalejateGa (kes ei liitunud) riskib valikuKallutatuseGa, mis maskeerub programmi efektiNa.
-- **JuhuslikustamisE võimaluste hävitamine halva tarneDisainiga.** FaaSiline või juhuslikustatud käivitamine säilitab oma hindamisVäärtuse ainult, kui määramine on tõepoolest juhuslik ja registreeritud — kohalikele juhtidele valiku lubamine, kes läheb esimesena, kaotab eesmärgi.
-- **Üle-väitmine täpsuseSt nõrgaSt disainiSt.** Enne/pärast hinnang peaks olema esitatud indikatiivseNa, mitte mõõdetud efektiSuurusNa; Magenta Booki tõendusHierarhia eksisteerib, et väite tugevus vastaks disaini tugevuSele, mis selle tootsid.
+- **Enne-pärast-võrdluse käsitlemine põhjuslikkuse tõendina.** See on avaliku ja sotsiaalsektori mõjuaruandluse kõige levinum ja kõige suuremate tagajärgedega viga; enne-pärast-muutus ajab programmi mõju segi kõige muuga, mis samal perioodil muutus.
+- **Võrdlusrühma kasutamine, mis erineb sekkumisrühmast süstemaatiliselt.** Sobitatud võrdlusrühm peab olema asjakohaste tunnuste poolest tõeliselt sarnane (vt [kontrafaktuaalse analüüsi](../kontrafaktuaalne-analüüs/) meetodite hierarhiat Magenta Bookis); programmis osalejate (kes liitusid ise ja on sageli motiveeritumad) võrdlemine mitteosalejatega (kes ei liitunud) riskib sellega, et valikukallutatus maskeerub programmi mõjuks.
+- **Randomiseerimisvõimaluste hävitamine halva tarnedisainiga.** Järkjärguline või randomiseeritud juurutamine säilitab oma hindamisväärtuse ainult siis, kui määramine on tõeliselt juhuslik ja salvestatud — kui lasta kohalikel juhtidel valida, kes läheb esimesena, kaob mõte.
+- **Nõrgast disainist liigse täpsuse väitmine.** Enne-pärast-hinnangut tuleks esitada suunavana, mitte mõõdetud mõju suurusena; Magenta Booki tõendite hierarhia on olemas selleks, et väite tugevus vastaks selle esile toonud disaini tugevusele.
 
 ## Allikad
 
-- HM Treasury, "The Magenta Book: Central Government Guidance on Evaluation" (2020), and its
-  supplementary guide on quasi-experimental methods.
+- HM Treasury, "The Magenta Book: Central Government Guidance on Evaluation" (2020), ja selle kvaasieksperimentaalsete meetodite täiendav juhend.
   <https://www.gov.uk/government/publications/the-magenta-book>
-- Cabinet Office / Behavioural Insights Team, "Test, Learn, Adapt: Developing Public Policy with
-  Randomized Controlled Trials" (2012).
+- Cabinet Office / Behavioural Insights Team, "Test, Learn, Adapt: Developing Public Policy with Randomized Controlled Trials" (2012).
 - What Works Network, standards of evidence guidance. <https://www.gov.uk/guidance/what-works-network>
-- Angrist JD, Pischke J-S. *Mostly Harmless Econometrics: An Empiricist's Companion*. Princeton
-  University Press, 2009 (standard reference for difference-in-differences and regression
-  discontinuity methods).
+- Angrist JD, Pischke J-S. *Mostly Harmless Econometrics: An Empiricist's Companion*. Princeton University Press, 2009 (standardviide erinevuste erinevuse ja regressiooni katkemise meetodite kohta).

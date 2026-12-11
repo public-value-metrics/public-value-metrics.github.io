@@ -1,68 +1,63 @@
 # Mitmekordse puuduse indeks (IMD)
 
-IMD on ametlik relatiivsE-puudusE-mõõdik väikesteLe alaDeLe Inglismaal, rangjastaDes igA riigi 32 844 Lower-layer Super Output Area'St (LSOA, kumbki roughLy 1500 elanikuGa) 1-St (kõige puudulikuM) 32 844-ni (kõige vähem puudulik). Selle avaldab, mis on nüüD Ministry of Housing, Communities and Local Government (MHCLG, varem MHCLG/DCLG), kõige hiljutiselT, kui English Indices of Deprivation 2019, ja see ruuTib otse keskvalitsuse-rahastuSe, rahVaTervise-prioriteeDi, ja õigustatuSe duSinaTEle kohaliKuLe skeemiLe.
+IMD on Inglismaa väikepiirkondade suhtelise puuduse ametlik mõõdik, mis järjestab kõik riigi 32 844 alumise kihi statistilist väikeala (Lower-layer Super Output Area, LSOA, igaühes umbes 1500 elanikku) kohast 1 (suurim puudus) kuni kohani 32 844 (väikseim puudus). Seda avaldab praegune Ministry of Housing, Communities and Local Government (MHCLG, varem MHCLG/DCLG), viimati Inglismaa puuduseindeksite 2019 (English Indices of Deprivation 2019) nime all, ja see suunab otse keskvalitsuse rahastust, rahvatervise prioriteete ja kümnete kohalike skeemide abikõlblikkust.
 
 ## Miks see on oluline
 
-PuudusE ei ole üks asi — kvartal saab olla sissetulek-vaene, kuid turvaline, või sissetulek-piisav, kuid kannataDa halbaDe tervise-tulemusteST ja halvaST elamispinnaST. IMD eelKäiJa-indeksid (dateeritud tagasi 1970nenDateSSE Department of the Environment deprivatSiooni-indikaatoriteSSE) evolueeruSid tänaseks seitsmE-domeenI-mudeliKs täpselt sellepärast, et üksik-indikaatori-sihtimine (töötuSe-määr üksi, näiteks) routinemAiSelt missiS alaD, mis olid puudulikuD teiStel viiSidel. IMD 2019 kombineerib sissetulekut, tööHõivet, haridust, tervist, kriminAalsust, barjääRe elamispinnaLe ja teenusteLe, ja elukeskkonda üheKs komposiiTseKs rangiKs LSOA kohta, kumbki domeen ehitatud oma indikaatorite korvist ja kaalutuD MHCLG metodoloogiaGa. Sest see opereerib väikesE-ala (LSOA) tasandiL, ei kohaliku-omavalitsuse-tasandiL, eksponeerib see puudusE-tasKuid peidetud muidu-jõukatES distriktiDes — põhjuS, miks IMD, ei keskmine kohaliku-omavalitsuse-sissetulek, on, millest NHS England, Department for Education'i pupil premium, ja duSinaD kohalike-omavalitsuste-rahastuSe-formulE tegelikult sõltuvaD. SoftwareE, mis määrab õigustatuSt, prioriseerib outreachI, või raporteerib impacti ala kaupa Inglismaal, peaks käsitlema IMD detsiili või rangi esmaKlassi-sisendiNa, ei eelMõtteNa — ja kus programm sihib tahtLikuLt kõige puudulikuMAid alaSid, peaks selle hindamine rakendaMa [jaotuslikKu kaalumiSt](../jaotuslik-kaalumine/) vastaVuseS selleGa sihtimiSeGa, selle asemel, et väärtustaDA naela kasu samaKs, ükskõik, kuhu see maanDub.
+Puudus ei ole üks asi — naabruskond võib olla sissetulekult vaene, kuid turvaline, või piisava sissetulekuga, kuid kannatada halbade terviseväljundite ja kehvade eluasemete all. IMD eelkäijad (mis ulatuvad tagasi 1970. aastate Department of the Environmenti puudusenäitajateni) arenesid tänaseks seitsme valdkonnaga mudeliks just seepärast, et ühe näitaja järgi sihtimine (näiteks ainult töötuse määr) jättis rutiinselt kahe silma vahele piirkonnad, mis kannatasid puuduse all muul viisil. IMD 2019 ühendab sissetuleku, tööhõive, hariduse, tervise, kuritegevuse, eluaseme ja teenuste kättesaadavuse takistused ning elukeskkonna üheks LSOA koondjärjestuseks; iga valdkond on ehitatud oma näitajate korvist ja kaalutud MHCLG metoodika järgi. Kuna see toimib väikeala (LSOA), mitte kohaliku omavalitsuse tasandil, paljastab see puudusetaskud muidu jõukate piirkondade sees — põhjus, miks NHS England, haridusministeeriumi õpilastoetus (pupil premium) ja kümned kohalike omavalitsuste rahastamisvalemid tuginevad tegelikult IMD-le, mitte kohaliku omavalitsuse keskmisele sissetulekule. Tarkvara, mis määrab Inglismaal abikõlblikkust, prioritiseerib teavitustööd või raporteerib mõju piirkondade kaupa, peaks käsitlema IMD detsiili või järjestust esmaklassilise sisendina, mitte järelmõttena — ja kui programm sihib teadlikult kõige vähekindlustatumaid piirkondi, peaks selle hindamine rakendama sellele sihtimisele vastavat [jaotuslikku kaalumist](../jaotuslik-kaalumine/), selle asemel et väärtustada kasu naela samamoodi, olenemata sellest, kuhu see langeb.
 
 ## Arvutus
 
 ```
-7 domeeni, kaalutuD:
-  Sissetulek                           22,5%
-  TööHõive                             22,5%
-  Haridus, OskuSed ja Treening          13,5%
-  TervisE-PuudusEd ja PuudE             13,5%
-  Kriminaalsus                           9,3%
-  BarjäärId ElamisPinDale ja TeenusteLe   9,3%
-  ElukeskkonD                            9,3%
+7 valdkonda, kaalutud:
+  Sissetulek                                22,5 %
+  Tööhõive                                  22,5 %
+  Haridus, oskused ja koolitus              13,5 %
+  Tervisepuudus ja puue                     13,5 %
+  Kuritegevus                                9,3 %
+  Eluaseme ja teenuste kättesaadavuse takistused  9,3 %
+  Elukeskkond                                9,3 %
 
-Igal domeenI-skooril: indikaatorid standardiseeritud
-(rangjastatuD, seejärel transformeeritud normaaljaotuSeLe)
-ja kombineeritud eksponentsiaalSe transformatSiooniGa, nii
-et kõrgE puudus mistahes üksikuL indikaatoriL ei saaKs
-täielikult tühistataD madalaST puudusESt teistEl selleS
-domeeniS.
+Iga valdkonna skoor: näitajad standardiseeritakse (järjestatakse ja
+teisendatakse normaaljaotuse suunas) ning ühendatakse eksponentsiaalse
+teisendusega, nii et suur puudus ühes näitajas ei saa valdkonna sees
+täielikult tasakaalustuda väikese puudusega teistes.
 
-IMD komposiiTne-skoor (LSOA) = Σ (domeenI-skoor × domeenI-
-                               kaal)
-RangjastA LSOAd komposiiTsE-skoori järGi → 1 (kõige
-puudulikuM) kuni 32 844 (kõige vähem puudulik)
-DetsiilId: rang ÷ 3284 (ca.), detsiil 1 = kõige puudulikuMaD
-10% LSOAST
+IMD koondskoor (LSOA) = Σ (valdkonna skoor × valdkonna kaal)
+LSOA-de järjestamine koondskoori järgi → 1 (suurim puudus) kuni 32 844 (väikseim puudus)
+Detsiilid: järjekoht ÷ 3284 (ligikaudu), detsiil 1 = suurima puudusega 10 % LSOA-dest
 ```
 
 ## Läbitöötatud näide
 
-**LSOA komposiiTnE-skoor**, kasutaDes illustratiivseid standardiseeritud domeenI-skoore (0 = mitte mingit puudusE-signaali, kõrgeM = rohkem puudulik):
+**LSOA koondskoor** illustratiivsete standardiseeritud valdkonnaskooridega (0 = puudusesignaal puudub, suurem = suurem puudus):
 
 ```
-Sissetulek               0,35 × 0,225 = 0,07875
-TööHõive                 0,30 × 0,225 = 0,06750
-Haridus                  0,20 × 0,135 = 0,02700
-Tervis                   0,15 × 0,135 = 0,02025
-Kriminaalsus             0,10 × 0,093 = 0,00930
-BarjäärId ElamisPinDale  0,05 × 0,093 = 0,00465
-ElukeskkonD              0,08 × 0,093 = 0,00744
+Sissetulek           0,35 × 0,225 = 0,07875
+Tööhõive             0,30 × 0,225 = 0,06750
+Haridus              0,20 × 0,135 = 0,02700
+Tervis               0,15 × 0,135 = 0,02025
+Kuritegevus          0,10 × 0,093 = 0,00930
+Eluaseme takistused  0,05 × 0,093 = 0,00465
+Elukeskkond          0,08 × 0,093 = 0,00744
 
-KomposiiTnE-skoor = 0,07875 + 0,06750 + 0,02700 + 0,02025
-                   + 0,00930 + 0,00465 + 0,00744 = 0,21489
+Koondskoor = 0,07875 + 0,06750 + 0,02700 + 0,02025
+           + 0,00930 + 0,00465 + 0,00744  = 0,21489
 ```
 
-See komposiiTnE-skoor on seejärel rangjastatuD vastu kõigi 32 844 LSOA skooriDeLe. Kui see paigutab LSOA rangiLe 2950, langeb see detsiiliLe 1 (2950 ÷ 3284 ≈ 0,9, dvs. sees kõige puudulikuMaTeST 10 %-St kvartaliTeST Inglismaal) — mis mitmeLe rahastuSE-formuLiLe on tärskel, mis avaB õigustatuSe, ükskõik, kuidas ümbritsev kohaliK omavalitsuS skoorib keskmiselt.
+Seejärel järjestatakse see koondskoor kõigi 32 844 LSOA skooride suhtes. Kui see paigutab LSOA järjekohale 2950, kuulub see detsiili 1 (2950 ÷ 3284 ≈ 0,9 ehk Inglismaa suurima puudusega 10 % naabruskondade hulka) — mis on paljude rahastamisvalemite jaoks lävi, mis avab abikõlblikkuse, olenemata sellest, kuidas ümbritsev kohalik omavalitsus keskmiselt skoorib.
 
 ## Seos tarkvaraarendusega
 
-- Mistahes teenus, mis geokoDeerib kasutajaid postI-koodiLe või LSOA'le, saab liiTuDa avaldatuD IMD-opSingu-tabeliGa (tasuTA, versioneeritud CSV MHCLG'St), lisaMaKs puudusE-detsiili kovariaaDiKs — outreachI-sihtimiSeKs, juhtumiKoormuse-prioriseerimiSeKs, või tulemuste raporteerimiSeKs puudusE-bänDi kaupa, kogumaTa uuT personaalSEt andmet.
-- IMD-detsiil on standard õiglusE-kontroll riiklikuTeLe digiTeenustELe: teenuse-kasutuselevõtu, lahkuMisE, või rahulolu tvär-tabuleerimine IMD-detsiili kaupa eksponeerib ligiPääsu-lünGad, mida aggregeeritud mõõdik peiDaB — vaata [digitaalne kaasatuS](../digitaalne-kaasatus/) ja [kodaniku rahulolu mõõdikud](../kodaniku-rahulolu-mõõdikud/).
-- Sest IMD-rang on relatiivne (see summeerub alati fikseeritud settiKs rangiDeST üle Inglismaal), ei saaB see näidaTa, kas puudus rahVuslikult tõuseb või langeb aja jooksul — ainult, millised alaD rangjastuvaD, kuS relatiivSelt üksteiseLe seL väljaanDel; ei ehita absoluutsE-trendi-dashboarde toore IMD-rangi peal üksi.
+- Iga teenus, mis geokodeerib kasutajad postiindeksi või LSOA tasemele, saab ühendada avaldatud IMD otsingutabeli (MHCLG tasuta, versioonitud CSV) ja lisada puuduse detsiili kovariaadina — teavitustöö sihtimiseks, menetluskoormuse prioritiseerimiseks või tulemuste raporteerimiseks puuduse vahemike kaupa, kogumata uusi isikuandmeid.
+- IMD detsiil on avalike digiteenuste standardne võrdsuse kontroll: teenuse kasutuselevõtu, väljalangevuse või rahulolu ristisjaotus IMD detsiili järgi toob esile ligipääsulüngad, mida koondmõõdik peidab — vt [digitaalne kaasatus](../digitaalne-kaasatus/) ja [kodanike rahulolu mõõdikud](../kodanike-rahulolu-mõõdikud/).
+- Kuna IMD järjestus on suhteline (see jagab alati Inglismaa peale fikseeritud järjekohtade hulga), ei saa see näidata, kas puudus riigis ajas suureneb või väheneb — ainult seda, kus piirkonnad selles väljaandes üksteise suhtes paiknevad; ärge ehitage absoluutse trendi töölaudu ainult toore IMD järjestuse peale.
 
 ## Lõksud
 
-- **IMD-rangiDE võrdlemine üle väljaanDete (2015 vs. 2019) ajaTrendiNa.** AlusOlevaD indikaatorid, geograafiaD, ja metodoloogia kõik muutuvaD väljaanDeTE vahel; MHCLG selgeSõnaliselt soovitab vastu rangi-muutuSte kasutamiSeLe tõenDiNa, et ala saiS rohkem või vähem puudulikuKs.
-- **LSOA-tasandi-IMD rakendamine indiviidiDeLe.** LSOA detsiiliS 1 sisaldab ikka mitte-puudulikke leibkonDi, ja detsiili-10-LSOA sisaldab ikka puudulikke; IMD kirjelDab alaSid, ei inimesi, ja selle kasutamine individuaalsE-õigustatuSe-proksiNa misKlassifitseerib mõlemad suunad.
-- **DomeenI-tasandi-detaili ignoreerimine komposiiTsE-rangi kasuks.** Kaks LSOAt identiliseGa komposiiTseGa skooriGa saaVaD omaDa täiesti erinevaid domeenI-profiile (üks tervise-puudulik, teine kriminaalsuse-puudulik); sihtimiSE-skeem, mis sihib üht probleemi, peaks kasutama relevantSEt domeenI-skoori, ei segatuD komposiiTi.
+- **IMD järjestuste võrdlemine väljaannete vahel (2015 vs. 2019) ajatrendina** — aluseks olevad näitajad, geograafia ja metoodika muutuvad väljaannete vahel; MHCLG soovitab selgesõnaliselt mitte kasutada järjekohtade muutusi tõendina, et piirkonna puudus suurenes või vähenes.
+- **LSOA tasandi IMD rakendamine üksikisikutele** — detsiili 1 LSOA-s on ikkagi puuduseta leibkondi ja detsiili 10 LSOA-s ikkagi puudusega leibkondi; IMD kirjeldab piirkondi, mitte inimesi, ja selle kasutamine üksikisiku abikõlblikkuse asendusnäitajana liigitab valesti mõlemas suunas.
+- **Valdkonnatasandi üksikasjade eiramine koondjärjestuse kasuks** — kahel identse koondskooriga LSOA-l võivad olla täiesti erinevad valdkonnaprofiilid (üks tervise-, teine kuritegevuspuudusega); ühele probleemile suunatud sihtimisskeem peaks kasutama asjakohase valdkonna skoori, mitte segatud koondskoori.
 
 ## Allikad
 

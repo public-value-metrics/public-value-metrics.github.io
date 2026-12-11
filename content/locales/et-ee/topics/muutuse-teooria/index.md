@@ -1,56 +1,56 @@
 # Muutuse teooria
 
-MuutuSe teooria on selgeSõnaline, tagasi-kaardistatud põhjuslik tee pikaAjalisEst eesmärgiSt eelDusteNi ja tegevuSteNi, mis peavad eksisteerima, et seda saavutada, koos eeldusteGa, mis ühendavad igA lülI. See on ehitatud, alustaDES tulemuSeSt, mida tahad, ja küsiDES "mis peab olema tõsi vahetult enne sellE, et see juhtuks?", korduvalt, kuni jõuad tegevuSteNi, mida tegelikult saad tarnida — mis on vastupidine suund kui [logikMudel](../logiline-mudel/), ja miks need kaks on komplementaarsed, mitte vahetatavaD.
+Muutuse teooria on selgesõnaline, tagasisuunas kaardistatud põhjuslik rada pikaajalisest eesmärgist eeltingimuste ja tegevusteni, mis peavad selle saavutamiseks olemas olema, koos eeldustega, mis iga lüli ühendavad. See ehitatakse, alustades soovitud tulemusest ja küsides korduvalt „mis peab olema tõsi vahetult enne seda, et see juhtuks?“, kuni jõuate tegevusteni, mida saate tegelikult ellu viia — mis on [loogikamudeli](../loogikamudel/) suunale vastupidine, ja seepärast täiendavad need kaks teineteist, mitte ei ole omavahel asendatavad.
 
 ## Miks see on oluline
 
-Tagasi-kaardistamise meetodi formaliseeris Center for Theory of Change ja ActKnowledge, ehitaDES hindaja Carol Weiss'i tööLe, mis muudab programmi eeldused selgeSõnaliseKs, nii et neid saaks testida, mitte võtta usuGa. Ühendkuningriigi toetuseHindamine on seda otse absorbeerinud: HM Treasury Magenta Book käsitleb muutuSe teooriat alguSPunktiNa igaLe hindamisDisainiLe, ja rahastajad nagu National Lottery Community Fund nõuavad taotlejaTeLt sellE sõnastamist, enne kui nad ettepanekut rahastavad. Põhjus, miks see on oluline tarkvaraInseneriLe, on, et muutuSe teooria on dokument, mis peaks määrama, mida teie süsteem peab mõõtma — kui põhjuslik ahel ütleb, "toetuseKasutus sõltub sellest, et taotlejad saavad personaliseeritud arVutuSe," on see testitav väide, mida teie toote saab instrumenteeruda tõendaKs, või ümber lükkaKs.
+Tagasisuunas kaardistamise meetodi vormistasid Center for Theory of Change ja ActKnowledge, tuginedes hindaja Carol Weissi tööle programmi eelduste selgesõnaliseks muutmisel, et neid saaks testida, mitte võtta usu peale. Ühendkuningriigi toetuste hindamine on selle otse omaks võtnud: HM Treasury Magenta Book käsitleb muutuse teooriat iga hindamisdisaini lähtepunktina, ja sellised rahastajad nagu National Lottery Community Fund nõuavad taotlejatelt selle sõnastamist enne ettepaneku rahastamist. Tarkvarainsenerile on see oluline seepärast, et muutuse teooria on dokument, mis peaks määrama, mida teie süsteem peab mõõtma — kui põhjusahel ütleb, et „toetuste kasutuselevõtt sõltub sellest, kas taotlejad saavad isikustatud arvutuse“, on see testitav väide, mille tõendamiseks või ümberlükkamiseks saab teie toodet instrumenteerida.
 
 ## Arvutus
 
-MuutuSe teooria on struktuuriLinE, mitte numbriLinE. Igal lüliL peaks olema nii eeldus kui indikaator, mis võiks näidata, et eeldus on vale:
+Muutuse teooria on pigem struktuurne kui numbriline. Iga lüli peaks kandma nii eeldust kui ka näitajat, mis võiks näidata, et eeldus on väär:
 
 ```
-PikaAjalinE tulemus (eesmärk)
-  ↑ eelDus + eeldus + indikaator
-VaheTulemus N
-  ↑ eelDus + eeldus + indikaator
+Pikaajaline tulemus (eesmärk)
+  ↑ eeltingimus + eeldus + näitaja
+Vahetulemus N
+  ↑ eeltingimus + eeldus + näitaja
   ...
-VaheTulemus 1
-  ↑ eelDus + eeldus + indikaator
-Tegevused / interventsioonid
-  ↑ kohustatuD ressursid
+Vahetulemus 1
+  ↑ eeltingimus + eeldus + näitaja
+Tegevused / sekkumised
+  ↑ pühendatud ressursid
 Sisendid
 ```
 
-See struktuur annab sisendi otse [mõjuHindamisMeetoditeSSE](../mõjuhindamise-meetodid/), mis eksisteerivad, et testida, kas eeldused igaL lüliL tõepoolest kehtivad, ja [kontrafaktuaalseSSE analüüsiSSE](../kontrafaktuaalne-analüüs/), mis testib, kas pikaAjaline tulemus oleks juhtunud niikuinii.
+See struktuur toidab otse [mõjuhindamise meetodeid](../mõjuhindamise-meetodid/), mis on olemas selleks, et testida, kas iga lüli eeldused tegelikult peavad, ja [kontrafaktuaalset analüüsi](../kontrafaktuaalne-analüüs/), mis testib, kas pikaajaline tulemus oleks toimunud niikuinii.
 
 ## Läbitöötatud näide
 
-**Kohalik omavalitsus (kodutuSe ennetamine)**: pikaAjalinE tulemus on püsivad üüriSuhteD 12 kuuGa leibkonnaDeLe, kelL on väljaTõstmisE-risk.
+**Kohalik omavalitsus (kodutuse ennetamine)**: pikaajaline tulemus on väljatõstmise ohus olevate leibkondade püsivad üürisuhted 12 kuu möödudes.
 
-- EelDus: leibkonnaD omavad realistlikKu, taskukohaST tagasimaksePlaani võlGaDeLe.
-  Eeldus: juhtumitöötaja-läbiRäägitud plaanid on vastupidavaMad kui kohtu-määratuD.
-  Indikaator: % plaaniDeSt, mis on veel aktiivsed 6 kuuGa.
-- EelDus: leibkonnaD taotlevad toetusi, mida nad on õigustatud saama.
-  Eeldus: digitaalne toetusKalkulaator suurendab korrektseid taotlusi vastu paberFormulariDeLe.
-  Indikaator: taotluSe-täpsuSe määr, võrreldaDES enne/pärast riista kasutuselevõttu.
-- Tegevused: juhtumitöötaja-triaazh, digitaalne toetusKalkulaator, võlgA-läbiRääkimine.
+- Eeltingimus: leibkondadel on realistlik ja jõukohane võlgnevuste tagasimaksekava.
+  Eeldus: juhtumikorraldaja läbiräägitud kavad on jätkusuutlikumad kui kohtu määratud kavad.
+  Näitaja: 6 kuu möödudes endiselt kehtivate kavade %.
+- Eeltingimus: leibkonnad taotlevad toetusi, millele neil on õigus.
+  Eeldus: digitaalne toetuste kalkulaator suurendab korrektseid taotlusi võrreldes paberblankettidega.
+  Näitaja: taotluste täpsusmäär, võrreldes enne ja pärast tööriista kasutuselevõttu.
+- Tegevused: juhtumikorraldaja triaaž, digitaalne toetuste kalkulaator, võlgnevuste läbirääkimine.
 
-Pilootkohordis 120 leibkonnaST pidaS toetusKalkulaatori eeldus 102 leibkonnaLe (85 %), kes liikusid edasi korrektseLe taotlemiSeLe, tõendatuD järgneva protsessiHindamisEgA — andeS programmTeamiLe tõenduSt selle spetsiifilisE lüli kohta, mitte ühte otsa-otsaNi väidet kodutuSe ennetamisEst.
+120 leibkonnast koosnevas pilootrühmas pidas toetuste kalkulaatori eeldus paika 102 leibkonna (85 %) puhul, kes seejärel taotlesid korrektselt, mida tõendas järgnev protsessihindamine — andes programmimeeskonnale tõendid just selle lüli kohta, mitte ühe otsast lõpuni väite ennetatud kodutuse kohta.
 
-**Heategevusorganisatsioon (noorteMentorlus)**: pikaAjalinE tulemus on vähendatud kooliVäljaheitmine. TagasiKaardistatuD eelDusEd: parandatud emotsionaalne reguLatsioon → usaldusVäärne üks-ühele-suhE mentoriGa → konsistentne nädalaNe kontakt üle kahE trimestri. Teooria teeb selgeSõnaliseKs, et "konsistentse nädalaSe kontakti" eelDuSe misSimine (ütleme, mentoriTe voolavuSe pärast) prognoosib, et tulemus ei järgne, mis on testitav, falsifitseeritav väide, mitte lootus.
+**Heategevusorganisatsioon (noorte mentorlus)**: pikaajaline tulemus on koolist väljaarvamiste vähenemine. Tagasisuunas kaardistatud eeltingimused: parem emotsioonide reguleerimine → usalduslik üks-ühele suhe mentoriga → järjepidev iganädalane kontakt kahe veerandi jooksul. Teooria teeb selgeks, et „järjepideva iganädalase kontakti“ eeltingimuse puudumine (näiteks mentorite vahetumise tõttu) ennustab, et tulemus ei järgne, mis on testitav ja ümberlükatav väide, mitte lootus.
 
 ## Seos tarkvaraarendusega
 
-MuutuSe teooria peaks kujundama toote andmeMudelit enne, kui üks dashboard on ehitatud: identifitseeri, millised lülid vajavad indikaatorit, ja instrumenteeri neid spetsiifiliSelt, selle asemel, et vaikimisi minna selle juurde, mis on lihtsaIm logida. Selle teeb ka tooteKaardi-vestlusi distsiplineeriTuKs — funktsioon, mis ei kaardistu mitte ühELe lüliLe ahelaS, ei ole ilmSelt ehitamist väärt. Vaata [logikMudel](../logiline-mudel/) edasi-suunatuD vastutusAhelaKs, mis on ehitatud korD, kui teooria on kokkuLepitud, [sotsiaalne tulu investeeringult](../sotsiaalne-tulu-investeeringult/) meetodiKs, mis sõltub muutuSe teooriaST, et skopeerida, milliseid tulemusi väärtustada, ja [tulemused versus väljundid](../tulemused-versus-väljundid/) distinktSiooni jaoks, millest vaheTulemuse-lülid sõltuvad.
+Muutuse teooria peaks kujundama toote andmemudeli enne, kui ehitatakse ainsatki töölauda: tuvastage, millised lülid vajavad näitajat, ja instrumenteerige just nende jaoks, selle asemel et vaikimisi logida seda, mida on kõige lihtsam logida. See distsiplineerib ka teekaardi arutelusid — funktsioon, mis ei vasta ühelegi ahela lülile, ei ole ilmselgelt ehitamist väärt. Vt [loogikamudel](../loogikamudel/) ettepoole suunatud vastutusahela kohta, mis ehitatakse pärast teooria kokkuleppimist, [sotsiaalne tulu investeeringult](../sotsiaalne-tulu-investeeringult/) meetodi kohta, mis sõltub muutuse teooriast väärtustatavate tulemuste ulatuse määramisel, ja [tulemused versus väljundid](../tulemused-versus-väljundid/) eristuse kohta, millest vahetulemuste lülid sõltuvad.
 
 ## Lõksud
 
-- **Selle segiAjamine logikMudeliGa.** MuutuSe teooria on põhjusLik ja selgitav (miks me usume, et see töötab); logikMudel on järjeKorraLinE ja kirjelDav (mis juhtub millises järjeKorraS). Ainult ühe toomine jätab vahele kas "miks" või vastutusRaja.
-- **Eelduste jätmine implitsiitseKs.** Tagasi-kaardistamise kogu väärtus on testitavate eeldusTe paljastamine; muutuSe teooria, mis lihtsalt loetleb kaste ja nooli, nimeta MaTa, mis võiks muuta igA lüli valeKs, on dekoratsioon.
-- **Selle ehitamine üks korD ja riiuliLe panemine.** MuutuSe teooria, mis on kirjutatud rahastuS-pakkumiSeKs ja mitte kunagi uuesti külastatud, lõpetab kasuliK olemiSe hetKeL, mil tõendid alustavad lüli vastuOlemiSt.
-- **SidusgruPide-sisendi vahele jätmine.** MuutuSe teooria, mis on ehitatud täielikult tellijaTe poolt, ilma eesLiini-personali või kasusaajaTe sisendiTa, kaldub kodeerima eeldusi, mida keegi, kes teenust tarnib, tegelikult mitte usub.
+- **Selle segiajamine loogikamudeliga.** Muutuse teooria on põhjuslik ja selgitav (miks me usume, et see töötab); loogikamudel on järjestikune ja kirjeldav (mis juhtub millises järjekorras). Ainult ühe koostamine jätab puudu kas „miks“ või vastutusjälje.
+- **Eelduste kaudseks jätmine.** Tagasisuunas kaardistamise kogu väärtus on testitavate eelduste esiletoomine; muutuse teooria, mis lihtsalt loetleb kaste ja nooli, nimetamata, mis võiks iga lüli vääraks muuta, on dekoratsioon.
+- **Selle ühekordne koostamine ja riiulile panemine.** Rahastustaotluse jaoks kirjutatud ja kunagi üle vaatamata muutuse teooria lakkab olemast kasulik hetkel, mil tõendid hakkavad mõnele lülile vastu rääkima.
+- **Huvirühmade sisendi vahelejätmine.** Täielikult tellijate poolt ilma eesliini töötajate või abisaajate sisendita ehitatud muutuse teooria kipub kodeerima eeldusi, mida keegi teenust osutavatest inimestest tegelikult ei usu.
 
 ## Allikad
 

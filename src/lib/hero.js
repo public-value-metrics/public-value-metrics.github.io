@@ -93,10 +93,6 @@ export const HERO = {
   "tagline": "Avaliku väärtuse matemaatika, näited ja arutlused tarkvarainseneridele.",
   "translations": "Tõlked: "
  },
- "et-et": {
-  "tagline": "Avaliku väärtuse matemaatika, näited ja arutlused tarkvarainseneridele.",
-  "translations": "Tõlked: "
- },
  "fi-001": {
   "tagline": "Julkisen arvon matematiikkaa, esimerkkejä ja perusteluja ohjelmistoinsinööreille.",
   "translations": "Käännökset: "
@@ -604,7 +600,6 @@ export const ENDONYMS = {
  "es-es": "Español (España)",
  "es-mx": "Español (México)",
  "et-001": "Eesti",
- "et-et": "Eesti (Eesti)",
  "fi-001": "Suomi",
  "fi-fi": "Suomi (Suomi)",
  "fr-001": "Français",

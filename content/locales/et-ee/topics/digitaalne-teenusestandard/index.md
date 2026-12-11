@@ -1,73 +1,64 @@
 # Digitaalne teenusestandard
 
-GOV.UK Service Standard on värat, mida iga keskvalitsuse digiTeenus peab läbima enne, kui see saab minna live'i: 14 avaldatuD punkti, hinnatud sõltumAtu paneeli poolt igA tarne-faasi lõpuS. See on mehhanism, mis muudab "ehita head avalikud teenused" slogaNiST läbinud/mitte-läbinud-otsuseKs paberIse-radaGa — ja 2012-Government-Digital-Strategy "digitaalne-vaikimisi"-mandaadi otseNe järeltulija.
+GOV.UK teenusestandard (Service Standard) on värav, mille iga keskvalitsuse digiteenus peab läbima, enne kui see saab avalikuks minna: 14 avaldatud punkti, mida hindab iga tarneetapi lõpus sõltumatu komisjon. See on mehhanism, mis muudab loosungi „ehitage häid avalikke teenuseid“ dokumenteeritud otsuseks „läbis või kukkus läbi“ — ja 2012. aasta valitsuse digistrateegia „vaikimisi digitaalse“ mandaadi otsene järeltulija.
 
 ## Miks see on oluline
 
-Enne, kui Service Standard eksisteeriS, oli valitsuse IT-ebaõnnestumine harva nähtaV enne käiVitamiSt, ja harva omistataV otsuSeLe, mille poole keegi saaKs osutaDa. 2012-Government-Digital-Strategy kohustaS osakondi ümber-disainiMa 25 kõrgeiMA-volümeni avalikKu-vendaTuD transaktSiooniLiSt teenust "digitaalne-vaikimisi"-NA, ja tagaS kohustuSe compliance-mehhanismiGa: teenused ei saanud minna live'i GOV.UK'il ilma läbitud teenuse-hindamiseta, mis oli siis 26-punktiLinE standard (konsolideeritud 18-le 2019, ja nüüD 14-punktI standard jõusS täna, hõlmaDes kolme grupPi — kasutaja-vajaDuste-mõistmine, hea teenuse pakkumine, ja õige tehnoloogia kasutamine). TeenuseHinDamine on reaalne sündmuS: GDS'i või osakondliKuD hindajaTe paneel vaatab läbi tõenDit, küsitleb meeskonda, ja väljaStab otsuse läbinud, ebaõnnestunud, või "ei täidetuD" vastu igaLe punktile, avaldatuD teenuse hindamiSE-lehEL. HindamiSE ebaõnnestumine blokeerib teenuse liikumiSE privaatSeSt betASt avalikuSSE betASse, või betASt live'iSSE — see on genuine värat, ei läbiVaade.
+Enne teenusestandardi olemasolu jäi valitsuse IT ebaõnnestumine harva nähtavaks enne käivitamist ja harva omistatavaks otsusele, millele keegi saaks osutada. 2012. aasta valitsuse digistrateegia kohustas ministeeriume kujundama 25 suurima mahuga avalikkusele suunatud tehinguteenust ümber „vaikimisi digitaalseks“ ja toetas kohustust vastavusmehhanismiga: teenused ei tohtinud GOV.UK-s avalikuks minna ilma teenusehindamise läbimiseta toonase 26-punktilise standardi järgi (2019. aastal koondati see 18 punktiks ja täna kehtib 14-punktiline standard, mis hõlmab kolme rühma — kasutajate vajaduste mõistmine, hea teenuse pakkumine ja õige tehnoloogia kasutamine). Teenusehindamine on päris sündmus: GDS-i või ministeeriumi hindajate komisjon vaatab tõendid üle, küsitleb meeskonda ja annab iga punkti kohta otsuse — läbis, ei läbinud või „ei ole täidetud“ —, mis avaldatakse teenuse hindamislehel. Hindamisel läbikukkumine takistab teenusel liikuda suletud beetast avalikku beetasse või beetast täiskasutusse — see on tõeline värav, mitte ülevaatus.
 
 ## Arvutus
 
-Service Standard on raamistik, mitte formula, kuid see funktsioneerib stage-värataTuD otsuSE-struktuuriNa:
+Teenusestandard on raamistik, mitte valem, kuid see toimib etapiviisilise otsuse struktuurina:
 
 ```
-Discovery → AlfA-hindamine → BetA-hindamine → Live-hindamine
-            (ei kohustuslik   (kohustuslik     (kohustuslik
-            kõigile teenustEle, enne avalikKu   enne "betA"-
-            kuid soovitatud)  betA-käiVitust)   mäRgi
-                                                eemaldaMiSt ja
-                                                vana kanali
-                                                sulgemist)
+Avastamine → Alfa hindamine     → Beeta hindamine     → Täiskasutuse hindamine
+             (pole kõigile        (kohustuslik enne     (kohustuslik enne
+              teenustele           avaliku beeta         „beeta“ sildi eemaldamist
+              kohustuslik, kuid    käivitamist)          ja vana kanali sulgemist)
+              soovitatav)
 
-Iga hindamine: tõenD + meeskonna-intervjuU → paneeli otsuS
-pr. punkti
-  Täidetud / osaLiselt täidetud / ei täidetuD
-Üldine tulemus: Läbinud / Läbinud tingimusTeGa / EbaõnnestuNud
-(uuesti-hindamine vajalik)
+Iga hindamine: tõendid + meeskonna intervjuu → komisjoni otsus punkti kohta
+  Täidetud / Osaliselt täidetud / Ei ole täidetud
+Üldtulemus: Läbis / Läbis tingimustega / Kukkus läbi (vajalik uus hindamine)
 
-EbaõnnestumiSe kulu ≈ järgmiSE sprint-tsükli kulu
-                      paranDaMaKs + viivitus
-                      [kanalivahetuSe-säästuDeLe](../channel
-                      -shift-savings/), mida teenus oli
-                      rahastatud tarniMaKs
+Läbikukkumise kulu ≈ parandamiseks vajaliku järgmise sprinditsükli kulu
+                   + viivitus [kanalivahetuse säästudes](../kanalivahetuse-säästud/),
+                     mille tarnimiseks teenust rahastati
 ```
 
-Punkt 10 ("defineeri, mis edu näeb välja nagu, ja avalda jõuDluSe-andmed") on, mis toidab [kulu-pr.-transaktsiooni](../kulu-transaktsiooni-kohta/) ja [teenuseStandardid ja transaktsiooni-mõõdikuD](../teenusestandardid-ja-transaktsioonimõõdikud/) — Standard mandaTeerib mõõtmiSe, ei lihtsalt teenuSe.
+10. punkt („määratlege, milline näeb välja edu, ja avaldage tulemusandmed“) toidab [kulu tehingu kohta](../kulu-tehingu-kohta/) ja [teenusestandardite ja tehingumõõdikute](../teenusestandardid-ja-tehingumõõdikud/) näitajaid — standard nõuab mõõtmist, mitte ainult teenust.
 
 ## Läbitöötatud näide
 
-**Kohaliku omavalitsuse eluasemeTaotluSe-teenus**: linnaTeam jõuab omA betA-hinDamiSeSSE teenuseGa, mis täidab 11 14-st punktiST, kuid ebaõnnestub punkt 5-l ("kindlusta, et kõik saaVad kasutada teenust"), sest mingit assisteeritud-digiTaalsEt teeD ei eksisteeri taotlejaTeLe ühEta internetiGa, ja ebaõnnestub punkt 9-l, sest personaalseD andmed logitakse selgeTekstiNa aplikatsiooniTe veaRajadeS.
+**Kohaliku omavalitsuse eluasemetaotluse teenus**: nõukogu meeskond jõuab beeta hindamiseni teenusega, mis täidab 14 punktist 11, kuid kukub läbi 5. punktis („tagage, et kõik saavad teenust kasutada“), sest internetiühenduseta taotlejatele puudub abistatud digi tee, ja 9. punktis, sest isikuandmed logitakse rakenduse veajälgedesse lihttekstina.
 
 ```
-EbaõnnestumiSe otseNe kulu:
-  UuestiHinDamiSe-slot: 6-8-nädaliNe ootAmine järgmisELe
-  saadaolevaLe paneeliLe
-  AfHjälpnings-sprint: 2 arendajat × 3 nädalat × £550/päev
-  ≈ £34 650
-  AssisteeritUD-digiTaalsE-kanali-disain: 1 teadlane × 2
-  nädalat ≈ £5000
+Läbikukkumise otsene kulu:
+  Uue hindamise aeg: 6–8-nädalane ootamine järgmise vaba komisjonini
+  Parandussprint: 2 arendajat × 3 nädalat × £550 päevas ≈ £34 650
+  Abistatud digi kanali disain: 1 uurija × 2 nädalat ≈ £5000
 
-ViivitusE kulu: teenus oli prognoositud nihutaMaKs 40%
-18 000/aasta eluasemeKüsimusTeST £8,50-telefoniKõneDest
-£0,20-digitaalseteKs-transaktsioonideKs
-  = 7200 × (£8,50 − £0,20) = £59 760/aastas kaduNud, pro-
-    rateeritud ~2-kuuLiSeLe viivituSeLe ≈ £9960
+Viivituse kulu: teenus pidi prognoosi järgi viima 40 % 18 000 aastasest
+eluasemepäringust £8,50 maksvatest telefonikõnedest £0,20 maksvatesse
+digitaalsetesse tehingutesse
+  = 7200 × (£8,50 − £0,20) = £59 760 aastas kaotatud, proportsionaalselt
+    ~2-kuulise viivituse peale ≈ £9960
 
-EbaõnnestuNud hindamiSe koGukulu ≈ £49 610
+Läbikukkunud hindamise kogukulu ≈ £49 610
 ```
 
-AritmeetikA pointIks ei ole täpsus — see on, et ebaõnnestunud hindamine oMab reaalSe, arvutataVa hinNa, mis on täpselt, miks värataL on hambad.
+Arvutuse mõte ei ole täpsus — vaid see, et läbikukkunud hindamisel on päris, arvutatav hind, ja just seepärast on väraval hambad.
 
 ## Seos tarkvaraarendusega
 
-InseneriDeLe loeB Standard arhitektuuri- ja tarne-checkListiNa lige palju, kui poliitikaDokumenDina: punkt 11 ("vali õiged riistaD ja tehnoloogia") ja punkt 12 ("tee uus lähteKood avatuD") on otseSed inseneriOtsused, ja punkt 14 ("käita usaldusVäärset teenust") nõuab sama SLO-sid ja incidentI-protsesse, mida iga produktSiooniSüsteem vajab. See on vihmaVari-raamistik sellE peatükiLe — [kulu-pr.-transaktsiooni](../kulu-transaktsiooni-kohta/) ja [kanalivahetuSe-säästud](../kanalivahetuse-säästud/) on, mida Standard proOvib kaitstA finantsiLiselt, [digitaalne kaasatuS](../digitaalne-kaasatus/) on, mida punkt 5 eksisteerib garantEeriMaKs, ja [valitsus-kui-platVorm](../valitsus-kui-platvorm/)-komponendid (GOV.UK Notify, Pay, One Login) tasakaalustaVad punkti 13 ("kasuta ja panusta avatuD standardITe, jagatud komponenTiDe ja mustritELe") largely vaikimisi. Vaata ka [ehita versus ostA valitsuses](../ehita-versus-osta-valitsuses/) selle kohta, kuidas "õiged riistaD"-punkt kehtib hangeTe-otsusteS.
+Inseneride jaoks on standard niisama palju arhitektuuri ja tarne kontrollnimekiri kui poliitikadokument: 11. punkt („valige õiged tööriistad ja tehnoloogia“) ja 12. punkt („tehke uus lähtekood avatuks“) on otsesed inseneriotsused, ja 14. punkt („käitage usaldusväärset teenust“) nõuab samu teenustaseme eesmärke (SLO) ja intsidendiprotsesse, mida vajab iga tootmissüsteem. See on selle teemarühma katusraamistik — [kulu tehingu kohta](../kulu-tehingu-kohta/) ja [kanalivahetuse säästud](../kanalivahetuse-säästud/) on see, mida standard püüab rahaliselt kaitsta, [digitaalne kaasatus](../digitaalne-kaasatus/) on see, mille tagamiseks 5. punkt olemas on, ja [valitsus kui platvorm](../valitsus-kui-platvorm/) komponendid (GOV.UK Notify, Pay, One Login) täidavad 13. punkti („kasutage avatud standardeid, ühiseid komponente ja mustreid ning panustage neisse“) suuresti vaikimisi. Vt ka [ehitada või osta valitsuses](../ehitada-või-osta-valitsuses/) selle kohta, kuidas „õigete tööriistade“ punkt hankeotsustes välja paistab.
 
 ## Lõksud
 
-- **HindamiSe käsitlemine lancEeriMiSe-päeva-compliance-checkbox'iNa.** Meeskonnad, mis esimest korDa loevaD 14 punkti nädal enne nende betA-hindamist, ebaõnnestuvaD ettenähtAvalt; Standard on mõeldud kujundaMa otsuseid discoveryST edasI, ei auditeerima neid retroSpektiivselt.
-- **Prototüübi hindamine, ei teenuSe.** Osav demo saab läbida läbivaate, mille live, assisteeritud-digiTaalseLt-inklusiiVNe, incidentI-halDaTud versioon teenusEST ebaõnnestuKs — hindajaD on mõeldud selle lünka sondeeriMa, kuid iseSertifitseeritud minor-teenused jätaVad selle sageli vaheLe.
-- **Puudub uuesti-hindamine enne skaleerimiSt.** Teenus, hinnatud 5 %-liSE-kasutuselevõtuGa, ei jää automaatSelt vastavaKs 100 %-l — koormuS, ebaõnnestumisE-nõudlus, ja ääre-juhtumi-kasutajaD kõik muutuvaD.
-- **Service Standardi segiAjamine disainiSüsteemiGa.** GOV.UK Design System-komponendid tasakaalustavad mõned punktid (konsistentsus, ligiPääsetavuS), kuid Standard katab ka meeskonna-struktuuri, agiilSe-praktikA, ja andmeEetikA — hästi-stiilitud teenus saab ikkagi ebaõnnestuda punktidel 2, 6, või 9.
+- **Hindamise käsitlemine käivituspäeva vastavuslinnukesena**: meeskonnad, kes loevad 14 punkti esimest korda nädal enne beeta hindamist, kukuvad etteaimatavalt läbi; standard on mõeldud otsuste kujundamiseks alates avastamisetapist, mitte nende tagantjärele auditeerimiseks.
+- **Prototüübi, mitte teenuse hindamine**: lihvitud demo võib läbida ülevaatuse, milles teenuse päris versioon — abistatud digiga kaasav ja intsidentide halduse all — läbi kukuks; hindajad peaksid seda lõhet uurima, kuid ise sertifitseeritud väiksemad teenused jätavad selle sageli vahele.
+- **Uue hindamise puudumine enne laiendamist**: 5 % juurutuse juures hinnatud teenus ei jää 100 % juures automaatselt vastavaks — koormus, ebaõnnestumisnõudlus ja äärmusjuhtude kasutajad muutuvad.
+- **Teenusestandardi ja disainisüsteemi segiajamine**: GOV.UK disainisüsteemi komponendid täidavad mõned punktid (järjepidevus, ligipääsetavus), kuid standard hõlmab ka meeskonna ülesehitust, agiilset praktikat ja andme-eetikat — hästi kujundatud teenus võib ikkagi kukkuda läbi punktides 2, 6 või 9.
 
 ## Allikad
 

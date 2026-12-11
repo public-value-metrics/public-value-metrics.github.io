@@ -1,63 +1,51 @@
 # Mõjuhindamine versus protsessihindamine
 
-MõjuHindamine küsib, kas programm põhjustaS selle kavatsetud tulemusi. ProtsessiHindamine küsib, kas programm tegelikult tarnitud disainituD viisiL — kelleLe, millisel doosiL, ja millisteGa barjäärideGa või fasilitatoriDeGa teeL. Need on erinevad küsimused, mis nõuavad erinevaid meetodeid, ja HM Treasury Magenta Book käsitleb mõlema koos tellimist standardPraktikaNa, sest nõrK või null-mõju-tulemus on iseEnesest tõlgendamaTu: see ei saa öelda, kas programmi alusOlev teooria oli vale, või kas hea teooria lihtsalt mitte kunagi korralikuLt tarnitud.
+Mõjuhindamine küsib, kas programm põhjustas oma kavandatud tulemused. Protsessihindamine küsib, kas programm viidi tegelikult ellu nii, nagu kavandatud — kellele, millise doosiga ja milliste takistuste või soodustegurite saatel. Need on erinevad küsimused, mis nõuavad erinevaid meetodeid, ja HM Treasury Magenta Book peab mõlema koos tellimist standardpraktikaks, sest nõrk või null mõjutulemus on üksi tõlgendamatu: see ei ütle, kas programmi aluseks olev teooria oli vale või kas head teooriat lihtsalt kunagi korralikult ellu ei viidud.
 
 ## Miks see on oluline
 
-Valitsuse hindamised on korduvalt leidnud mitte mingit mõõdetAvat efekti programmiSt, omaMaTa mingit protsessiHindamist, et selgitada miks — jättes tellijad suuTeTuKs eristama "see idee ei töötA" (teooria-ebaõnnestumine) sellEst "see idee mitte kunagi tegelikult korralikuLt proOvitud" (implementatsiooni-ebaõnnestumine). Medical Research Council'i juhend keeruliste interventsioonide protsessiHindamiseST, avaldatuD BMJ-s 2015 ja laialDaseLt tsiteeritud koos Magenta Book'iGa, formaliseeris fideliteeDi, dooSi, ja ulatuSe kui tuumAsjaD, mida protsessiHindamine peab mõõtma. MõjuHindamise tellimine protsessiHindamiseTa riskeerib genuinely hea programmDisaini loobumist, sest see tarnitud pooleLe kavatsetuD populatsioonile fraktsiooniGa kavatsetuD intensiivsuSest — viga, mida süsteemE-ehitaja on hästi positsioneeritud ennetama, sest tarne-fideliteeT on täpselt see, mida operatiivseD andmeSüsteemid saavad fikseerida ligikaudu-reaalaeGa.
+Valitsuse hindamised on korduvalt leidnud, et programmil puudub mõõdetav mõju, ilma et oleks olnud protsessihindamist, mis selgitaks, miks — jättes tellijad võimetuks eristama olukorda „see idee ei tööta“ (teooria ebaõnnestumine) olukorrast „seda ideed ei ole kunagi korralikult proovitud“ (elluviimise ebaõnnestumine). Medical Research Councili juhend keeruliste sekkumiste protsessihindamise kohta, mis avaldati 2015. aastal ajakirjas BMJ ja mida tsiteeritakse laialt koos Magenta Bookiga, vormistas truuduse (fidelity), doosi ja haarde põhiasjadeks, mida protsessihindamine peab mõõtma. Mõjuhindamise tellimine ilma protsessihindamiseta riskib tõeliselt hea programmidisaini hülgamisega, sest see viidi ellu poolele kavandatud sihtrühmast murdosa kavandatud intensiivsusega — viga, mille ärahoidmiseks on süsteemiehitaja heal positsioonil, sest elluviimise truudus on täpselt see, mida tegevusandmete süsteemid suudavad peaaegu reaalajas koguda.
 
 ## Arvutus
 
 ```
-ProtsessiHindamine küsib:
- - Oli see tarnitud sihtPopulatsioonile, planeeritud dooSiL/
-   intensiivsuSel?
- - Sobitus tarne logikMudeli / muutuSe-teooria disainiga?
- - Mis barjäärid või fasilitatorid mõjutasid tarnet?
- Meetodid: fideliteeDi-kontrollid vastu eelSpetsifitseeritud
-           tärskliteLe, juhtumiUuringud, intervjuud,
-           administratiivseD tarne-andmed.
+Protsessihindamine küsib:
+ - Kas see viidi ellu sihtrühmale kavandatud doosi/intensiivsusega?
+ - Kas elluviimine vastas loogikamudeli / muutuse teooria disainile?
+ - Millised takistused või soodustegurid elluviimist mõjutasid?
+ Meetodid: truuduse kontrollid eelnevalt määratud lävede suhtes, juhtumiuuringud,
+           intervjuud, elluviimise haldusandmed.
 
-MõjuHindamine küsib:
- - Mis muutuS, ja kui palju sellest muutuSeST on omistataV
-   programmiLe?
- Meetodid: RCT, DiD, PSM, RDD — vaata mõjuHindamise-meetodid
-           — vastu kontrafaktuaali.
+Mõjuhindamine küsib:
+ - Mis muutus ja kui suur osa sellest muutusest on omistatav programmile?
+ Meetodid: RCT, DiD, PSM, RDD — vt impact-evaluation-methods — kontrafaktuaali suhtes.
 
-Kombineeritud diagnoos:
- Puudub efekt + kõrge fideliteeT  → teooria-ebaõnnestumine:
-                                    mudel ise ei tootnud
-                                    tulemust
- Puudub efekt + madal fideliteeT  → implementatsiooni-
-                                    ebaõnnestumine: mudelit
-                                    mitte kunagi korralikuLt
-                                    testitud
- Efekt leitud + kõrge fideliteeT  → replitseeri usaldusEgA
- Efekt leitud + madal fideliteeT  → uuri edasi: efekt võib
-                                    olla fragiile või sIte-
-                                    spetsiifiline
+Ühendatud diagnoos:
+ Mõju puudub + kõrge truudus   → teooria ebaõnnestumine: mudel ise ei andnud tulemust
+ Mõju puudub + madal truudus   → elluviimise ebaõnnestumine: mudelit pole kunagi korralikult testitud
+ Mõju leitud + kõrge truudus   → korrake kindlalt
+ Mõju leitud + madal truudus   → uurige edasi: mõju võib olla habras või asukohapõhine
 ```
 
 ## Läbitöötatud näide
 
-**Kohalik omavalitsus (lapseVanemlikKuSe programm)**: mõjuHindamine, kasutaDES erinevuste-erinevused, leiab +2-protsendipunkti muutuSe lapse-heaolu-mõõdikuS — ei statistiLiselt oluline. ProtsessiHindamine, käivitatuD koos selleGa, leiab, et programm jõudis ainult 210-le 500 sihitud perekonnaST (42 % ulatus), ja neist, ainult 95 lõpetasid eelSpetsifitseeritud fideliteeDi-tärskli 75 %+ osaletuD sessioonidest — 19 % algsest planeeritud ulatuSest. Järeldus: nõrK mõjuTulemus on konsistentne implementatsiooni-ebaõnnestumiSeGa, mitte tõenD, et programm-mudel ei töötA; sobiv vastus on parandada suunamiSteE, mis põhjustaS 58 %-liSe languSe, mitte programmDisaini loobumine.
+**Kohalik omavalitsus (vanemlusprogramm)**: erinevuste erinevuse meetodil tehtud mõjuhindamine leiab laste heaolu mõõdikus +2 protsendipunkti muutuse — statistiliselt mitteolulise. Sellega paralleelselt tehtud protsessihindamine leiab, et programm jõudis ainult 210 pereni 500 sihitud perest (42 % haare), ja neist ainult 95 täitsid eelnevalt määratud truuduse läve, milleks oli osalemine vähemalt 75 % sessioonidest — 19 % algselt kavandatud haardest. Järeldus: nõrk mõjutulemus on kooskõlas elluviimise ebaõnnestumisega, mitte tõendiga, et programmi mudel ei tööta; asjakohane vastus on parandada suunamisteed, mis põhjustas 58 % väljalangevuse, mitte hüljata programmi disaini.
 
-**Heategevusorganisatsioon (digiKirjaOskuSe programm)**: mõjuHindamine leiab tugevA efekti (+18 protsendipunkti digiKindlustuse-skooril), ja parallelne protsessiHindamine kinnitab 92 % fideliteeDi planeeritud õppekavaLe üle kõigE 12 tarne-asukoha. Kombineeritult saab rahastaja programmi skaleerida usaldusEgA, sest efekt on näidatud, et see hoiab konsistentSelt, mitte olleS üheST ebaTavaliSelt heaST asukohaST toode.
+**Heategevusorganisatsioon (digioskuste programm)**: mõjuhindamine leiab tugeva mõju (+18 protsendipunkti digitaalse enesekindluse skooris), ja paralleelne protsessihindamine kinnitab 92 % truudust kavandatud õppekavale kõigis 12 elluviimiskohas. Koos võttes saab rahastaja programmi kindlalt laiendada, sest on näidatud, et mõju püsib järjekindlalt, mitte ei ole ühe ebatavaliselt hea asukoha tulemus.
 
 ## Seos tarkvaraarendusega
 
-ProtsessiHindamisE andmed on täpselt, mida tarneSüsteemid on hästi positsioneeritud fikseerima: osaleMine vastu plaanile, sessiooni-doSeerimine, ja langus igAl staadiumil suunamiSe- või registreerimiS-tragiS — sama trAgi-analüütika, mida insenerid juba ehitavad tooteOmaDusteLe, rakendatuD sotsiaalse programmi tarne-pipeliNiLe selle asemel. Fideliteedi- ja ulatuSe-mõõdikuDe söötmine programmJuhTiDeLe ligikaudu-reaalaeGa, selle asemel, et ootaDa grAndi-lõpu-hindamist, lubab katkisT suunamiSTeE fikseerida programmiSisEselt selle asemel, et see avastataKse ainult korD, kui rahastamisPerIood on lõppenud. Vaata [mõjuHindamise-meetodid](../mõjuhindamise-meetodid/) põhjusLikE disainideKs, millegA protsessiHindamine on paariS, [muutuSe teooria](../muutuse-teooria/) ja [logikMudel](../logiline-mudel/) disainiKs, mille vastu protsessiHindamine kontrollib fideliteeDi, ja [kasuteostuS](../kasuteostus/) tarne jälgimiSeKs läbi tulemusteNi, mis lubati.
+Protsessihindamise andmed on just see, mida elluviimissüsteemid suudavad hästi koguda: kohalolek plaani suhtes, sessioonide doos ja väljalangevus suunamis- või registreerimislehtri igas etapis — sama lehtrianalüütika, mida insenerid juba tootefunktsioonide jaoks ehitavad, rakendatuna hoopis sotsiaalprogrammi elluviimise torustikule. Truuduse ja haarde mõõdikute edastamine programmijuhtidele peaaegu reaalajas, selle asemel et oodata toetusperioodi lõpu hindamist, laseb katkise suunamistee parandada programmi keskel, selle asemel et see avastataks alles pärast rahastusperioodi lõppu. Vt [mõjuhindamise meetodid](../mõjuhindamise-meetodid/) põhjuslike disainide kohta, millega protsessihindamine paaritatakse, [muutuse teooria](../muutuse-teooria/) ja [loogikamudel](../loogikamudel/) disaini kohta, mille suhtes protsessihindamine truudust kontrollib, ning [kasu realiseerimine](../kasu-realiseerimine/) elluviimise jälgimise kohta kuni lubatud tulemusteni.
 
 ## Lõksud
 
-- **MõjuHindamise tellimine üksi.** Null või nõrK tulemus ei saa seejärel tõlgendataKs teooria-ebaõnnestumiSeKs või implementatsiooni-ebaõnnestumiSeKs, mis on täpselt distinktsioon, mis loeb, otsustaMaKs, mida järgneValt teha.
-- **ProtsessiHindamise käsitlemine pehmeKs lisaKs.** Selle vajab sama rangust ja eelSpetsifitseeritud fideliteeDi-kriteeriume kui mõjuDisain, või see kollapseerub anekDoodiKs, kui tulemused saabuvad.
-- **"Õigeaegne ja eelArve-siseS" segiAjamine "tarnitud nagu disainitud"-GA.** ProtsessiHindamine kontrollib fideliteeDi mudeliLe — dooS, sihtGrupp, sisu — ei projektHaldusE RAG-statust.
-- **FideliteeDi-tärsklite mitte eelRegistreerimine.** Otsustamine pärast faktI, mis loeb "piisavaKs dooSiKs," muudab mistahes selgituSe pettumust-valmistavaST mõjuTulemuSeSt näivaKs post-hoc vabanDuSteGa.
+- **Ainult mõjuhindamise tellimine.** Siis ei saa nulli või nõrka tulemust tõlgendada teooria või elluviimise ebaõnnestumisena, ja just see eristus on oluline järgmise sammu otsustamisel.
+- **Protsessihindamise käsitlemine pehme lisana.** See vajab sama rangust ja eelnevalt määratud truuduse kriteeriume kui mõjudisain, muidu variseb see tulemuste saabudes anekdoodiks kokku.
+- **„Õigel ajal ja eelarve piires“ ning „kavandatud viisil ellu viidud“ segiajamine.** Protsessihindamine kontrollib truudust mudelile — doos, sihtrühm, sisu —, mitte projektijuhtimise foori (RAG) olekut.
+- **Truuduse lävede eelregistreerimata jätmine.** Kui otsustatakse tagantjärele, mis loetakse „piisavaks doosiks“, paistab iga pettumust valmistava mõjutulemuse selgitus tagantjärele vabandusena.
 
 ## Allikad
 
 - HM Treasury, Magenta Book (2020). <https://www.gov.uk/government/publications/the-magenta-book>
-- Moore G, et al., "Process evaluation of complex interventions: Medical Research Council
-  guidance." BMJ 2015;350:h1258. <https://www.bmj.com/content/350/bmj.h1258>
+- Moore G, et al., "Process evaluation of complex interventions: Medical Research Council guidance." BMJ 2015;350:h1258. <https://www.bmj.com/content/350/bmj.h1258>
 - National Audit Office, programme evaluation reports. <https://www.nao.org.uk/>

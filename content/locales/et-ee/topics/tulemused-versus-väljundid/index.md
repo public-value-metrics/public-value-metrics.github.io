@@ -1,43 +1,40 @@
 # Tulemused versus väljundid
 
-Väljund on tegevuse otseNe, loendatAv toode — see eksisteerib hetKeL, mil tarne toimub, efektist sõltumata, mis seL on. Tulemus on muutus, mis järgneb mõjutatuTeLe inimesTeLe, kohaLe, või süsteemiLe. "500 inimest osales tööOtsinguTöökojaS" on väljund: see on tõsi ka, kui ükski neist ei leia tööd. "500 inimeSe tööHõiveVäljavaated paranesid" on tulemuse-väide, ja see vajab tõendit muutuSeST, mitte ainult tõendit osalemiSeSt — segaDus, mis toodab rohkem misLeADivaid grAndi-raporteid kui peaaegu mistahes muu mõõtmisViga sektoris.
+Väljund on tegevuse otsene, loendatav toode — see on olemas hetkel, mil osutamine toimub, olenemata sellest, milline mõju sellel on. Tulemus on muutus, mis järgneb asjaosalistele inimestele, kohale või süsteemile. „500 inimest osales tööotsingu töötoas“ on väljund: see on tõsi ka siis, kui ükski neist tööd ei leia. „500 inimese töövõimalused paranesid“ on tulemusväide, ja see nõuab tõendeid muutuse, mitte ainult osalemise kohta — segadus, mis toodab rohkem eksitavaid toetusaruandeid kui peaaegu ükski teine sektori mõõtmisviga.
 
 ## Miks see on oluline
 
-HM Treasury Magenta Book ja rahastajad nagu National Lottery Community Fund nõuavad mõlemad tulemus-raporteerimist spetsiifiLiselt sellepärast, et väljundid on, mida programmid raporteerivad vaikimisi: need on odavaD loenDaDA, alati saadaolevaD, ja alati näivaD positiivsED. Väljunditulemus ei saa literAalseLt kunagi langeda programmi ebaõnnestumisE tulemuseL — rohkem tarnitud sessiooNE on alati "rohkem," kuSjuures tulemus saab paljastada, et programm ei töötA. National Audit Office on korduvalt kritiseerinud riiklikke programme tegevuSe-tasemete raporteerimiSe eest, nagu oleksid need eduTõenD; tarkvaraSüsteem, mis muudab ainult väljundid lihtsaKs raporteeriDA, tugevdab seda vaikimisi, sest väljundid ei vajA mingit jälgimiS-andme-kogumist ja tulemused vaJaVad.
+HM Treasury Magenta Book ja sellised rahastajad nagu National Lottery Community Fund nõuavad tulemuste aruandlust just seepärast, et väljundid on see, mida programmid vaikimisi raporteerivad: neid on odav loendada, need on alati olemas ja paistavad alati positiivsed. Väljundite arv ei saa programmi ebaõnnestumise tulemusel sõna otseses mõttes kunagi langeda — rohkem läbiviidud sessioone on alati „rohkem“ —, samas kui tulemus võib paljastada, et programm ei tööta. National Audit Office on korduvalt kritiseerinud valitsuse programme tegevuste tasemete raporteerimise eest, nagu oleksid need eduka tõendid; tarkvarasüsteem, mis teeb lihtsaks ainult väljundite raporteerimise, tugevdab seda vaikimisi, sest väljundid ei nõua järelandmete kogumist, tulemused aga nõuavad.
 
 ## Arvutus
 
-Formulat ei ole, kuid on usaldusVäärne test mõõdiku klasseFitseerimiSeKs:
+Valemit ei ole, kuid on usaldusväärne test mõõdiku liigitamiseks:
 
 ```
-Väljundi test:  on see loenDatAv tarne-punktiS, tõsi ka, kui
-                vastuVõtja ei ole mõjutatud?
-Tulemuse test: nõuab see enne/pärast või -GA/-TA võrdlust,
-               et olla meaningful?
+Väljundi test:  kas see on loendatav osutamise hetkel ja tõene ka siis, kui saajat see ei mõjuta?
+Tulemuse test:  kas see nõuab tähenduslikuks olemiseks enne-pärast- või koos-ilma-võrdlust?
 
-Kui number saab olla tõsi null-kasuGa kelleleGi, on see
-väljund.
+Kui number võib olla tõene nii, et keegi ei saa mingit kasu, on see väljund.
 ```
 
-See istuB laiema [logikMudeli](../logiline-mudel/) ahela sees ja sõltub tulemuse-lülidest, mis on defineeritud [muutuSe teooriaS](../muutuse-teooria/); tulemuse muutmine rahaKs kasutab meetodeid [sotsiaalseS tulus investeeringult](../sotsiaalne-tulu-investeeringult/).
+See asub laiema [loogikamudeli](../loogikamudel/) ahela sees ja sõltub [muutuse teoorias](../muutuse-teooria/) määratletud tulemusseostest; tulemuse rahaks teisendamine kasutab teema [sotsiaalne tulu investeeringult](../sotsiaalne-tulu-investeeringult/) meetodeid.
 
 ## Läbitöötatud näide
 
-**Kohalik omavalitsus (tööHõiveToetus)**: väljund — 500 inimest osales tööOtsinguTöökojaS. Tulemus — 12-kuulisel jälgimiSel on 140 neist 500-st (28 %) püsivaS tööHõiveS (6+ kuud). VõrdlusGrupp sarnasteGa omadusteGa, kuid programmJuurdePääSuTa, omab 15 % baasJoone tööHõiveMäärA samal perioodil. NetoTulemuse kasv: 28 % − 15 % = 13 protsendipunkti, nii et hinnanguliselt 500 × 0,13 = 65 lisaInimest on tööS, kes muidu ei oleks — omistatav tulemus, erinev nii 500-inimese-osaleMisE-näitajast kui 140-rajuST tööHõiveTulemuSeSt.
+**Kohalik omavalitsus (tööhõive toetus)**: väljund — 500 inimest osales tööotsingu töötubades. Tulemus — 12 kuu järelkontrollis on neist 500-st 140 (28 %) püsival tööl (6+ kuud). Sarnaste tunnustega, kuid programmile ligipääsuta võrdlusrühma tööhõive baasmäär on sama perioodi jooksul 15 %. Neto tulemuse tõus: 28 % − 15 % = 13 protsendipunkti, nii et hinnanguliselt 500 × 0,13 = 65 täiendavat inimest on tööl, kes muidu poleks olnud — omistatav tulemus, mis erineb nii 500 osaleja arvust kui ka 140 toorest tööhõive arvust.
 
-**Heategevusorganisatsioon (kirjaOskuSe heategevusorganisatsioon)**: väljund — 1200 lugemisSessiooni tarnitud 300 lapseLe. Tulemus — keskmine lugemisVanuS paranes 8 kuu võrra üle 6-kuuLise perioodi, vastu oodatuD 6-kuuliseLe loomuliKuLe progressiooniLe baasJoones 6 kuud. NetoTulemusE kasv: 8 − 6 = 2 kuud lisaLugemisVanuSe paranemiSt lapse kohta, omistatav programmiLe, mitte täiS 8-kuuLinE näitaja.
+**Heategevusorganisatsioon (kirjaoskuse heategevus)**: väljund — 300 lapsele viidi läbi 1200 lugemissessiooni. Tulemus — keskmine lugemisiga paranes 6 kuu jooksul 8 kuu võrra, võrreldes oodatava loomuliku arengu 6 kuu baasmääraga. Neto tulemuse kasv: 8 − 6 = 2 kuud täiendavat lugemisea paranemist lapse kohta, mis on omistatav programmile, mitte kogu 8 kuu arv.
 
 ## Seos tarkvaraarendusega
 
-SündmuSLogid ja transaktSiooniLiseD süsteemid instrumenteerivad väljundeid peaaegu automaatSelt — lehEVaatamiSed, sessioonid, suleTud pileTid, broneeritud kohtumised — sest need genereeritaKse süsteemi poolt, mis teeb oma tööd. Tulemused vajavad andmeMudelit, mis fikseerib samA indiviidI hilisemaL ajaPunktiL vastu baasJooneLe või võrdluSeLe, mis peab olema sihilikult disainitud: jälgimiSUuringud, sidutud administratiivseD registrid, või võrdlusKohort. RaporteerimisRiist, mis toetab ainult esimest, juhiB vaikselt organisatsiooni väljunditeja-ainult-raporteerimiSe suunas, ükskõik mida rahastaja küsis. Vaata [logikMudel](../logiline-mudel/) kohaks, kuS tulemused istuvad vastutusAhelaS, [kulu tulemuse kohta](../kulu-tulemuse-kohta/) sellE distinktSiooni muutmiSeKs ühikuKulu-mõõdikuKs, ja [avaliku sektori KPId](../avaliku-sektori-kpid/) laiemaST mõõdikuValikuST mustriST.
+Sündmuste logid ja tehingusüsteemid mõõdavad väljundeid peaaegu automaatselt — lehevaatamised, sessioonid, suletud piletid, broneeritud kohtumised —, sest need tekivad süsteemi oma töö tegemisel. Tulemused nõuavad andmemudelit, mis kogub sama isiku kohta andmeid hilisemal ajahetkel võrreldes lähtetaseme või võrdlusrühmaga, ja see tuleb teadlikult sisse disainida: järelküsitlused, lingitud halduskirjed või võrdlusrühm. Aruandlustööriist, mis toetab ainult esimest, suunab organisatsiooni vaikselt ainult väljundite aruandluse poole, ükskõik mida rahastaja küsis. Vt [loogikamudel](../loogikamudel/) selle kohta, kus tulemused vastutusahelas asuvad, [kulu tulemuse kohta](../kulu-tulemuse-kohta/) selle eristuse ühikukulu mõõdikuks muutmise kohta ja [avaliku sektori KPI-d](../avaliku-sektori-kpi-d/) mõõdikute valiku laiema mustri kohta.
 
 ## Lõksud
 
-- **Väljundite raporteerimine, nagu oleksid need tulemused.** "500 inimest osales" implitseerib kasu seda demonstreerimaTa; märgista osaleMine väljundiKs selgeSõnaliselt.
-- **Puudub baasJoon või võrdlusGrupp.** TulemuseNäitaja ilma kontrafaktuaaliTa — vaata [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/) — ei saa eraldada programmi efekti sellEst, mis oleks juhtunud niikuinii.
-- **Optimeerimine rahastatuD mõõdikuLe.** Kui rahastamine on seotud väljundi-volümiGa, maksimeerivad tarneMeeskonnad rationaalseLt osaleMist vastupidavA muutuSe üle, Goodharti seaduSe ebaõnnestumisMuster.
-- **Tulemuse-pesemine.** Väljundi-mõõdiku ümbermärgistamine tulemuse-kõlaVa keeleGa ("engagementi tulemused: 500 osalejat") ilma mistahes jälgimisMõõtmiSeTa selle taga.
+- **Väljundite raporteerimine nii, nagu oleksid need tulemused.** „500 inimest osales“ vihjab kasule seda näitamata; märgistage osalemine selgesõnaliselt väljundina.
+- **Lähtetaseme või võrdlusrühma puudumine.** Tulemusarv ilma kontrafaktuaalita — vt [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/) — ei suuda eraldada programmi mõju sellest, mis oleks juhtunud niikuinii.
+- **Optimeerimine rahastatud mõõdiku järgi.** Kui rahastus on seotud väljundi mahuga, maksimeerivad tarnemeeskonnad ratsionaalselt osalemist püsiva muutuse asemel — Goodharti seaduse ebaõnnestumise viis.
+- **Tulemuspesu.** Väljundmõõdiku ümbernimetamine tulemusena kõlava sõnastusega („kaasatuse tulemused: 500 osalejat“) ilma ühegi järelmõõtmiseta selle taga.
 
 ## Allikad
 

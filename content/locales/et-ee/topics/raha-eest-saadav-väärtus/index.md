@@ -1,72 +1,65 @@
 # Raha eest saadav väärtus (VFM)
 
-Value for money on Ühendkuningriigi avaliku sektori formaalne test selle kohta, kas kulutamine saavutab parima võimaliku kulu ja kasu tasakaalu. HM Treasury Green Book raamistab selle kolme "E"-ga — economy (säästlikkus), efficiency (efektiivsus), ja effectiveness (tulemuslikkus) — kusjuures equity (õiglus) on vaieldav neljas E. Iga avaliku sektori äriJuhtum, mis läbib kontrolli, peab vastama kõigile kolmele selgeSõnaliselt, mitte lihtsalt väitma, et kulutus on "väärt".
+Raha eest saadav väärtus on Ühendkuningriigi avaliku sektori ametlik test selle kohta, kas kulutused saavutavad parima võimaliku kulu ja kasu tasakaalu. HM Treasury Green Book raamistab selle kolme „E“ kaudu — säästlikkus (economy), tõhusus (efficiency) ja mõjusus (effectiveness) —, kusjuures võrdsust (equity) kaitstakse üha enam vaieldava neljandana. Iga avaliku sektori äriloogika, mis kontrollile vastu peab, peab vastama kõigile kolmele selgesõnaliselt, mitte lihtsalt väitma, et kulutus on „seda väärt“.
 
 ## Miks see on oluline
 
-VFM ei ole sünonüüm "odavale". Green Book (HM Treasury, 2022. aasta väljaanne) on selgeSõnaline, et madalaima kuluga variandi ostmine (economy) kontrollimata, et see toodab kavatsetud tulemusi (effectiveness), on tavaline ja kulukas viga — hankimine, mis säästab 10 % ühikuKulust, kuid annab 40 % vähem mõju, on halvem väärtus, mitte parem. KolmE-raamistik sunnib äriJuhtumit eraldama kolm tegelikult erinevat ebaõnnestumisMustrit: sisendite eest liiga palju maksmine, sisendite raiskamine väljunditeks konverteerimisel, ja väljundite tootmine, mis ei konverteeru tulemusteks, mida keegi tahtis. Ühendkuningriigi valitsuse kulutusKontrollid — Treasury kinnitusPunktid, National Audit Office (NAO) value-for-money-uuringud, ja osakondlikud raamatupidamisAmetnike hinnangud — on ehitatud selle kolmeosalise testi ümber, nii et inseneriÄriJuhtum, mis käsitleb ainult kulu (economy), ebaõnnestub kontrollis, isegi kui tehnoloogia on usaldusväärne.
+VFM ei ole sünonüüm sõnale „odav“. Green Book (HM Treasury, 2022. aasta väljaanne) ütleb selgesõnaliselt, et madalaima kuluga variandi ostmine (säästlikkus) ilma kontrollimata, kas see toodab kavandatud tulemusi (mõjusus), on levinud ja kallis viga — hange, mis säästab ühikukulult 10 %, kuid toob 40 % vähem mõju, on halvem väärtus, mitte parem. Kolme E raamistik sunnib äriloogikat eraldama kolme tõeliselt erinevat ebaõnnestumise viisi: sisendite eest liiga palju maksmine, sisendite raiskamine nende väljunditeks muutmisel ja väljundite tootmine, mis ei muutu tulemusteks, mida keegi tahtis. Ühendkuningriigi valitsuse kulutuste kontrollid — Treasury kinnituspunktid, National Audit Office'i (NAO) raha eest saadava väärtuse uuringud ja ministeeriumide arvestusametnike hinnangud — on ehitatud selle kolmeosalise testi ümber, nii et inseneri äriloogika, mis käsitleb ainult kulu (säästlikkust), kukub kontrollil läbi isegi siis, kui tehnoloogia on usaldusväärne.
 
-"Neljas E", equity, on vaieldav täpselt seetõttu, et see võib konfliktida teiste kolmega: kõige efektiivsem viis teenust riiklikult tarnida on harva kõige õiglasem, kuna tarne koondamine seal, kus kodanikke on odavaim jõuda, tähendab sageli raskeminiJõutavate alaTeenindamist. Green Booki 2020. aasta revisjon reageeris kriitikale (sealhulgas 2020. aasta Treasury Select Committee'lt ja IPPR North'ilt), et puhtad kulu-kasu-suhted soosivad süstemaatiliselt juba jõukaid piirkondi, nõudes, et hinnangud käsitleksid jaotuslikku mõju selgeSõnaliselt — vaata [jaotuslik kaalumine](../jaotuslik-kaalumine/).
+„Neljas E“, võrdsus, on vaieldav just seepärast, et see võib ülejäänud kolmega vastuolus olla: kõige tõhusam viis teenuse riiklikuks osutamiseks on harva kõige võrdsem, sest osutamise koondamine sinna, kus kodanikeni jõudmine on kõige odavam, tähendab sageli kõige raskemini tavutatavate alateenindamist. Green Booki 2020. aasta läbivaatamine vastas kriitikale (sealhulgas 2020. aasta Treasury Select Committee'lt ja IPPR Northilt), et puhtad kulu-tulu suhtarvud soosisid süstemaatiliselt juba jõukaid piirkondi, nõudes, et hindamised käsitleksid jaotuslikku mõju selgesõnaliselt — vt [jaotuslik kaalumine](../jaotuslik-kaalumine/).
 
 ## Arvutus
 
-VFM ei ole üks suhtarv, vaid kolmeosaline (või neljaOsaline) diagnostika, mida rakendatakse järjestikku:
+VFM ei ole üks suhtarv, vaid kolme- (või nelja-) osaline diagnostika, mida rakendatakse järjest:
 
 ```
-Economy (säästlikkus): Ostetakse sisendeid madalaima mõistliku
-                        kuluga vajalikule kvaliteedile? (£ sisendi
-                        ühiku kohta)
+Säästlikkus:   Kas sisendid ostetakse nõutava kvaliteedi juures madalaima
+               mõistliku kuluga?  (£ sisendiühiku kohta)
 
-Efficiency (efektiivsus): Kui hästi konverteeritakse sisendid
-                          väljunditeks? (väljundid / sisendid,
-                          nt töödeldud juhtumid juhtumitöötaja-
-                          tunni kohta)
+Tõhusus:       Kui hästi sisendid väljunditeks muudetakse?
+               (väljundid / sisendid, nt menetletud juhtumid juhtumikorraldaja tunni kohta)
 
-Effectiveness (tulemuslikkus): Toodavad väljundid tegelikult
-                                kavatsetud tulemusi? (saavutatud
-                                tulemused / kavatsetud tulemused)
+Mõjusus:       Kas väljundid toodavad tegelikult kavandatud tulemusi?
+               (saavutatud tulemused / kavandatud tulemused)
 
-[Equity (õiglus)]: On kulud ja kasud jaotatud õiglaselt elanik-
-                    konna vahel, või koondunud kõige vähem
-                    vajavatele?
+[Võrdsus]:     Kas kulud ja kasud on elanikkonna vahel õiglaselt jaotunud
+               või koondunud neile, kes neid kõige vähem vajavad?
 ```
 
-VFM-ebaõnnestumine võib esineda igas etapis sõltumatult: säästlik hankimine ebaefektiivse tarnega; efektiivne vale väljundi tarne; efektiivsed tulemused ostetud liigse kuluga. Vaata [avaliku sektori KPId](../avaliku-sektori-kpid/), kuidas need teisenevad mõõdetavateks indikaatoriteks, ja [kuluefektiivsuse analüüs valitsuses](../kuluefektiivsuse-analüüs-valitsuses/) formaalse võrdlusMeetodi jaoks.
+VFM-i ebaõnnestumine võib toimuda igas etapis sõltumatult: säästlik hange ebatõhusa osutamisega; vale väljundi tõhus tootmine; mõjusad tulemused ülemäärase kuluga. Vt [avaliku sektori KPI-d](../avaliku-sektori-kpi-d/) selle kohta, kuidas need muutuvad mõõdetavateks näitajateks, ja [kulutõhususe analüüs valitsuses](../kulutõhususe-analüüs-valitsuses/) ametliku võrdlusmeetodi kohta.
 
 ## Läbitöötatud näide
 
-**Kohaliku omavalitsuse kontaktKeskus**: linnavalitsus võrdleb kahte varianti uue juhtumiHaldusSüsteemi jaoks.
+**Kohaliku omavalitsuse kontaktkeskus**: nõukogu võrdleb uue juhtumihaldussüsteemi kahte varianti.
 
-- *Variant A*: 600 000 £ litsents (odavaim saadaval), kuid agendid kulutavad siiski keskmiselt 22 minutit juhtumi kohta, sest töövoog nõuab käsitsi uuesti sisestamist süsteemide vahel — efektiivsus on kehv.
-- *Variant B*: 900 000 £ litsents, integreeritud töövoog, agendid kulutavad keskmiselt 9 minutit juhtumi kohta.
+- *Variant A*: £600 000 litsents (odavaim saadaolev), kuid agendid kulutavad endiselt keskmiselt 22 minutit juhtumi kohta, sest töövoog nõuab andmete käsitsi uuesti sisestamist süsteemide vahel — tõhusus on kehv.
+- *Variant B*: £900 000 litsents, integreeritud töövoog, agendid kulutavad keskmiselt 9 minutit juhtumi kohta.
 
-Economy üksi soosib A-d (300 000 £ odavam). Kuid 40 000 juhtumi/aastas juures maksab A 40 000 × 22/60 = 14 667 personaliTundi; B maksab 40 000 × 9/60 = 6 000 personaliTundi. Täielikult koormatud personaliKulu 28 £/tund juures maksab A 410 667 £/aastas personaliAjas versus B 168 000 £/aastas — 242 667 £/aastane efektiivsusLünk, mis ületab 300 000 £ eelKuluErinevuse 14 kuu jooksul. VFM soosib B-d, kui efektiivsus arvesse võetakse, mitte A-d.
+Säästlikkus üksi soosib A-d (£300 000 odavam). Kuid 40 000 juhtumi juures aastas maksab A 40 000 × 22/60 = 14 667 töötunnitundi; B maksab 40 000 × 9/60 = 6000 töötundi. Täiskoormusega töötajakulu £28 tunnis juures maksab A töötajate ajas £410 667 aastas võrreldes B £168 000-ga aastas — £242 667 aastane tõhususe lõhe, mis neelab £300 000 suuruse esialgse säästlikkuse erinevuse 14 kuu jooksul. Kui tõhusus arvesse võtta, soosib VFM B-d, mitte A-d.
 
-**Heategevuse tarneToetus**: rahastaja võrdleb 50 000 £ toetust, mis saavutab 200 edukat töökohtPlaceerimist (250 £/placeering — ilmselt suurepärane economy), 120 000 £ toetusega, mis saavutab 350 placeeringut, mis püsivad üle 12 kuu, versus esimese toetuse placeeringud, millest pooled lõpevad 3 kuu jooksul. Effectiveness — kestvad tulemused — pöörab ilmse VFM-järjestuse: tegelik kulu *kestva* placeeringu kohta on 250 £ ÷ 0,5 = 500 £ esimese toetuse jaoks, versus 120 000 £/350 ≈ 343 £ teise jaoks.
+**Heategevusorganisatsiooni tarnetoetus**: rahastaja võrdleb £50 000 suurust toetust, mis saavutab 200 edukat tööle paigutamist (£250 paigutuse kohta — näiliselt suurepärane säästlikkus), £120 000 suuruse toetusega, mis saavutab 350 paigutust, mis kestavad üle 12 kuu, võrreldes esimese toetuse paigutustega, millest pooled katkevad 3 kuu jooksul. Mõjusus — püsivad tulemused — pöörab näilise VFM-järjestuse ümber: tegelik kulu *püsiva* paigutuse kohta on esimese toetuse puhul £250 ÷ 0,5 = £500, teise puhul £120 000/350 ≈ £343.
 
 ## Seos tarkvaraarendusega
 
-VFM annab inseneriMeeskondadele distsipliini tehnoloogiaÄriJuhtumite raamistamiseks viisil, kuidas finants- ja audiitorFunktsioonid neid tegelikult loevad:
+VFM annab inseneride meeskondadele distsipliini tehnoloogia äriloogikate raamistamiseks nii, nagu rahandus- ja auditifunktsioonid neid tegelikult loevad:
 
-- Esita economy, efficiency, ja effectiveness eraldi ridaPunktidena äriJuhtumis, mitte üks segatud "väärtuse" number — Green Bookile koolitatud retsensent küsib täpselt sellist lahtiJaotust.
-- Hoia kurjast hankimiskulu (economy) optimeerimisest integratsiooni ja töövoo efektiivsuse arvelt, väga tavaline vale sääst valitsuse IT-s (vaata [omandiKulu valitsuse IT-s](../koguomandikulu-statslikus-it-s/) ja [ehita versus ostA valitsuses](../ehita-versus-osta-valitsuses/)).
-- Effectiveness nõuab tulemusAndmeid, mitte ainult väljundiLoendust — ühenda tarneMõõdikud [tulemustega versus väljunditega](../tulemused-versus-väljundid/) ja tegelikule hindamisele [kontrafaktuaalse analüüsi](../kontrafaktuaalne-analüüs/) kaudu, mitte eeldades, et väljundid tähendavad tulemusi.
-- Kui süsteem teenindab ebaühtlaselt piirkondade või demograafia lõikes, on õigluseKüsimus legitiimne VFM-vastuväide, mitte eraldi "oleks tore" — vaata [digitaalne kaasatus](../digitaalne-kaasatus/).
+- Esitage säästlikkus, tõhusus ja mõjusus äriloogikas eraldi ridadena, mitte ühe segatud „väärtuse“ numbrina — Green Booki järgi koolitatud ülevaataja küsib just seda jaotust.
+- Hoiduge hankekulu (säästlikkuse) optimeerimisest integratsiooni ja töövoo tõhususe arvelt, mis on valitsuse IT-s väga levinud näiline sääst (vt [omamise kogukulu valitsuse IT-s](../omamise-kogukulu-valitsuse-it-s/) ja [ehitada või osta valitsuses](../ehitada-või-osta-valitsuses/)).
+- Mõjusus nõuab tulemusandmeid, mitte ainult väljundite arvu — siduge tarnemõõdikud teemaga [tulemused versus väljundid](../tulemused-versus-väljundid/) ja päris hindamisega [kontrafaktuaalse analüüsi](../kontrafaktuaalne-analüüs/) kaudu, selle asemel et eeldada, et väljundid tähendavad tulemusi.
+- Kui süsteem teenindab piirkondi või demograafilisi rühmi ebaühtlaselt, on võrdsuse küsimus õigustatud VFM-i vastuväide, mitte eraldi „tore oleks“ — vt [digitaalne kaasatus](../digitaalne-kaasatus/).
 
 ## Lõksud
 
-- **VFM-i võrdSustamine madalaima hinnaga.** Economy on kolmandik (või veerand) testist; Green Book hoiatab selgeSõnaliselt "madalaima kulu" hankeReeglite eest, mis ignoreerivad efficiency't ja effectiveness't.
-- **Väljundite mõõtmine ja nende nimetamine tulemusteks.** JuhtumiteLäbilaskvus (efficiency) ei ole sama kui hästi lahendatud juhtumid (effectiveness); vaata [tulemused versus väljundid](../tulemused-versus-väljundid/).
-- **Õigluse käsitlemine valikuliseks.** Alates Green Booki 2020. aasta uuendusest peaks jaotuslikku mõju hindama koos traditsiooniliste kolme E-ga, mitte lisatud hiljem; selle lisamine pärast äriJuhtumi kinnitamist on palju raskem kui selle lisamine algusest peale.
-- **Variantide võrdlemine erinevates mahtudes normaliseerimata.** ÜhikuKohane VFM-võrdlus erinevaid populatsioone teenindavate variantide vahel peab kontrollima skaalat, muidu on efektiivsusVõrdlus mõttetu.
+- **VFM-i võrdsustamine madalaima hinnaga.** Säästlikkus on üks kolmandik (või üks neljandik) testist; Green Book hoiatab selgesõnaliselt „madalaima kulu“ hankereeglite eest, mis eiravad tõhusust ja mõjusust.
+- **Väljundite mõõtmine ja nende nimetamine tulemusteks.** Juhtumite läbilaskevõime (tõhusus) ei ole sama mis hästi lahendatud juhtumid (mõjusus); vt [tulemused versus väljundid](../tulemused-versus-väljundid/).
+- **Võrdsuse käsitlemine valikulisena.** Alates Green Booki 2020. aasta uuendusest tuleb jaotuslikku mõju hinnata koos traditsioonilise kolme E-ga, mitte hiljem külge poltida; selle tagantjärele lisamine pärast äriloogika kinnitamist on palju raskem kui selle algusest peale kaasamine.
+- **Eri mahtudega variantide võrdlemine normaliseerimata.** Ühiku kohta VFM-võrdlus eri elanikkondi teenindavate variantide vahel peab arvestama mastaapi, muidu on tõhususe võrdlus mõttetu.
 
 ## Allikad
 
-- HM Treasury, "The Green Book: Central Government Guidance on Appraisal and Evaluation" (2022
-  edition). <https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government>
-- National Audit Office, "Framework to review programmes and projects" and VFM study methodology.
+- HM Treasury, "The Green Book: Central Government Guidance on Appraisal and Evaluation" (2022 edition). <https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government>
+- National Audit Office, "Framework to review programmes and projects" ja VFM-uuringute metoodika.
   <https://www.nao.org.uk/>
 - HM Treasury, "The Magenta Book: Central Government Guidance on Evaluation" (2020).
   <https://www.gov.uk/government/publications/the-magenta-book>
-- IPPR North, "Transport Infrastructure Investment: Determining Value for Money" (evidence to the
-  Treasury Select Committee's 2020 review of the Green Book's regional bias).
+- IPPR North, "Transport Infrastructure Investment: Determining Value for Money" (tõendid Treasury Select Committee 2020. aasta ülevaatusele Green Booki piirkondliku kallutatuse kohta).

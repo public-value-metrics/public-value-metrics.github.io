@@ -1,77 +1,65 @@
 # Digitaalne kaasatus
 
-Digitaalne kaasatuS on distsipliin kindlusTamaKs, et "digitaalne-vaikimisi" ei muutuKs "ainult-digitaalseKs" — et avalikud teenused, disainitud odavaimA kanali ümber, töötavaD ikka kodanikuTeLe, kes ei saa või ei taHA kasutada sedA abiTa. GDS leiuTas spetsiifilisE tarne-mehhanismi, "assisteeritud digitaalsuS," kohustuslikuKs nõudeKs igALe riiklikuLe digiTeenuseLe, ei valikuliseKs lisaKs.
+Digitaalne kaasatus on distsipliin, mis tagab, et „vaikimisi digitaalne“ ei muutu „ainult digitaalseks“ — et odavaima kanali ümber kujundatud avalikud teenused toimivad ka kodanikele, kes ei saa või ei taha neid ilma abita kasutada. GDS võttis konkreetse tarnemehhanismi, „abistatud digi“ (assisted digital), kasutusele kohustusliku nõudena igale valitsuse digiteenusele, mitte valikulise lisana.
 
 ## Miks see on oluline
 
-2012. aasta Government Digital Strategy seadiS ambitsiooni selgeLt: digiTeenused peaksid olema ehitatud digitaalne-vaikimisi, kuid strateegia ise tunnistaS, et ligikaudu 10 % britI täiskasvanuteST ei oleKs võimelised neid kasutama abiTa, ja kohustaS osakondi pakkuma assisteeritud-digitaalsE toe — inimese-vahendatuD tee, telefoni, isiklikult, või vaheMeeste kaudu — osaNa teenuSeST, ei eraldi fallback'iNa, mis lisataKse hiljem. See kohustuS on nüüD [digitaalseS teenusestandardis](../digitaalne-teenusestandard/) punkt 5, "kindlusta, et kõik saaVad kasutada teenust." Jätkuva väljaJäetuSe skaalat jälgib Lloyds Banking Groupi aastaNe UK Consumer Digital Index: 2024. aasta väljaanne leiuD, et ligikaudu 1,6 miljonit inimest Ühendkuningriigis jäävaD offline'i, ja see grupp skewib tugevalT vanusEGrupPi 70-79, neiLe, mis teenivaD allA £35 000, ja neiLe, mis on pensioneeritud või töötud — täpselt sedA populatsiooni, mis on kõige tõenäolisemalt sõltuV avalikuTeST teenusteST, mida ümber disainitakse. SamA raport leiuS, et ainult 48 % britI tööJõuST suuDaB lõpetada kõik 20 ülesanDet Essential Digital Skills-raamistikuS, mis tähendab, väljaJäetuS ei ole binaarne ühendatuS, see on spektrum oskusEst, kindlusEst, ja usaldusESt, mida lihtne "oMab lairiBa" mõõDik täielikult missiB.
+2012. aasta valitsuse digistrateegia seadis ambitsiooni selgelt: digiteenused tuleb ehitada vaikimisi digitaalseks, kuid strateegia ise tunnistas, et umbes 10 % Ühendkuningriigi täiskasvanutest ei suuda neid ilma abita kasutada, ja kohustas ministeeriume pakkuma abistatud digi tuge — inimese vahendatud teed telefoni teel, kohapeal või vahendaja kaudu — teenuse osana, mitte hiljem külge poldatud eraldi varuvariandina. See kohustus on nüüd [digitaalse teenusestandardi](../digitaalne-teenusestandard/) 5. punkt, „tagage, et kõik saavad teenust kasutada“. Jätkuva tõrjutuse ulatust jälgib Lloyds Banking Groupi iga-aastane UK Consumer Digital Index: 2024. aasta väljaanne leidis, et Ühendkuningriigis on endiselt võrguühenduseta umbes 1,6 miljonit inimest ning et see rühm kaldub tugevalt 70–79-aastaste, alla £35 000 teenivate ning pensionäride või töötute poole — just nende poole, kes kõige tõenäolisemalt sõltuvad ümberkujundatavatest avalikest teenustest. Sama aruanne leidis, et ainult 48 % Ühendkuningriigi tööjõust suudab täita kõik 20 ülesannet raamistikust Essential Digital Skills, mis tähendab, et tõrjutus ei ole kahendne ühenduvus, vaid oskuste, enesekindluse ja usalduse spekter, millest lihtne „lairibaühendus on olemas“ mõõdik täielikult mööda vaatab.
 
 ## Arvutus
 
-Digitaalne kaasatuS on raamistik ja õiglusE-kontroll, mitte üksik formula, kuid see komponeerub kvantitatiivseGa väärtuS-hindamiSeGa [jaotusliku kaalumise](../jaotuslik-kaalumine/) kaudu:
+Digitaalne kaasatus on pigem raamistik ja võrdsuse kontroll kui üks valem, kuid see seostub kvantitatiivse väärtushindamisega [jaotusliku kaalumise](../jaotuslik-kaalumine/) kaudu:
 
 ```
-Naiivne kanalivahetuSE väärtus:
-  väärtus = nihutatud volümen × (kulu_vana −
-           kulu_digitaal)     [vaata kanalivahetuSE-säästud]
+Naiivne kanalivahetuse väärtus:
+  väärtus = ümber viidud maht × (vana_kulu − digitaalne_kulu)     [vt channel-shift-savings]
 
-KaasatuS-kohandatuD väärtus:
-  väärtus = (nihutatud volümen × kaalumata sääst)
-          − (väljaJäetuD kasutajad × assisteeritud-
-             digitaalsE-pakkumiSe kulu)
-          − (jaotusliK-kaalu-kohandus kahjuLe väljaJäetuD
-             grupiDeLe, mis kaotavaD ligiPääsu või kohtaVad
-             degradeeritud teenuse-kvaliteeti)
+Kaasatusega korrigeeritud väärtus:
+  väärtus = (ümber viidud maht × kaalumata sääst)
+          − (tõrjutud kasutajad × abistatud digi pakkumise kulu)
+          − (jaotusliku kaalu korrektsioon kahju eest tõrjutud
+             rühmadele, kes kaotavad ligipääsu või saavad halvemat teenust)
 
-AssisteeritUD digitaalsuS ei ole restKulu ebaõnnestumiSeST
-— see on disainitud kanal oma [kulu-pr.-transaktsiooniGa](../
-cost-per-transaction/), tüüpiliselt palju kõrgEmA pr.-
-transaktsiooni-kuluGa, kui iseTeeninduslik digitaalsuS, kuid
-siiski tavaliselt odavaM, kui legacy-kanal, mille see osaLiselt
-asendab.
+Abistatud digi ei ole nurjumise jääkkulu — see on kavandatud
+kanal oma [kulu tehingu kohta](../kulu-tehingu-kohta/) näitajaga,
+tavaliselt tehingu kohta palju kallim kui digitaalne iseteenindus,
+kuid enamasti siiski odavam kui pärandkanal, mida see osaliselt asendab.
 ```
 
 ## Läbitöötatud näide
 
-**Universal-Credit-stiiLinE rahVusLik toetusTeenus**: 2,5 miljonit taotlust/aastas, hinnatuD vajaDes assisteeritud-digitaalsE toe hinnanguliselt 10 %-le taotlejateST Government Digital Strategy-planeerimiSE-eeldusE järGi.
+**Universal Crediti laadne riiklik toetusteenus**: 2,5 miljonit taotlust aastas; valitsuse digistrateegia planeerimiseelduse järgi vajab hinnanguliselt 10 % taotlejatest abistatud digi tuge.
 
 ```
-VäljaJäetuD/assisteeritud-digitaalsuSE-kohort = 2 500 000 ×
-                                               10% = 250 000
-                                               taotlust/
-                                               aastas
+Tõrjutud / abistatud digi rühm = 2 500 000 × 10 % = 250 000 taotlust aastas
 
-AssisteeritUD-digitaalsE-kanali-kulu (telefon + näost-näGu-
-tugi, personaliga täidetuD vulnerabEelsusE ja kompleksSuSe
-käsitlemiSeKs) ≈ £9,50/taotlus
-  = 250 000 × £9,50 = £2 375 000/aastas
+Abistatud digi kanali kulu (telefoni- ja kohapealne tugi,
+komplekteeritud haavatavuse ja keerukusega toimetulekuks) ≈ £9,50 taotluse kohta
+  = 250 000 × £9,50 = £2 375 000 aastas
 
-IseTeeninduslik digitaalsE-kulu teiStELe 90%-le ≈ £0,40/
-taotlus
-  = 2 250 000 × £0,40 = £900 000/aastas
+Digitaalse iseteeninduse kulu ülejäänud 90 % jaoks ≈ £0,40 taotluse kohta
+  = 2 250 000 × £0,40 = £900 000 aastas
 
-SegaTuD kulu transaktsiooni kohta = (2 375 000 + 900 000) /
-                                   2 500 000 = £1,31/taotlus
+Segatud kulu tehingu kohta = (2 375 000 + 900 000) / 2 500 000
+  = £1,31 taotluse kohta
 
-Disain, mis jätab assisteeritud digitaalsuSe vaheLe, tabaMaKs
-madalaMA pealKirjaSE-kulu-transaktsiooni-kohta (nt £0,40
-sega, ignoreeriDes 250 000 väljaJäetuD taotlejat), ei
-elimineeri selle £2,375m-kulu — see konverteerib sellE
-nõuamaTa-jäetud õigustusteKs, apellatsioonideKs, ja
-allaVoolu-kriisi-teenuse-nõudluSeKs, mis maanDub täiesti
-teisEl eelArveL.
+Disain, mis jätab abistatud digi vahele, et saavutada madalam
+pealkirja kulu tehingu kohta (nt £0,40 segatud, eirates 250 000
+tõrjutud taotlejat), ei kõrvalda neid £2,375 miljoni kulusid — see
+muudab need taotlemata jäänud hüvitisteks, vaieteks ja hilisemaks
+kriisiteenuste nõudluseks, mis langeb hoopis teisele eelarvele.
 ```
 
 ## Seos tarkvaraarendusega
 
-AssisteeritUD digitaalsuS on disainitud kanal, mis tähendab, selleL on interfeiSid, SLA'd, ja instrumenteerimine, nagu igAl teiSel: telefoni-põhine juhtumitöötaja-riist, vaheMeeste-portal Citizens Advice'iLe või kohaliKuLe omavalitsuSeLe, või isiklik kioski-voog. SellE käsitlemine eelMõtteNa — väike telefoniNumbEr väikseS kirjaS, ei kanal, mis on kaalutud discoveryST — on üksik levinuM viis, kuidas teenused ebaõnnestuvaD [digitaalseS teenusestandardis](../digitaalne-teenusestandard/) punkt 5-l hindamisel. Digitaalne kaasatuS on õiglusE-lätS igALe muuLe teemALe sellES peatükiS: see piirab, kui agressiivSelt [kanalivahetuSE-säästuD](../kanalivahetuse-säästud/) saaVaD realiseeritud olla, see on ridaPunkt, mis peab olema inkludeeritud ausalt [kulu-pr.-transaktsiooniS](../kulu-transaktsiooni-kohta/), ja see on otseNe rakendus [jaotusliku kaalumise](../jaotuslik-kaalumine/) digiTaalsETeenuste-kontekstiS — sääst, mis maanDub disproportsionaalSelt inimesteLe, mis on juba digitaalselt ja majanDusLikuLt väljaJäetuD, peaks olema kaalutuD allA, ei käsitletuD ekvivalentSeKs sääsTuGa, mis on levinud ühtlAselt üle populatsiooni.
+Abistatud digi on kavandatud kanal, mis tähendab, et sellel on liidesed, teenustaseme kokkulepped ja mõõtevahendid nagu igal teisel: telefonipõhine menetlejatööriist, vahendajaportaal Citizens Advice'i või kohaliku omavalitsuse jaoks või kohapealse kioski töövoog. Selle käsitlemine järelmõttena — telefoninumber väikeses kirjas, mitte kanal, mida kaalutakse alates avastusetapist — on kõige levinum viis, kuidas teenused hindamisel [digitaalse teenusestandardi](../digitaalne-teenusestandard/) 5. punktis läbi kukuvad. Digitaalne kaasatus on võrdsuse lääts kõigi teiste selle rühma teemade jaoks: see piirab, kui agressiivselt saab [kanalivahetuse säästud](../kanalivahetuse-säästud/) realiseerida, see on rida, mis tuleb ausalt arvestada [kulus tehingu kohta](../kulu-tehingu-kohta/), ja see on [jaotusliku kaalumise](../jaotuslik-kaalumine/) otsene rakendus digiteenuste kontekstis — sääst, mis langeb ebaproportsionaalselt inimestele, kes on juba digitaalselt ja majanduslikult tõrjutud, tuleks kaaluda madalamaks, mitte käsitleda samaväärsena säästuga, mis jaguneb ühtlaselt kogu elanikkonna peale.
 
 ## Lõksud
 
-- **"DigitaalnE-vaikimisi" loeTuD "ainult-digitaalseKs".** TelefoniLiini või leti sulgemine, kord kui digitaalne-kasutuselevõtt ületab tärskli, kontrollimaTa, et allesJäänud kohort oMab genuinely kasutataVat alternatiivi.
-- **KaasatuSE mõõtmine binaarSe ühendatuSeGa.** "OMab lairiBa" või "oMab nutiTelefoni" on halB proksi võimeLe lõpetada spetsiifiline transaktsioon — Essential-Digital-Skills-lünk (ainult 48 % britI tööJõuST lõpetab kõik 20 ülesanDet, Lloyds 2024 järGi) näitab oskuSed ja kindlus loevaD nii palju, kui ligiPääs.
-- **AssisteeritUD digitaalsuSE kulu-arVestamine ümArdamisVeaNa.** SellE budjeteerimine väikseKs kontingenTsI-reaKs, ei korralikuKs kanaliKs oma [kulu-pr.-transaktsiooniGa](../kulu-transaktsiooni-kohta/), ja seejärel üleRaskumine, kui see on alaRahastatuD ja alaPersonaliga käiVitusel.
-- **UurimisE lätS ainult eduKateLe digitaalseTeLe lõpetajaTeLe.** RahuloLu- ja kasutaVuSE-uuring, mis käib täielikult teenuSe-sees, missiB inimesed, mis mitte kunagi jõudSid niiKaugelE, mis on täpselt populatsioon, mida digitaalne-kaasatuSE-töö on mõeldud kaitsmA.
+- **„Vaikimisi digitaalne“ loetakse „ainult digitaalseks“**: telefoniliini või leti sulgemine, kui digitaalne kasutus ületab läve, ilma kontrollimata, kas ülejäänud rühmal on tõeliselt kasutatav alternatiiv.
+- **Kaasatuse mõõtmine kahendse ühenduvusega**: „lairibaühendus on olemas“ või „omab nutitelefoni“ on halb asendusnäitaja konkreetse tehingu lõpetamise võimele — Essential Digital Skillsi lünk (Lloydsi 2024. aasta andmetel täidab kõik 20 ülesannet ainult 48 % Ühendkuningriigi tööjõust) näitab, et oskused ja enesekindlus on sama olulised kui ligipääs.
+- **Abistatud digi kalkuleerimine ümardusveana**: selle eelarvestamine väikese reservireana, mitte korraliku kanalina, millel on oma [kulu tehingu kohta](../kulu-tehingu-kohta/), ja seejärel üllatus, kui see on käivitamisel alarahastatud ja alakomplekteeritud.
+- **Ainult edukate digitaalsete lõpetajate küsitlemine**: täielikult teenuse sees tehtav rahulolu- ja kasutatavusuuring jätab välja inimesed, kes nii kaugele ei jõudnudki — just selle rühma, keda digitaalse kaasatuse töö peab kaitsma.
 
 ## Allikad
 

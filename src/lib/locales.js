@@ -56,7 +56,6 @@ export const LOCALE_LABELS = {
 	'vi-vn': 'Tiếng Việt - Việt Nam',
 	'da-001': 'Dansk',
 	'et-001': 'Eesti',
-	'et-et': 'Eesti - Eesti',
 	'it-001': 'Italiano',
 	'it-it': 'Italiano - Italia',
 	'tr-001': 'Türkçe',

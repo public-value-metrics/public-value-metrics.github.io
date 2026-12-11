@@ -1,73 +1,67 @@
 # Valitsus kui platvorm (GaaP)
 
-Valitsus kui platVorm on strateegia jagatud, taaskasutatavaD komponenDiTe ehitamiSeKs — teadeTuS-teenus, makseTeenus, identiteediTeenus — üks korD, tsentraalSelt, nii et saDAD individuaalseD riiklikuD teenused tarbivaD neid, selle asemel, et igAüKs ehitaB oma. See omaRAamib avalikKu digitaalsEt infrastruktuuri platVormi-ekonoomikA-probleemiKs: väärtus ei ole ükSiKuS integratsioonis, see on marginaalseS kuluS *järgmiSe* meeskonna jaoks, mis sellE adopteerib, läheneDes nullile.
+Valitsus kui platvorm (Government as a Platform) on strateegia ehitada jagatud, taaskasutatavad komponendid — teavitusteenus, makseteenus, isikutuvastusteenus — üks kord ja keskselt, nii et sajad üksikud valitsusteenused kasutavad neid, selle asemel et igaüks ehitaks oma. See raamib avaliku digitaristu ümber platvormiökonoomika probleemiks: väärtus ei ole üheski üksikus integratsioonis, vaid selles, et *järgmise* kasutusele võtva meeskonna piirkulu läheneb nullile.
 
 ## Miks see on oluline
 
-GDS sätestaS strateegia formaalSelt oma 2015. aasta "Government as a Platform"-publikatsioonis, argumenteeriDes, et valitsus oli ehitanud samu võimekusi — makse-vastuVõtmine, kasutaja-teadeTamine, identiteedi-verifikatsioon, aadressi-otsiNg — eraldi teenusES teenusE järGi, igAüKs kandeS oma hankimiSE, turvalisuSE-hindamiSE, ja jooksvA toe-koormuSe. AlternatiiV oli väike arv jagatuD platVorme, ehitatuD kõrgeLe standardiLe üks korD ja taaskasutatuD kõikjaL: GOV.UK Notify emailiDe, teksti-sõnumiTe ja kirjaDe saatmiSeKs, GOV.UK Pay online-makseTe vastuVõtmiSeKs, ja GOV.UK One Login (järeltulija varaseMaLe GOV.UK Verify identiteedi-programmiLe) identiteedi-verifikatsiooniKs. SkaalA, millE need platvormid on saavutanud, on kõige selgeM evidenTS sellest, et strateegia töötaS: GOV.UK Pay on töödelnud üle £10 miljardi transaktsioonideS üle ligikaudu 1800 individuaalsE teenuSe — ja kus selleL võttis ligikaudu neli aastat töödelda esimene £1 miljard, töötleb see nüüD sama palju ligikaudu viiE kuuGa — samal ajal, kui GOV.UK Notify on saatnud rohkem kui 9 miljardit sõnumit üle 1500 riiklikU organisatSiooni nimel. IgAüKs nendest adopteerivaTeST teenusteST väldiS oma makse-väravA või sõnumi-pipelineI ehitamist, turvamiSt ja hooLdamist.
+GDS esitas strateegia ametlikult oma 2015. aasta väljaandes „Government as a Platform“, väites, et valitsus oli ehitanud samu võimekusi — maksete vastuvõtmine, kasutajate teavitamine, isikusamasuse kontroll, aadressiotsing — teenuse kaupa eraldi, igaühel oma hange, turvahindamine ja jooksev tugikoormus. Alternatiiv oli väike arv jagatud platvorme, mis ehitatakse kõrgel tasemel üks kord ja mida taaskasutatakse kõikjal: GOV.UK Notify e-kirjade, tekstisõnumite ja kirjade saatmiseks, GOV.UK Pay veebimaksete vastuvõtmiseks ja GOV.UK One Login (varasema GOV.UK Verify isikutuvastusprogrammi järglane) isikusamasuse kontrolliks. Ulatus, milleni need platvormid on jõudnud, on selgeim tõend strateegia toimimise kohta: GOV.UK Pay on töödelnud üle £10 miljardi tehinguid umbes 1800 üksikus teenuses — ja kui esimese £1 miljardi töötlemiseks kulus umbes neli aastat, töötleb see nüüd sama palju umbes viie kuuga —, samas kui GOV.UK Notify on saatnud üle 1500 valitsusorganisatsiooni nimel üle 9 miljardi sõnumi. Iga kasutusele võtnud teenus vältis oma maksevärava või sõnumitorustiku ehitamist, turvamist ja hooldamist.
 
 ## Arvutus
 
 ```
-EhitusKulu teenuSe kohta (ei platVormi) = N teenust × kulu,
-  et ehitaDA, turvalisuSE-hinnataDA, ja käitaDA ühT makse-/
-  teadeTamise-/identiteedi-süsteemi
+Ehituskulu teenuse kohta (platvormita) = N teenust × ühe makse-/teavitus-/
+  isikutuvastussüsteemi ehitamise, turvahindamise ja käitamise kulu
 
-PlatVormI kulu = fikseeritud platVormI-ehitusKulu
-               + marginaalne kulu pr. adopteerivA teenuSe
-                 (integratsioon, konfiguratsioon, jooksev
-                 platVormI-meeskonna-tugi)
+Platvormi kulu = fikseeritud platvormi ehituskulu
+               + piirkulu iga kasutusele võtva teenuse kohta (integratsioon,
+                 seadistamine, platvormimeeskonna jooksev tugi)
 
-TaaskasutuS tasub end ära, kui:
-  platVormI-ehitusKulu < N × (pr.-teenuse-ehitusKulu −
-  marginaalne integratSiooni-kulu)
+Taaskasutus tasub end ära, kui:
+  platvormi ehituskulu < N × (teenuse kohta ehituskulu − integratsiooni
+  piirkulu)
 
-Matuursele platVormile, läheneb marginaalne kulu pr.
-lisandUva-adopteerija transaktsiooni-/sõnumi-tasuLe üksi —
-fikseeritud kulu on amortiseeritud üle terve valitsuse
-kinnisvara, ei ühE osakonna eelArve, mis on, miks GaaP-
-komponenDid tavaliselt rahastataKse tsentraalSelt, ei
-nõutuD täieliKu kulu-tagasiSaamiSeGa varasteLe
-adopteerijaTele.
+Küpse platvormi puhul läheneb iga lisakasutaja piirkulu üksnes
+tehingu-/sõnumitasule — fikseeritud kulu amortiseeritakse kogu
+valitsuse peale, mitte ühe ministeeriumi eelarvesse, ja seepärast
+rahastatakse GaaP komponente tavaliselt keskselt, selle asemel et
+nõuda varajastelt kasutajatelt täielikku kulude katmist.
 ```
 
 ## Läbitöötatud näide
 
-**Kohalik omavalitsus, mis adopteerib GOV.UK Pay'd makseVäravA ehitamiSe asemel**:
+**Kohalik omavalitsus võtab maksevärava ehitamise asemel kasutusele GOV.UK Pay**:
 
 ```
-Ehita-ise-hinnang:
-  PCI-DSS-compliance-töö + integratsioon + jooksev
-  hooLdus ≈ £85 000 ehitus + £22 000/aastas hooLdus
+Oma lahenduse hinnang:
+  PCI-DSS vastavustöö + integratsioon + jooksev hooldus
+  ≈ £85 000 ehitus + £22 000 aastas hooldus
 
-GOV.UK Pay'-adoptsioon:
-  Integratsiooni-jõupingutus ≈ £12 000 (arendaja-aeg)
-  Transaktsiooni-tasuD: valitsuse-kodaniku-kaart-maksed,
-  tüüpiliselt nõutuD väikseGa protsendiGa + fikseeritud
-  tasuGa transaktsiooni kohta, mitte eraldi PCI-DSS-
-  koormuSeGa omavalitsuse jaoks
-  ≈ £12 000 ühekordne, jooksev kulu varieeruV volümeniGa, ei
-  fikseeritud
+GOV.UK Pay kasutuselevõtt:
+  Integratsioonitöö ≈ £12 000 (arendaja aeg)
+  Tehingutasud: valitsuselt kodanikule kaardimaksete eest küsitakse
+  tavaliselt väikest protsenti + fikseeritud tasu tehingu kohta, ilma
+  et nõukogu kannaks eraldi PCI-DSS koormust
+  ≈ £12 000 ühekordselt, jooksev kulu muutub koos mahuga, ei ole fikseeritud
 
-Esimese-aasta sääst ≈ £85 000 − £12 000 = £73 000, enne
-loenDamiST väldituD £22 000/aastas-hooLdust ja väldituD
-compliance-riski kaart-andmete hoidmiSeST kommuuni-kõrvaL-
-süsteemis üldSe — see teine kategoRia on turvalisuse-väärtus,
-mida katab [statslik küberturvalisuse väärtus](../statsliku-sektori-küberturvalisuse-väärtus/).
+Esimese aasta sääst ≈ £85 000 − £12 000 = £73 000, arvestamata
+välditud £22 000 aastast hooldust ja välditud vastavusriski hoida
+kaardiandmeid üldse nõukogu käitatavas süsteemis — see teine
+kategooria on turvaväärtus, mida käsitleb
+public-sector-cybersecurity-value.
 ```
 
-Skaleeri see £73 000 üle ligikaudu 1800 teenuSe, mis nüüD kasutab GOV.UK Pay'd, ja aggregeeritud väldituD-ehitus-kulu üle valitsuSe on sadadeS miljoniteS — platVormI-ekonoomika, ei üksiK integratsioon, on, kus strateegia väärtus tegelikult istuB.
+Kui skaleerida need £73 000 ligikaudu 1800 teenusele, mis nüüd GOV.UK Payd kasutavad, ulatub kogu valitsuse välditud ehituskulu sadadesse miljonitesse — strateegia väärtus asub platvormiökonoomikas, mitte üheski üksikus integratsioonis.
 
 ## Seos tarkvaraarendusega
 
-Valitsus kui platVorm on otseNe argument [ehita-versus-ostA-valitsuses](../ehita-versus-osta-valitsuses/)-le: kui jagatud, hinnatud, hästi-käituD komponent eksisteerib, on skräddersyd ekvivalenDi ehitamine väga harva paremA [value-for-money](../raha-eest-saadav-väärtus/)-valik, ja see ebaõnnestub [digitaalseS teenusestandardis](../digitaalne-teenusestandard/) punkt 13-l ("kasuta ja panusta avatuD standardITe, jagatud komponenTiDe ja mustritELe") peaaegu definitsiooniLt. See muudab ka kuju [koGu-omandiKulu valitsuse IT-s](../koguomandikulu-statslikus-it-s/): platVormI-adoptsioon vahetaB suurE kapitali- ja hooLduse-ridA väiksemA, kasutuSe-seotuD operatiivseKs kuluKs, mis on lihtsam prognoosiDa ja lihtsam rahastuSeST eemalDaDa, kui teenus deKommissioneeritaKse. Avatud komponentIDe taaskasutamine oMab nõbu [avatuD-andmete-väärtuSes](../avatud-andmete-väärtus/) — mõlemad on strateegiad, mis käsitlevaD midagi, mis valitsus toodab üks korD, kui jagatud infrastruktuuri, ei osakondliKku aktivaT.
+Valitsus kui platvorm on otsene argument teemas [ehitada või osta valitsuses](../ehitada-või-osta-valitsuses/): kui jagatud, hinnatud ja hästi käitatud komponent on olemas, on eritellimusel samaväärse ehitamine väga harva parem [raha eest saadava väärtuse](../raha-eest-saadav-väärtus/) valik, ja see kukub peaaegu definitsiooni järgi läbi [digitaalse teenusestandardi](../digitaalne-teenusestandard/) 13. punktis („kasutage avatud standardeid, ühiseid komponente ja mustreid ning panustage neisse“). See muudab ka [omamise kogukulu valitsuse IT-s](../omamise-kogukulu-valitsuse-it-s/) kuju: platvormi kasutuselevõtt vahetab suure kapitali- ja hoolderea väiksema, kasutusega seotud tegevuskulu vastu, mida on lihtsam prognoosida ja lihtsam rahastamisest maha võtta, kui teenus suletakse. Komponentide avatud taaskasutusel on sugulane teemas [avaandmete väärtus](../avaandmete-väärtus/) — mõlemad on strateegiad käsitleda midagi, mida valitsus toodab üks kord, jagatud taristuna, mitte ministeeriumi varana.
 
 ## Lõksud
 
-- **VarjuGa-uuestiEhitamine.** Meeskonnad, mis vaikselt ehitavaD oma makse- või teadeTamiSE-integratSiooni, sest platVormI onBoardimis-protsess on aeglaseM, kui see iseEnesEst teha — valitsuSe-friktsiooni-probleem, ei tehnoloogia-üks, ja see eroDeerib vaikselt taaskasutuSe-ekonoomikat, mida kogu strateegia sõltub.
-- **PlatVormI-meeskonna alaRahastamine relatiivSelt väärtuSeLe, mis see loob.** VäärTus akkumuleerub tarbiva osakonna jaoks, samal ajal, kui kulu istuB platVormI-meeskonnaGa, luuDes kroonilisE alaInvesteerimiSe-riski, vÄlja arvaTud juhul, kui rahastamine on tsentraliseeritud ja kaitstuD — versioon ühisteST-ressurssiDeST-tragediaSt.
-- **PlatVormI eduKuSe mõõtmine ainult kasutuseGa.** AdoptSiooni-numbrid (onBoarditud teenused, saadeTuD sõnumid) on juhtiv indikaator, ei tõenD väärtusEst; tõeline test on ülalOlev väldituD-ehitus-kulu- ja väldituD-riski-aritmeetikA.
-- **"PlatVormI" käsitlemine sünonüümiKs "monoliidiGa".** GaaP-komponendid õnnestuvaD, sest igaüKs teeb ühE asja hästi kitsaGa, stabiilseGa interfeiSiGa; seostuSetute võimekuste bundlamine üheKs "platVormiKs" taasLooB skräddersyd-ehituse-probleemi teiSel skaalal.
+- **Varjuehitamine**: meeskonnad ehitavad vaikselt oma makse- või teavitusintegratsiooni, sest platvormi liitumisprotsess on aeglasem kui ise tegemine — juhtimise hõõrdumise, mitte tehnoloogia probleem, mis kulutab vaikselt taaskasutuse ökonoomikat, millele kogu strateegia toetub.
+- **Platvormimeeskonna alarahastamine võrreldes väärtusega, mida see loob**: väärtus koguneb kasutavatele ministeeriumidele, kulu aga platvormimeeskonnale, mis tekitab kroonilise alainvesteerimise riski, kui rahastamine ei ole tsentraliseeritud ja kaitstud — ühisvara tragöödia versioon.
+- **Platvormi edu mõõtmine ainult kasutuse järgi**: kasutuselevõtu numbrid (liitunud teenused, saadetud sõnumid) on juhtiv näitaja, mitte väärtuse tõend; tegelik test on ülaltoodud välditud ehituskulu ja välditud riski aritmeetika.
+- **„Platvormi“ käsitlemine „monoliidi“ sünonüümina**: GaaP komponendid õnnestuvad, sest igaüks teeb üht asja hästi kitsa ja stabiilse liidesega — seosetute võimekuste koondamine ühte „platvormi“ taastoodab eritellimusel ehitamise probleemi teises mastaabis.
 
 ## Allikad
 

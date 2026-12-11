@@ -1,58 +1,54 @@
 # Annetaja tulu investeeringult
 
-Annetaja tulu investeeringult on, mida konkreetSE annetajA nael tegelikult ostaB tulemuSteS — mitte heategevusorganisatsiooni operatiivseD suhted, ja mitte heategevusorganisatsiooni oma tulu selle koGu eelArveLt. See omaRAamib ROI organisatsiooni perspektiivist (kui efektiivSelt me jooksem) annetajA perspektiiviKs (mida mu marginaalne panus muudab), ja kahte neist käsitletaKse rutiinselt, ja ekslikult, samA asjaNa.
+Annetaja tulu investeeringult on see, mida konkreetse annetaja nael tulemustes tegelikult ostab — mitte heategevusorganisatsiooni tegevussuhtarvud ja mitte heategevusorganisatsiooni enda tulu kogu eelarvelt. See raamib ROI organisatsiooni vaatenurgast (kui tõhusalt me tegutseme) ümber annetaja vaatenurka (mida minu piirpanus muudab), ja neid kaht numbrit käsitletakse rutiinselt ja ekslikult ühe ja sama asjana.
 
 ## Miks see on oluline
 
-HeategevusorganisatsiooNi oma "ROI," niivõrd, kui termin on üldSe kasutatuD, kirjelDab tavaliselt midagi nagu [kulu abiSaaja kohta](../kulu-abisaaja-kohta/) või [heategevusorganisatsiooni üldkulude-suhte](../heategevusorganisatsiooni-üldkulude-suhe/) — organisatSiooniliseD efektiivsuSe-mõõdikud. Annetaja ROI on hoopiS teine küsimuS: arvestades, et selleL heategevusorganisatsioonil on juba teiST sissetulekut, mis *sellE* annetaja raha lisab marginaaLiL? Kui heategevusorganisatsioon tarniKs samA programmi, kas sellE spetsiifiliSe £10 000-kinKiGa või mitte — sest tal on ample reserve, või sest teine rahastaja oleKs täitnud lünga — on sellE kinKi annetaja-ROI läheDal nullile, ükskõik, kui hea heategevusorganisatsiooni koGuüldkulude-suhe või kulu-tulemuse-kohta näeb välja.
+Heategevusorganisatsiooni enda „ROI“, niivõrd kui seda väljendit üldse kasutatakse, kirjeldab tavaliselt midagi sellist nagu [kulu abisaaja kohta](../kulu-abisaaja-kohta/) või [heategevusorganisatsiooni üldkulude suhe](../heategevusorganisatsiooni-üldkulude-suhe/) — organisatsiooni tõhususe mõõdikud. Annetaja ROI on hoopis teine küsimus: arvestades, et sellel heategevusorganisatsioonil on juba muud tulu, mida lisab *selle* annetaja raha piiril? Kui heategevusorganisatsioon tarniks sama programmi konkreetse £10 000 kingitusega või ilma — sest tal on rohkesti reserve või sest mõni teine rahastaja oleks lünga täitnud —, on selle kingituse annetaja ROI nullilähedane, ükskõik kui hea heategevusorganisatsiooni üldine üldkulude suhe või kulu tulemuse kohta ka ei paistaks.
 
-See on sama täiendavuSE-küsimuS, mis alustAb [value-for-money](../raha-eest-saadav-väärtus/)-hindamiSe britiLikuS avalikus kulutuSeS ja [täiendavuse ja surnud kaalu](../täiendavus-ja-surnud-kaal/) programmHindamises: loodUD väärtust saaB omistaDa rahastajaLe vaid niivõrd, kui see ei oleKs juhtunud niikuinii. SuuRed annetaja-nõustatuD platVormid ja efektiivSE-annetuSe-organisatsioonid (Giving What We Can, GiveWell) ehitavaD oma soovitusi selgeSõnaliselt sellE distinktSiooni ümber, küsiDes mitte "on see hea heategevusorganisatsioon," vaid "oMab see heategevusorganisatsioon täitmaTa ruumi rohkemaLe rahastuseLe, nii et mu kink on täiendav."
+See on sama täiendavuse küsimus, mis on aluseks [raha eest saadava väärtuse](../raha-eest-saadav-väärtus/) hindamisele Ühendkuningriigi avalikes kulutustes ning [täiendavusele ja surnud kaalule](../täiendavus-ja-surnud-kaal/) programmihindamises: loodud väärtust saab rahastaja arvele kirjutada ainult niivõrd, kuivõrd seda poleks muidu juhtunud. Suured annetajate nõustamise platvormid ja efektiivse annetamise organisatsioonid (Giving What We Can, GiveWell) ehitavad oma soovitused selgesõnaliselt selle eristuse ümber, küsides mitte „kas see on hea heategevusorganisatsioon“, vaid „kas sellel heategevusorganisatsioonil on täitmata ruumi lisarahastuseks, nii et minu kingitus on täiendav“.
 
 ## Arvutus
 
 ```
-Annetaja-ROI ≠ HeategevusOrganisatsiooni operatiivne
-              efektiivsus
+Annetaja ROI ≠ heategevusorganisatsiooni tegevustõhusus
 
-Annetaja-ROI ≈ (kinGiga saavutatud tulemus) − (tulemus, mis
-               oleks tekkinud ilma sellega, dvs
-               kontrafaktuaal)
-              ─────────────────────────────────────
-                            Kingi suurus
+Annetaja ROI  ≈  (kingitusega saavutatud tulemus) − (tulemus, mis oleks
+                  saabunud ilma selleta, st kontrafaktuaal)
+                 ─────────────────────────────────────────────────
+                                 Kingituse suurus
 
-VõtmeSisendiD:
-  - Ruum rohkemale rahastuSeLe (on heategevusorganisatsioon
-    rahastuse-piiratuD marginaaLiL?)
-  - Funging (oleks teine annetaja täitnud lünga?)
-  - Marginaalne kuluefektiivsus spetsiifilisEl rahastuSE-
-    tasemel (kulud sageli tõusevaD, kui interventsioon
-    skaleerub üle lihtsAimA-jõudmiSe-populatsiooni)
+Peamised sisendid:
+  - Ruum lisarahastuseks (kas heategevusorganisatsioon on piiril rahastuspiiratud?)
+  - Asendatavus (funging) (kas mõni teine annetaja oleks lünga täitnud?)
+  - Piirkulutõhusus konkreetsel rahastustasemel (kulud tõusevad sageli,
+    kui sekkumine laieneb kõige kergemini kättesaadavast sihtrühmast kaugemale)
 ```
 
-Vaata [efektiivse altruismi kuluefektiivsuS](../efektiivse-altruismi-kuluefektiivsus/) selle kohta, kuidas GiveWell operatsionaliseerib "ruum rohkemale rahastuSeLe"-küsimuSe, ja [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/) üldiSe meetodi jaoks.
+Vt [efektiivse altruismi kulutõhusus](../efektiivse-altruismi-kulutõhusus/) selle kohta, kuidas GiveWell küsimust „ruum lisarahastuseks“ praktikas rakendab, ja [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/) üldise meetodi kohta.
 
 ## Läbitöötatud näide
 
-Annetaja valib kahE £5000-kinGi vahel:
+Annetaja valib kahe £5000 kingituse vahel:
 
-- **HeategevusOrganisatsioon C**: oMab täielikult rahastatuD tuumAProgrammi £2 miljoni reserviGa ja rahastajate ooteNimekirjaGa; marginaalne £5000 lisandub tõenäoliselt reserviDeLe või madalaMA-prioriteediGa aktiivsuSeLe. HinnanguLine annetaja-täiendav tulemus: minimaalne — raha ei muuda obviously, mis juhtub.
-- **HeategevusOrganisatsioon D**: väike, evidentsiL-põhine programm, mis on avaLikult sedastanud, et see peab tagasi lükkama 200 inimest järgmiseS kvartaliS ühEta lisaST £50 000-ta, ja on kogunud £42 000 selleST. Marginaalne £5000 väga tõenäoliselt rahastab tegelikku lisaTarnet — ütleme, 20 lisaInimesT teenindatuD, heategevusorganisatsiooni oma angeTuL kulul abiSaaja kohta £250.
+- **Heategevusorganisatsioon C**: on täielikult rahastatud põhiprogrammiga, £2 miljoni reservidega ja rahastajate ootenimekirjaga; piiril olev £5000 läheb tõenäoliselt reservidesse või madalama prioriteediga tegevusse. Hinnanguline annetajapõhine lisatulemus: minimaalne — raha ei muuda ilmselgelt seda, mis juhtub.
+- **Heategevusorganisatsioon D**: väike, tõenditega toetatud programm, mis on avalikult teatanud, et peab järgmises kvartalis ilma täiendava £50 000-ta 200 inimest tagasi saatma, ja on sellest kogunud £42 000. Piiril olev £5000 rahastab väga tõenäoliselt päris lisategevust — näiteks 20 täiendavat teenindatud inimest heategevusorganisatsiooni enda teatatud kuluga £250 abisaaja kohta.
 
-Sama kingi suurus, sama annetaja, radikaalSelt erinev annetaja-ROI — ei sellepärast, et HeategevusOrganisatsioon C on halvem organisatsioon (see võib olla parema kulu-tulemuse-kohta-figuuriGa üldSelt), vaid sellepärast, et selle marginaalne rahastuSE-lünk on juba suletuD.
+Sama kingituse suurus, sama annetaja, radikaalselt erinev annetaja ROI — mitte seepärast, et heategevusorganisatsioon C oleks halvem organisatsioon (tal võib olla üldiselt parem kulu tulemuse kohta), vaid seepärast, et tema piirrahastuse lünk on juba suletud.
 
 ## Seos tarkvaraarendusega
 
-Annetaja-platvormid ja andmiSE-soovitusE-riistaD liiga sageli pakuvaD ainult organisatsiooni-tasandi efektiivsuSe-mõõdikuid (üldkuludE-suhe, kulu abiSaaja kohta), sest sedA heategevusorganisatsioonid avaldavaD aastaraportites ja sedA on lihtsaim tõmmata võrdlusTabeliSSE. Annetaja-ROI korrektSelt esitamine nõuab teist, raskeMini-sourceeritaVat andmePunkti: heategevusorganisatsiooni angeTud praegust rahastuSE-lünka või "ruumi rohkemale rahastuSeLe," mis muutub aasta jooksul ja on harva struktureeritud andmeD. Platvormid, mis taHaVad toetada genuine annetaja-ROI-räsoNeerimist, vajavaD kas otseSt feedi rahastuSE-lünga-avalikustusteST (nagu GiveWell vedaB manuaalselt oma soovitatuD heategevusorganisatsioonideLe) või selgeSõnalist disclaimerIt, et võrdlusTabel näitab organisatSiooniliSt efektiivsust, mitte annetaja-täiendavuSt. Vaata [heategevusorganisatsiooni üldkulude-suhE](../heategevusorganisatsiooni-üldkulude-suhe/) mõõdiku jaoks, mida annetaja-ROI'Ga kõige sagedamini, ja ekslikult, segatakse.
+Annetusplatvormid ja annetussoovituste tööriistad näitavad liiga sageli ainult organisatsiooni tasandi tõhususmõõdikuid (üldkulude suhe, kulu abisaaja kohta), sest just neid avaldavad heategevusorganisatsioonid aastaaruannetes ja neid on kõige lihtsam võrdlustabelisse tõmmata. Annetaja ROI korrektne esitamine nõuab teistsugust, raskemini hangitavat andmepunkti: heategevusorganisatsiooni teatatud praegust rahastuslünka ehk „ruumi lisarahastuseks“, mis muutub aasta jooksul ja on harva struktureeritud andmed. Platvormid, mis tahavad toetada tõelist annetaja ROI arutluskäiku, vajavad kas otsest voogu rahastuslünkade avalikustamistest (nagu GiveWell oma soovitatud heategevusorganisatsioonide jaoks käsitsi peab) või selgesõnalist lahtiütlust, et võrdlustabel näitab organisatsiooni tõhusust, mitte annetaja täiendavust. Vt [heategevusorganisatsiooni üldkulude suhe](../heategevusorganisatsiooni-üldkulude-suhe/) mõõdiku kohta, millega annetaja ROI-d kõige sagedamini ja ekslikult segi aetakse.
 
 ## Lõksud
 
-- **HeategevusOrganisatsiooni efektiivsuSe segiAjamine annetaja-täiendavuSeGa.** Hästi-juhitud, madal-üldkuludE heategevusorganisatsioon saab ikkagi omaDA ligi-nulli marginaalsE annetaja-ROI, kui see ei ole rahastuSE-piiratuD.
-- **Fungingu ignoreerimine.** Kui suuR institutSioonILine rahastaja oleks katnud lünga uanset, nihutab individuAalsE annetaja kink selle rahastajA raha, lisamaTa uut tarnet.
-- **LineaarsE kuluefektiivsuSe eeldamine skaalaL.** LihtsAimAD-jõudmiSe-abiSaajad teenindatakse sageli esimesena; marginaalne kulu tulemuse kohta tõuseb sageli, kui programm laieneb, nii et ROI järgmisele naelale ei ole sama, kui ROI keskmiseLe juba-kulutatuD naelale.
-- **Puudub angeTud rahastuSE-lünk.** HeategevusOrganisatsioon või platvorm, mis ei saa öelda, mida järgmised £X rahastaKsiD, ei saa toetada genuine annetaja-ROI-väidet, ainult keskmiSE-kulu üht.
+- **Heategevusorganisatsiooni tõhususe ja annetaja täiendavuse segiajamine.** Hästi juhitud, madalate üldkuludega heategevusorganisatsioonil võib ikkagi olla nullilähedane annetaja piir-ROI, kui see ei ole rahastuspiiratud.
+- **Asendatavuse eiramine.** Kui suur institutsionaalne rahastaja oleks lünga igal juhul katnud, tõrjub üksikannetaja kingitus selle rahastaja raha välja, selle asemel et lisada uut tegevust.
+- **Lineaarse kulutõhususe eeldamine mastaabi kasvades.** Kõige odavamalt kättesaadavaid abisaajaid teenindatakse sageli esimesena; piirkulu tulemuse kohta tõuseb programmi laienedes sageli, nii et järgmise naela ROI ei ole sama mis juba kulutatud keskmise naela ROI.
+- **Teatamata rahastuslünk.** Heategevusorganisatsioon või platvorm, mis ei oska öelda, mida järgmised £X rahastaksid, ei saa toetada tõelist annetaja ROI väidet, ainult keskmise kulu oma.
 
 ## Allikad
 
 - Giving What We Can, on funding gaps and cost-effectiveness in donation decisions. <https://www.givingwhatwecan.org/>
-- GiveWell, "Our criteria" (room for more funding as an explicit criterion). <https://www.givewell.org/how-we-work/our-criteria>
+- GiveWell, "Our criteria" (ruum lisarahastuseks kui selgesõnaline kriteerium). <https://www.givewell.org/how-we-work/our-criteria>
 - HM Treasury, the Green Book: appraisal and evaluation in central government. <https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-governent>

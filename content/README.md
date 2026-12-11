@@ -140,7 +140,6 @@ This book is maintained in 144 locales, tracked across directories with a [`.loc
 - `vi-vn` — Tiếng Việt (Việt Nam) — content-identical to `vi-001`; this book has no Vietnam-specific subject matter
 - `da-001` — Dansk (World)
 - `et-001` — Eesti (World)
-- `et-et` — Eesti (Eesti) — content-identical to `et-001`; this book has no Estonia-specific subject matter
 - `it-001` — Italiano (World)
 - `it-it` — Italiano (Italia) — content-identical to `it-001`; this book has no Italy-specific subject matter
 - `tr-001` — Türkçe (World)
@@ -172,7 +171,7 @@ This book is maintained in 144 locales, tracked across directories with a [`.loc
 - `el-cy` — Ελληνικά (Κύπρος) — regional adaptation of `el-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `el-gr` — Ελληνικά (Ελλάδα) — regional adaptation of `el-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `en-ie` — English (Ireland) — regional adaptation of `en-gb` (light regional edits; same peer ids); AI-assisted, pending native review
-- `et-ee` — Eesti (Eesti) — regional adaptation of `et-001` (light regional edits; same peer ids); AI-assisted, pending native review
+- `et-ee` — Eesti (Eesti) — content-identical to `et-001`; AI-assisted, pending native review
 - `eu-001` — Euskara (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `eu-es` — Euskara (Espainia) — regional adaptation of `eu-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `fa-001` — فارسی (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker

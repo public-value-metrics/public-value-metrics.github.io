@@ -3200,7 +3200,6 @@ const TRANSLATIONS = {
 	'vi-vn': vi,
 	'da-001': da,
 	'et-001': et,
-	'et-et': et,
 	'it-001': it,
 	'it-it': it,
 	'tr-001': tr,

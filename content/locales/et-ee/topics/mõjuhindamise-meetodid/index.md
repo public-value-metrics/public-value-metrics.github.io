@@ -1,54 +1,50 @@
 # Mõjuhindamise meetodid
 
-MõjuHindamise meetodid on statistiLiseD ja eksperimentaalseD disainid, mida kasutatakse hindaMaKs, mida poliitika või programm tegelikult põhjustaS, eristatuNa sellEst, mis oleks juhtunud niikuinii — juhuslikustatuD KontrollituD Katsed (RCTd), erinevuste-erinevused, propensity-score-matching, ja regressiooni-katkevusDisain on neli kõige levinumA Ühendkuningriigi avaliku poliitikaS. Need eksisteerivad, sest enamik valitsuse interventsioone ei saa testida laboratooriumiS: ei saa juhuslikustada, mis linn saab uuE bussiMarsRuudi viisil, kuidas saab juhuslikustada, mis patsient saab ravimi, nii et need meetodid laenaVad sama põhjusLiku loogika mitte alati nõudeS juhuslikku määramist.
+Mõjuhindamise meetodid on statistilised ja eksperimentaalsed disainid, mida kasutatakse hindamiseks, mida poliitika või programm tegelikult põhjustas, eristatuna sellest, mis oleks juhtunud niikuinii. Ühendkuningriigi avalikus poliitikas on neli enim kasutatavat randomiseeritud kontrollkatsed (RCT), erinevuste erinevus, kalduvusskoori sobitamine (propensity score matching) ja regressiooni katkemise disain. Need on olemas, sest enamikku valitsuse sekkumisi ei saa laboris testida: te ei saa randomiseerida, milline linn saab uue bussiliini, nii nagu saate randomiseerida, milline patsient saab ravimit, ja need meetodid laenavad sama põhjusliku loogika, nõudmata alati juhuslikku määramist.
 
 ## Miks see on oluline
 
-HM Treasury Magenta Book, Lisa A kvaSi-eksperimentaalsETeST meetoditeST, on Ühendkuningriigi valitsuse canoniline juhend nende disainide vahel valimiSeKs, ja organid nagu Education Endowment Foundation ja What Works Centre for Local Economic Growth institutsionaliseerivad tõenDuSHierarhia, mis on ehitatud nende ümber — RCTd, kus juhuslikustamine on teostatav ja eetiline, kvaSi-eksperimentaalseD disainid, kus see ei ole. Meetodi valik ei ole tehniline eelTulemuS: see määrab, kas hindamine saab vastata "põhjustaS programm selle?" või ainult "juhtuS see pärast programmi algust?", mis on sama küsimus, mida [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/) on ehitatud sundimaKs praktikuid küsima enne mistahes hindamise tellimist.
+HM Treasury Magenta Booki kvaasieksperimentaalsete meetodite lisa A on Ühendkuningriigi valitsuse kanooniline juhend nende disainide vahel valimiseks, ja sellised asutused nagu Education Endowment Foundation ja What Works Centre for Local Economic Growth institutsionaliseerivad nende ümber ehitatud tõendite hierarhia — RCT-d, kus randomiseerimine on teostatav ja eetiline, kvaasieksperimentaalsed disainid, kus see ei ole. Meetodi valik ei ole tehniline järelmõte: see määrab, kas hindamine suudab vastata küsimusele „kas programm põhjustas selle?“ või ainult küsimusele „kas see juhtus pärast programmi algust?“ — sama küsimus, mille esitamiseks enne iga hindamise tellimist [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/) praktikuid sundima on loodud.
 
 ## Arvutus
 
 ```
 RCT:
-  Mõju = keskmine(tulemus | ravi-grupp) − keskmine(tulemus |
-         kontrollGrupp)
-  (valiiD, sest määramine ravile on juhuslik)
+  Mõju = keskmine(tulemus | sekkumisrühm) − keskmine(tulemus | kontrollrühm)
+  (kehtib, sest sekkumisse määramine on juhuslik)
 
-Erinevuste-erinevused (DiD):
-  Mõju = [tulemus_pärast(ravitud) − tulemus_enne(ravitud)]
+Erinevuste erinevus (DiD):
+  Mõju = [tulemus_pärast(sekkumine) − tulemus_enne(sekkumine)]
        − [tulemus_pärast(kontroll) − tulemus_enne(kontroll)]
-  (nõuab "parallelsed trendid" eeldust: ravitud ja kontroll
-   oleksid liikuDanud koos interventsioonita)
+  (nõuab „paralleelsete trendide“ eeldust: sekkumis- ja kontrollrühm oleks
+   ilma sekkumiseta liikunud koos)
 
-Propensity-score-matching (PSM):
-  1. Hinda P(ravi = 1 | kovariaaDid X) igaLe ühikuLe →
-     propensity-score
-  2. Sobita ravitud ühikud mitte-ravituD ühikuteGa sarnasteGa
-     propensity-scoreDeGa
-  3. Mõju = keskmine(tulemus | ravitud) − keskmine(tulemus |
-     sobitatud kontroll)
+Kalduvusskoori sobitamine (PSM):
+  1. Hinnake iga üksuse jaoks P(sekkumine = 1 | kovariaadid X) → kalduvusskoor
+  2. Sobitage sekkumisüksused sarnase kalduvusskooriga sekkumiseta üksustega
+  3. Mõju = keskmine(tulemus | sekkumine) − keskmine(tulemus | sobitatud kontroll)
 
-Regressiooni-katkevus-disain (RDD):
-  Mõju = vaadeldud hüpE tulemuseS sobivuSPiiriL, võrreldaDES
-         ühikuid vahetult üle vastu vahetult allA lõiKEpunkti
+Regressiooni katkemise disain (RDD):
+  Mõju = abikõlblikkuse lävel täheldatud hüpe tulemuses,
+         võrreldes üksusi vahetult üle ja vahetult alla läve
 ```
 
 ## Läbitöötatud näide
 
-**Kohalik omavalitsus (erinevuste-erinevused probleemseteLe perekonDadeLe programmiLe)**: tulemus on koolikäimine. RavitUD ala liigub 84 %-lt 89 %-le koolikäimises (+5 protsendipunkti) üle programmi perioodi; võrreldav, kuid mitte-ravitud ala liigub 85 %-lt 87 %-le (+2 protsendipunkti) samal perioodil. DiD mõjuHinnang: 5 − 2 = +3 protsendipunkti omistatav programmiLe. Rakendatud 2000-õpilaselE kohordiLe ravituD alaS, on see konsistentne ligikaudu 60 lisaõpilaseGa (3 % × 2000), kes jõuavad kõrgeMaSSE koolikäimise-kategooriasse, ekstrapolatsioon, mis peaks olema raporteeritud selle parallelsed-trendid-reservatsiooniGa, mitte täpSE hovedArvuNa.
+**Kohalik omavalitsus (erinevuste erinevus raskustes perede programmi puhul)**: tulemuseks on koolikohalolek. Sekkumispiirkonnas tõuseb kohalolek programmi perioodil 84 %-lt 89 %-le (+5 protsendipunkti); võrreldavas, kuid sekkumiseta piirkonnas tõuseb see sama perioodi jooksul 85 %-lt 87 %-le (+2 protsendipunkti). DiD mõjuhinnang: 5 − 2 = +3 protsendipunkti programmile omistatavalt. Rakendatuna sekkumispiirkonna 2000 õpilasele vastab see ligikaudu 60 täiendavale õpilasele (3 % × 2000), kes jõuavad kõrgemasse kohalolekukategooriasse — ekstrapolatsioon, mida tuleks raporteerida koos paralleelsete trendide hoiatusega, mitte täpse peaarvuna.
 
-**Heategevusorganisatsioon (propensity-score-matching tööHõivatuSe-heategevusorganisatsiooniLe)**: 300 programmi osalejat on sobitatuD 300 indiviidiGa suuremaST administratiivseST andmestikuST, kasutaDES propensity-scoreDe, mis on ehitatud vanuSeST, eelneVaST tööHõiveAjaLuGuST, ja kvalifikatSiooniTaSeMest. Kaheteistkümne-kuu tööHõiveMäär: sobitatuD ravitud grupp 46 %, sobitatuD võrdlusGrupp 33 %. PSM mõjuHinnang: 46 % − 33 % = +13 protsendipunkti omistatav programmiLe, tinGimusEl, et ei ole vaaDeldAmatA segavA faktoriT (nagu motivatsioon), mis veab nii osaleMist kui tulemuSt.
+**Heategevusorganisatsioon (kalduvusskoori sobitamine tööalase konkurentsivõime programmi puhul)**: 300 programmis osalejat sobitatakse suurema haldusandmestiku 300 inimesega, kasutades vanuse, varasema tööhõive ja kvalifikatsioonitaseme põhjal koostatud kalduvusskoore. Kaheteistkümne kuu tööhõivemäär: sobitatud sekkumisrühm 46 %, sobitatud võrdlusrühm 33 %. PSM mõjuhinnang: 46 % − 33 % = +13 protsendipunkti programmile omistatavalt, tingimusel et ükski täheldamata segav tegur (näiteks motivatsioon) ei mõjuta nii osalemist kui ka tulemust.
 
 ## Seos tarkvaraarendusega
 
-Kas mistahes neist disainidest on hiljem teostatav, sõltub suuresT andmeInseneriA-otsusteST, mis on tehtud varaKult. RDD vajab täpselt registreeritud käivaT muutujat ja genuinely puhtA sobivuSPiiri; DiD vajab võrreldavaid paneelAndmeid üle aja mõlemaLe ravitud ja võrdluSalaLe, mis tähendab konsistentseid liiTMisi üle süsteemide ja aastate; PSM vajab rikkalikke baasJoonE-kovariaaDi-andmeid, jäädvustatud enne ravi, mitte taaskonstrueeritud pärast. AndmeMudel, disainitud koos [muutuSe teooriaGa](../muutuse-teooria/) ja [logikMudeliGa](../logiline-mudel/) algusest peale — jäädvustaDES baasJoonE kovariaaDid, kuupäevad, ja võrdlusGrupi-sobivaD registrid — on, mis muudab range mõjuHindamise võimalikuKs hiljem, selle asemel, et olla kuluKas post-hoc rüseLuS. Vaata [mõjuHindamine versus protsessiHindamine](../mõjuhindamine-versus-protsessihindamine/) komplementaarsE küsimuSe jaoks, millele need meetodid ise ei vastA.
+See, kas mõni neist disainidest on hiljem teostatav, sõltub suuresti varakult tehtud andmeinseneeria otsustest. RDD vajab täpselt salvestatud jaotusmuutujat ja tõeliselt puhast abikõlblikkuse läve; DiD vajab ajas võrreldavaid paneelandmeid nii sekkumis- kui ka võrdluspiirkondade kohta, mis tähendab järjepidevaid ühendusi süsteemide ja aastate vahel; PSM vajab rikkalikke enne sekkumist kogutud lähtekovariaatide andmeid, mitte tagantjärele rekonstrueeritud. Andmemudel, mis on algusest peale kavandatud koos [muutuse teooria](../muutuse-teooria/) ja [loogikamudeliga](../loogikamudel/) — kogudes lähtekovariaate, kuupäevi ja võrdlusrühma jaoks sobivaid kirjeid —, teeb range mõjuhindamise hiljem võimalikuks, selle asemel et nõuda kallist tagantjärele rabelemist. Vt [mõjuhindamine versus protsessihindamine](../mõjuhindamine-versus-protsessihindamine/) täiendava küsimuse kohta, millele need meetodid üksi ei vasta.
 
 ## Lõksud
 
-- **RCT sundimine, kus teostamaTa või ebaEetiline**, või vastuPidi, kvaSi-eksperimentaalsE disaini mitte kunagi kaalumine, kui genuine võimalus ühELe — poliitikaLõiKEpunkt, faaSiline käivitamine — oli saadaval ja kasutamaTa.
-- **Parallelsed-trendid eelDuse ignoreerimine DiD-S.** Kui võrdlusAla oli juba diverginud ravitud alaSt enne interventsiooni, on kahE-punkti-võrdlus kontaminEeritud; kontrolli enne-trendE, ei ainult enne/pärast.
-- **Sobitamine ainult vaaDeldud kovariaaTideL PSM-S.** VaaDeldAmatu valik, nagu osaleja motivatsioon, saab kallutada hinnangu isegi, kui vaaDeldud kovariaaDid on hästi balanseeritud.
-- **Käiva muutuja manipulatsioon RDD-S.** Kui inimesed saavad mõjutada oma skoori langema vahetult sisse sobivuSPiiri, ei isoleeri katkevus enam põhjusLikKu efekti.
+- **RCT pealesurumine seal, kus see on teostamatu või ebaeetiline**, või vastupidi, kvaasieksperimentaalse disaini mitte kunagi kaalumine, kui tõeline võimalus selleks — poliitika lävi, järkjärguline juurutamine — oli olemas ja jäi kasutamata.
+- **Paralleelsete trendide eelduse eiramine DiD-s.** Kui võrdluspiirkond lahknes sekkumispiirkonnast juba enne sekkumist, on kahe punkti võrdlus saastunud; kontrollige eeltrende, mitte ainult enne-pärast-seisu.
+- **PSM-is ainult täheldatud kovariaatide järgi sobitamine.** Täheldamata valik, näiteks osaleja motivatsioon, võib hinnangut kallutada isegi siis, kui täheldatud kovariaadid on hästi tasakaalus.
+- **Jaotusmuutujaga manipuleerimine RDD-s.** Kui inimesed saavad oma skoori mõjutada nii, et see langeb vahetult abikõlblikkuse läve sisse, ei eralda katkemine enam põhjuslikku mõju.
 
 ## Allikad
 

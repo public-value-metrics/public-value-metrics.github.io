@@ -1,70 +1,65 @@
 # Looduskapitali arvestus
 
-LooDusKapitalI arvestus paneb keskkonna samaLe pinDaLe, kui mistahes muu rahVuslik või organisatSiooniliNe varA: see mõõdab looDusRessursSide varuD (metsad, muldaD, jõeD, maRaLaD, atmosfäär) ja teenustE vooGu, mida need toodaVaD (süsinikuSiDUmine, üleujutusKaitse, rekreatsioon, toit), nii füüsilisTeS kui rahaliSteS termineiS, nii et keskkonnaLinE ammendUmine ilmub otsuSTegeMiseSSE viisil, kuidas finantsKapitali vähendamine teeKs. Ühendkuningriik on üks kõige kauGemale-arenenuD valitsuSteST sedA süstemaatiLiselt teGemaS, veDatuD 25 Year Environment Plan'iGa (2018) ja implementeeritud ONS'i UK Natural Capital-arvestuste ja HM Treasury Green Book'i täiendava-juhendi kaudu.
+Looduskapitali arvestus seab keskkonna samale alusele mis tahes muu riigi või organisatsiooni varaga: see mõõdab loodusvarade (metsad, mullad, jõed, märgalad, atmosfäär) varu ja nende pakutavate teenuste (süsiniku sidumine, üleujutuskaitse, puhkus, toit) voogu nii füüsilistes kui ka rahalistes ühikutes, nii et keskkonna kahanemine paistab otsustamises samamoodi välja nagu finantskapitali kulumine. Ühendkuningriik on selle süsteemse tegemise poolest üks kaugemale jõudnud valitsusi, ajendatuna 25-aastasest keskkonnakavast (2018) ja ellu viiduna ONS-i Ühendkuningriigi looduskapitali arvepidamise ning HM Treasury Green Booki täiendavate juhiste kaudu.
 
 ## Miks see on oluline
 
-KonventSionaalne arvestuS — korporatiivne ja riiklik sarnaselT — käsitleb metsa väärtuSetuNa, kuni see on langetatuD ja müüdud timbriNa, millEl punktiL see muutub SKT'KS. LooDusKapitalI arvestus eksisteerib sellE lünga sulgemiSeKs: Ühendkuningriigi 25 Year Environment Plan kohustaS valitsust manustaMa looDusKapitali-mõtlemist üle poliitikA, explicit sedastaDes ambitsiooni olla "esimene generatsioon, mis jätab keskkonna parema oleKuSSE, kui see sedA leiuS." ONS on sellest ajaST avaldanud aastaseD UK Natural Capital-arvestused (<https://www.ons.gov.uk/economy/environmentalaccounts/bulletins/uknaturalcapitalaccounts/latest>), mis hindavaD ekosüsteemi-teenustE rahaLisT väärtust — metsa-rekreatsiooniST urban-roheala tervise-kasudeNi tooRbA-süsinikuSäilitamiSeNi — kasutaDes sama National-Accounts-raamistikKu, mida kasutatakse toodetuD kapitaliLe, nii et looDusKapital saaB eventuaalSelt istuDa samAs balanSSarVES, kui teed, ehitised, ja seadmed. HM Treasury Enabling a Natural Capital Approach (ENCA)-juhend, täiendav Green Book'iLe (<https://www.gov.uk/government/publications/enabling-a-natural-capital-approach-enca-guidance>), sätestab, kuidas hindajad peaksid väärtustaMa keskkonnaLiKKu kulu ja kasu äriJuhtumites, nii et teeSkeem, mis hävitab antiikse metsa, või üleujutuSSkeem, mis taastab maRaLa, saaKs olla võrreldud konsistentseL rahaLiSel aluseL, selle asemel, et üheL olla number ja teiSel lõik hoiatusEST.
+Tavapärane arvestus — nii ettevõtete kui ka valitsuste oma — käsitleb metsa väärtusetuna seni, kuni see raiutakse ja müüakse puiduna, ning siis saab sellest SKP. Looduskapitali arvestus on olemas selle lõhe sulgemiseks: Ühendkuningriigi 25-aastane keskkonnakava kohustas valitsust juurutama looduskapitali mõtteviisi kogu poliitikas, sõnastades selgesõnaliselt ambitsiooni olla „esimene põlvkond, kes jätab keskkonna paremasse seisu, kui ta selle leidis“. ONS on sestpeale avaldanud igal aastal Ühendkuningriigi looduskapitali arvepidamist (<https://www.ons.gov.uk/economy/environmentalaccounts/bulletins/uknaturalcapitalaccounts/latest>), mis hindab ökosüsteemiteenuste rahalist väärtust — metsades puhkamisest linnahaljastuse tervisekasude ja turbaalade süsinikuvaruni —, kasutades sama rahvamajanduse arvepidamise raamistikku, mida kasutatakse toodetud kapitali puhul, nii et looduskapital saab lõpuks olla samas bilansis teede, hoonete ja seadmetega. HM Treasury looduskapitali lähenemise juhend (Enabling a Natural Capital Approach, ENCA), mis täiendab Green Booki (<https://www.gov.uk/government/publications/enabling-a-natural-capital-approach-enca-guidance>), kirjeldab, kuidas hindajad peaksid äriloogikates keskkonnakulusid ja -kasusid väärtustama, nii et teeprojekti, mis hävitab põlismetsa, ja üleujutusprojekti, mis taastab märgala, saab võrrelda järjepidevates rahalistes mõistetes, selle asemel et ühel oleks number ja teisel lõik reservatsioone.
 
 ## Arvutus
 
 ```
-EkosüsteemI-teenuse-aktivA-väärtus = NPV teenustE-vooST,
-mida aktiVa pakuB
+Ökosüsteemiteenuse vara väärtus = vara pakutavate teenuste voo NPV
 
-AktivA-väärtus = Σ (t = 1 kuni T) [aastane teenuse-vooGu-
-                väärtus_t / (1 + r)^t]
+Vara väärtus = Σ (t = 1 kuni T) [aastase teenusevoo väärtus_t / (1 + r)^t]
 
 kus:
-  teenuse-vooGu-väärtus_t = teenuse koGus aastal t × ühiku-
-                           väärtus (nt rekreatiivseD visiidiD
-                           × väärtus visiidi kohta; süsiniku-
-                           tonniD seoTuD × süsiniku-hind)
-  r = diskontomäär (Green-Book-sotsiaalne-diskontomäär —
-      vaata [sotsiaalne diskontomäär](../sotsiaalne-diskontomäär/))
-  T = ajaHorisont, millE jooksul aktiVa eeldatakse teenust
-      pakkuMA
+  teenusevoo väärtus_t = teenuse kogus aastal t × ühiku väärtus
+                         (nt puhkekülastused × väärtus külastuse kohta;
+                          seotud süsiniku tonnid × süsiniku hind)
+  r = diskontomäär (Green Booki sotsiaalne diskontomäär — vt
+      [sotsiaalne diskontomäär](../sotsiaalne-diskontomäär/))
+  T = ajahorisont, mille jooksul vara eeldatavasti teenust pakub
 ```
 
-See on identiline neto-tänapäeva-väärtuse-struktuur, mida kasutatakse toodetuD kapitali väärtuStamiSeKs või mistahes avaliku investeeringu hindamiSeKs [Green-Book-hindamise](../green-book-hinnang/) all — looDusKapitalI-arvestusE panuS on usutavateGa füüsilisteGa koGusteGa ja ühikuväärtusteGa teenusteLe, mis varem oli prisSetud nulliLe.
+See on identne nüüdispuhasväärtuse struktuur, mida kasutatakse toodetud kapitali väärtustamiseks või mis tahes avaliku investeeringu hindamiseks [Green Booki hindamise](../green-booki-hindamine/) alusel — looduskapitali arvestuse panus on usaldusväärsete füüsiliste koguste ja ühikuväärtuste pakkumine teenustele, mis olid varem hinnastatud nulliga.
 
 ## Läbitöötatud näide
 
-**UrbAn mets, rekreatiivne väärtus**: 50-hektariLinE mets saab hinnanguliselt 80 000 rekreatiivSet visiiti aastaS, kumbki väärtustatuD (reisi-kulu- või stated-preference-meetodiGa — vaata [revealed preference hindamine](../revealed-preference-hindamine/) ja [stated preference hindamine](../stated-preference-hindamine/)) £3 visiidi kohta. Metsa eeldatakse jätkaVaKs selle teenuse pakkumist 50 aastaKs, hinnatuD 3,5 % diskontomäärAl.
+**Linnamets, puhkeväärtus**: 50-hektarisel metsal on hinnanguliselt 80 000 puhkekülastust aastas, igaüks väärtusega £3 külastuse kohta (reisikulu või väljendatud eelistuse meetodil — vt [ilmnenud eelistuse hindamine](../ilmnenud-eelistuse-hindamine/) ja [väljendatud eelistuse hindamine](../väljendatud-eelistuse-hindamine/)). Mets pakub seda teenust eeldatavasti 50 aastat, hinnatuna 3,5 % diskontomääraga.
 
 ```
-Aastane rekreatiivne väärtus = 80 000 × £3 = £240 000/aastas
+Aastane puhkeväärtus = 80 000 × £3 = £240 000 aastas
 
-NPV üle 50 aasta 3,5% juures ≈ £240 000 × annuiteediFaktor
-(3,5%, 50 aastat)
-annuiteediFaktor(3,5%, 50) ≈ 21,4
+NPV 50 aasta jooksul 3,5 % juures ≈ £240 000 × annuiteetkordaja(3,5 %, 50 aastat)
+annuiteetkordaja(3,5 %, 50) ≈ 21,4
 
-AktivA väärtus ≈ £240 000 × 21,4 ≈ £5 136 000
+Vara väärtus ≈ £240 000 × 21,4 ≈ £5 136 000
 ```
 
-**SüsinikuSäilitamiSe lisamine**: sama mets seoB hinnanguliselt 400 tonni CO2 aastaS, väärtustatuD valitsuse mitte-kaubeldud-süsiniku-hinnaGa roughLy £75/tonn (illustratiivne — kasuta praegust BEIS/DESNZ-avaldatuD süsinikuVäärtust live-hindamiSeKs).
+**Süsinikuvaru lisamine**: sama mets seob hinnanguliselt 400 tonni CO2 aastas, väärtustatuna valitsuse mittekaubeldava süsiniku hinnaga ligikaudu £75 tonni kohta (illustratiivne — tegelikus hindamises kasutage BEIS-i/DESNZ-i avaldatud kehtivaid süsinikuväärtusi).
 
 ```
-Aastane süsiniku-väärtus = 400 × £75 = £30 000/aastas
-NPV üle 50 aasta 3,5% juures ≈ £30 000 × 21,4 ≈ £642 000
+Aastane süsinikuväärtus = 400 × £75 = £30 000 aastas
+NPV 50 aasta jooksul 3,5 % juures ≈ £30 000 × 21,4 ≈ £642 000
 
-KoGu mets-aktivA-väärtus (rekreatsioon + süsinik) ≈
-£5 136 000 + £642 000 ≈ £5 778 000
+Metsa vara koguväärtus (puhkus + süsinik) ≈ £5 136 000 + £642 000
+                                           ≈ £5 778 000
 ```
 
-See on enne, kui lisataKse üleujutuSE-dämpamine, bioDiversiteet, või õhuKvaliteedi-teenused, mida ENCA-juhend ka küsib hindajatELt kaaluDA — totaal on tahtLikuLt põranD, ei lagi.
+See on enne üleujutuste leevendamise, elurikkuse või õhukvaliteedi teenuste lisamist, mida ENCA juhend samuti palub hindajatel arvestada — kogusumma on teadlikult alampiir, mitte ülempiir.
 
 ## Seos tarkvaraarendusega
 
-- KeskkonnaLiseD ja aktiva-halduSe-süsteemid kohalikuTeLe omavalitsusTeLe ja agentuuriDeLe (pargid, maanteeD, veekoGud) saaVaD lisada looDusKapitali-registri koos oma füüsiliSe aktiva-registriGa, kasutaDes sama teenuse-vooGu-korda-ühikuväärtuse-mustrit, kui mistahes muuL [ühikukulu andmebaaSil](../ühikukulu-andmebaasid/), millE organisatsioon vedaB.
-- Sest looDusKapitali-NPV on tundliK diskontomäärALe (vaata läbitöötatud näite annuiteediFaktorit), peaks mistahes riist, mis arvutab sedA, eksponeerima määra ja horisonti näHtavaTeKs sisendiTeKs, ei maetuD vaikeVäärtusteKs — sama transparentsuSE-printsiip, mis on kaetud [intergeneratSiooniliSeS õigluseS ja jätkusuutlikuSe diskonteerimiseS](../põlvkondadevaheline-õiglus-ja-jätkusuutlikkuse-diskonteerimine/).
-- LooDusKapitali-arvestused on üha enam vajalik sisend keskkonnaLikULe-mõjU-sektsioonidELe [Green-Book-hindamiSe](../green-book-hinnang/) äriJuhtumites; tarneMeeskond, mis ehitab äriJuhtumi-riistaD, peaks käsitlema ONS-arvestusi ja ENCA-ühikuväärtusi referentsAndmeteNa, mida integreerida, ei midagi, mida hindajaD genereeriVaD uuesti algusest igA korD.
+- Kohalike omavalitsuste ja ametite keskkonna- ja varahaldussüsteemid (pargid, maanteed, veekogud) saavad lisada oma füüsilise vararegistri kõrvale looduskapitali registri, kasutades sama teenusevoog-korda-ühikuväärtus mustrit nagu iga teine organisatsiooni peetav [ühikukulude andmebaas](../ühikukulude-andmebaasid/).
+- Kuna looduskapitali NPV on diskontomäära suhtes tundlik (vt näite annuiteetkordajat), peaks iga seda arvutav tööriist näitama määra ja horisonti nähtavate sisenditena, mitte neid matma — sama läbipaistvuse põhimõte, mida käsitleb teema [põlvkondadevaheline õiglus ja jätkusuutlik diskonteerimine](../põlvkondadevaheline-õiglus-ja-jätkusuutlik-diskonteerimine/).
+- Looduskapitali arvepidamine on üha sagedamini nõutav sisend [Green Booki hindamise](../green-booki-hindamine/) äriloogika keskkonnamõju osades; äriloogika tööriistu ehitav tarnemeeskond peaks käsitlema ONS-i arvepidamist ja ENCA ühikuväärtusi integreeritavate võrdlusandmetena, mitte millegi sellisena, mida hindajad iga kord nullist ümber arvutavad.
 
 ## Lõksud
 
-- **KattuVate ekosüsteemI-teenustE topelt-arvestamine.** RekreatiivNe väärtus ja bioDiversiteedi-väärtus samaLe alaLe saaVaD jagaDa alusOlevat maksMisvalmiduse-andmet; ENCA-juhend hoiatab selgeSõnaliselt vastu väärtuStuste summeerimiSeLe, mis on tuletatud kattuvateST uuringu-instrumenDiteST.
-- **LooDusKapitali-aktiva-väärtuSE käsitlemine staatiliSeNa.** TeenuseVooD muutuvaD kliimaGa, haldamiSeGa, ja maaKasutuSE-survEGa; metsa süsiniku- ja üleujutuSE-dämpamise-väärtus seL dekaadil ei ole alA permanentne omaDuS.
-- **RahVusLiku-keskmise-ühikuväärtusE kasutamine highLy-lokaalseLe otsuSeLe.** Hektar ligiPääsetAvat urbAnset metsA ja hektar kauGeT mäeStikAla oMavaD väga erinevaid rekreatiivseid väärtuSi; ENCA-juhend soovitab lokaalseid või sIte-spetsiifiliseD väärtuSi, kus saadaval, selle asemel, et vaikimisi minna rahVuslike keskmisteLe.
+- **Kattuvate ökosüsteemiteenuste topeltarvestus** — sama koha puhkeväärtus ja elurikkuse väärtus võivad jagada aluseks olevaid maksevalmiduse andmeid; ENCA juhend hoiatab selgesõnaliselt kattuvate küsitlusinstrumentide põhjal saadud väärtuste liitmise eest.
+- **Looduskapitali vara väärtuse käsitlemine staatilisena** — teenusevood muutuvad koos kliima, majandamise ja maakasutuse survega; metsa selle kümnendi süsiniku- ja üleujutuste leevendamise väärtus ei ole koha püsiv omadus.
+- **Riiklike keskmiste ühikuväärtuste kasutamine väga kohaliku otsuse jaoks** — hektar ligipääsetavat linnametsa ja hektar kauget mägismaad on väga erineva puhkeväärtusega; ENCA juhend soovitab kasutada võimaluse korral kohalikke või kohapõhiseid väärtusi, mitte vaikimisi riiklikke keskmisi.
 
 ## Allikad
 

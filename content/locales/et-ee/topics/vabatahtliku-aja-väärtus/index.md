@@ -1,67 +1,64 @@
 # Vabatahtliku aja väärtus
 
-VabaTahtlikU aja väärtus on rahaLine hinnang, mis on omistatuD tasuSTaMaTa tööle, enamasti kasutatuD angmaKs heategevusorganisatsiooni tõelist majanDusLikKu jalgjälge — selle raamatuPidamine pluss töö, mille eest sellE ei tuleLnud maksta — või sedA väitmiSeKs, et antud interventsioon on kuluefektiivseM, kui selle kontant-eelArve üksi näitab. Kaks rahvusLikKu metodoloogiat domineerivaD: Amerika Ühendriikide Independent Sector hinnang ja Ühendkuningriigi Office for National Statistics / NCVO-lähenemine, ja need hinnastavad sama tööTundi küllALt erinevalt.
+Vabatahtliku aja väärtus on tasustamata tööjõule omistatud rahaline hinnang, mida kasutatakse kõige sagedamini heategevusorganisatsiooni tegeliku majandusliku jalajälje väljendamiseks — tema raamatupidamine pluss tööjõud, mille eest ta ei pidanud maksma — või argumendi esitamiseks, et sekkumine on kulutõhusam, kui ainuüksi selle rahaline eelarve viitab. Domineerivad kaks riiklikku metoodikat: Ameerika Ühendriikide Independent Sectori hinnang ning Ühendkuningriigi Office for National Statistics / NCVO lähenemine, ja need hinnastavad sama töötundi üsna erinevalt.
 
 ## Miks see on oluline
 
-Iga aasta avaldab Independent Sector, koostöös University of Maryland'i Do Good Institute'iGa, rahvusLikU tunniHinna vabaTahtlikuLe ajaLe, ehitatud Bureau of Labor Statistics palgA-andmeTeST — spetsiifiliSelt keskmine tunniPalk toomiSe- ja mitte-juhtiv-personali töötajaTeLe privaatseL mitte-põllumajanDusLikuL palgaLehel, pluss lisaHüvede-kohandus — ja lahtiJaotatuD amerikA osaRiigi järGi. Selle viimane väljaanne pani väärtuSe **$36,14 tunni kohta 2025. aastal**, tõusnud 3,9 % eelmiSeSt aastaST, osaRiigi-tasandi väärtusTeGa ulatuDes üle $50-St Washington'is, DC-s, allA $20-ni Puerto Ricos. Ühendkuningriigis on Office for National Statistics eraldi hinnanuD formaalSE vabaTahtlikuSe aseNDamiSKulu **£14,43 tunnis** (2017. aasta hinnang), ja NCVO'i UK Civil Society Almanac 2024 kasutab vabaTahtlikuSe-osaleMiSe-andmeid — ligikaudu 14,2 miljonit inimest formaalSelt vabaTahtlikuST 2021-22-l — hindaMaKs sektori koGu vabaTahtlikuSe-panuST ligikaudu **£18 miljardiLe**, umbes 0,8 % Ühendkuningriigi SKPst.
+Igal aastal avaldab Independent Sector koostöös Marylandi ülikooli Do Good Institute'iga vabatahtliku aja riikliku tunniväärtuse, mis on ehitatud Bureau of Labor Statisticsi palgaandmetest — täpsemalt erasektori mittepõllumajanduslike palgalehtede tootmis- ja mittejuhtivate töötajate keskmisest tunnitasust pluss soodustuste korrigeerimisest — ja jaotatud USA osariikide kaupa. Selle viimane väljaanne pani väärtuseks **$36,14 tunnis 2025. aasta kohta**, mis on eelmisest aastast 3,9 % rohkem, kusjuures osariikide väärtused ulatusid Washingtoni DC üle $50-st Puerto Rico alla $20-ni. Ühendkuningriigis on Office for National Statistics eraldi hinnanud formaalse vabatahtliku töö asenduskuluks **£14,43 tunnis** (2017. aasta hinnang), ja NCVO UK Civil Society Almanac 2024 kasutab vabatahtliku töös osalemise andmeid — ligikaudu 14,2 miljonit inimest tegi 2021.–22. aastal formaalset vabatahtlikku tööd —, et hinnata sektori vabatahtliku töö kogupanuseks ligikaudu **£18 miljardit**, umbes 0,8 % Ühendkuningriigi SKP-st.
 
-Põhjus, miks see on oluline peale raamatuPidamisE-kosmeetika: programm, mis toetub tugevalt vabaTahtlikuLe tööle, võib näha dramaatiliselt odavaM välja puhtAl kontant-[kulu-tulemuse-kohta](../kulu-tulemuse-kohta/)-alusel, kui üks, mis toetub tasuLiseLe personaliLe, isegi kui tõeline ressursS-kulu — mis see maksaKs sedA töö aseNDaMaKs — on sarnane või kõrgeM. Rahastajad ja hindajad, mis ignoreerivaD vabaTahtlikU aja väärtust, alaLoendavaD süstemaatiLiselt vabaTahtlikuSe-rasKE tarneMudeLiTe tõelist kulu, mis moonutab efektiivsuSe-võrdlusi vastu tasuLiSE-personaliGa mudeliTeLe, mis tarnivaD sama tulemuSt.
+Põhjus, miks see on oluline kaugemale kui raamatupidamise kosmeetika: programm, mis tugineb suuresti vabatahtlikule tööjõule, võib puhtalt rahalise [kulu tulemuse kohta](../kulu-tulemuse-kohta/) alusel paista dramaatiliselt odavam kui palgalistele töötajatele tuginev programm, isegi kui tegelik ressursikulu — mida selle tööjõu asendamine maksaks — on sarnane või suurem. Rahastajad ja hindajad, kes vabatahtliku aja väärtust eiravad, alahindavad süstemaatiliselt vabatahtlikest sõltuvate tarnemudelite tegelikku kulu, mis moonutab tõhususe võrdlusi sama tulemust pakkuvate palgaliste töötajate mudelitega.
 
 ## Arvutus
 
 ```
-VabaTahtlikU aja väärtus = vabaTahtlikuST panustatuD tunnid ×
-                          tunniMäär
+Vabatahtliku aja väärtus = panustatud vabatahtlikud tunnid × tunnimäär
 
-Määra-valik on oluline ja muudab vastust:
-  - AseNdamiSKulu-lähenemine: tasuLisE töötaja palk, mis
-    tegeb sama ülesanDet (nt aseNdamiSKulu-määr
-    kvalifitseeritud noorsoo-tööTaja jaoks, ei generiLine
-    keskmine palk) — kõige kaitstaVaM ülesanne-spetsiifiliSe
-    väärtuStamiSe jaoks
-  - AlternatiivKulu-lähenemine: vabaTahtlikU oma loobutuD
-    palk — kõige kaitstaVaM väärtuStamaKs, millest
-    vabaTahtlik loobuS
-  - RahVusLiKU-keskmise-lähenemine: Independent Sector'i või
-    ONS'i üksik segaTuD määr — kõige kaitstaVaM pealKirjaLe,
-    tvär-sektori-võrreldAvuSeLe
+Määra valik on oluline ja muudab vastust:
+  - Asenduskulu lähenemine: palgalise töötaja palk, kes teeks sama
+    ülesannet (nt kvalifitseeritud noorsootöötaja asenduskulu määr,
+    mitte üldine keskmine palk) — kõige kaitstavam ülesandepõhise
+    väärtustamise jaoks
+  - Alternatiivkulu lähenemine: vabatahtliku enda loobutud palk — kõige
+    kaitstavam selle väärtustamiseks, millest vabatahtlik loobus
+  - Riikliku keskmise lähenemine: Independent Sectori või ONS-i üks
+    segatud määr — kõige kaitstavam pealkirjanumbrite ja sektoritevahelise
+    võrreldavuse jaoks
 ```
 
-Kolm lähenemist võivad erineda suurE multiplikaatoriGa samale tunniLe (advokaaT, mis vabaTahtlikuB nõukogu usaldusMeheNa, oMab väga erinevA alternatiivKulu-määrA rahVusLikuST-keskmiseST määrASt), nii et mistahes raporteeritud figuur peab angMa, millinE meetod sedA tootiS.
+Kolm lähenemist võivad sama tunni puhul erineda suure kordaja võrra (nõukogu usaldusisikuna vabatahtlikku tööd tegeval advokaadil on väga erinev alternatiivkulu määr kui riiklikul keskmisel), nii et iga raporteeritud arv peab ütlema, milline meetod selle andis.
 
 ## Läbitöötatud näide
 
-**Britti heategevusorganisatsioon, rahVusLiKU-keskmise-lähenemine**: 5000 vabaTahtlikKu tunDi aastaS, väärtustatuD £14,43/tunnis (ONS-aseNdamiSKulu-hinnang):
+**Ühendkuningriigi heategevusorganisatsioon, riikliku keskmise lähenemine**: 5000 vabatahtlikku tundi aastas, väärtusega £14,43 tunnis (ONS-i asenduskulu hinnang):
 
 ```
 Väärtus = 5000 × £14,43 = £72 150
 ```
 
-Kui heategevusorganisatsiooni kontant-kulutuS selle aasta oli £300 000, on selle tõeline ressursS-kulu — kontant pluss vabaTahtlik töö — £372 150, roughLy 24 % kõrgeM, kui kontant-figuur üksi antab. Kulu-tulemuse-kohta-arvutus, mis kasutab ainult £300 000-kontant-figuuri, alaHindab tõelist kulu samaGa marginaaLiGa.
+Kui heategevusorganisatsiooni rahaline kulu sel aastal oli £300 000, on selle tegelik ressursikulu — raha pluss vabatahtlik tööjõud — £372 150, ligikaudu 24 % suurem, kui ainuüksi rahaline arv viitab. Kulu tulemuse kohta arvutus, mis kasutab ainult £300 000 rahalist arvu, alahindab tegelikku kulu sama marginaali võrra.
 
-**Amerika heategevusorganisatsioon, rahVusLiKU-keskmise-lähenemine**: 2000 vabaTahtlikKu tunDi väärtustatuD $36,14/tunnis (Independent Sector, 2025. aasta väljaanne):
+**USA heategevusorganisatsioon, riikliku keskmise lähenemine**: 2000 vabatahtlikku tundi väärtusega $36,14 tunnis (Independent Sector, 2025. aasta väljaanne):
 
 ```
 Väärtus = 2000 × $36,14 = $72 280
 ```
 
-**Sama amerikA heategevusorganisatsioon, alternatiivKulu-lähenemine**: kui vabaTahtlikud on disproportsionaalSelt pensioneeritud professionaalid, kelle eelMine teenistus oli keskmiselt $60/tunnis, oleKs alternatiivKulu-väärtuStamine $120 000 — kaks-kolmandikku kõrgeM kui rahVusLiKU-keskmise-figuur, illustreeriDES, miks meetod peab olema angtuD.
+**Sama USA heategevusorganisatsioon, alternatiivkulu lähenemine**: kui vabatahtlikud on ebaproportsionaalselt sageli pensionil spetsialistid, kelle varasem sissetulek oli keskmiselt $60 tunnis, oleks alternatiivkulu väärtus $120 000 — kaks kolmandikku rohkem kui riikliku keskmise arv, mis illustreerib, miks meetod tuleb välja öelda.
 
 ## Seos tarkvaraarendusega
 
-Süsteemid, mis logivaD vabaTahtlikKu tunDe (vahetuSE-planeerimiSE-riistaD, vabaTahtlikU-halDuSE-platvormid), peaksid fikseerima tunDe ülesanDe- või rolli-tasandiL, mitte lihtsalt totaaliNa, nii et aseNdamiSKulu-määrA saab rakendaDa rolli kohta, selle asemel, et kasutada üksikut rahVusLiKU-keskmise-määrA üle sega-vabaTahtlikuSE-tööJõuST (usaldusMehe tunD ja vahiMehe tunD ei ole majanDusLikuLt ekvivalentseD). MäärA ja metodoloogiA säiLitamine koos arvutatuD väärtuSeGa — ei lihtsalt lõplikuGa valuuta-figuuriGa — laseb allaVoolu-raporteerimiSeL (aastaraamatuPidamine, [sotsiaalse tulu investeeringult](../sotsiaalne-tulu-investeeringult/)-arvutused, rahastaja-raportid) sedA numbrit hiljem reproDutseerida või challengidA, selle asemel, et käsitleda sedA oPaaKse konstanDiNa. Vaata [kulu tulemuse kohta](../kulu-tulemuse-kohta/), miks vabaTahtlikU aja väärtuSe väljaJätmine süstemaatiLiselt alaHindab tõelist tarne-kulu.
+Süsteemid, mis logivad vabatahtlikke tunde (vahetuste planeerimise tööriistad, vabatahtlike haldusplatvormid), peaksid salvestama tunde ülesande või rolli tasandil, mitte ainult kogusummana, et asenduskulu määra saaks rakendada rolli kaupa, mitte üht üldist riikliku keskmise määra kogu segatud vabatahtlike tööjõu peale (usaldusisiku tund ja korrapidaja tund ei ole majanduslikult samaväärsed). Kasutatud määra ja metoodika salvestamine arvutatud väärtuse kõrvale — mitte ainult lõpliku rahasumma — võimaldab allavoolu aruandlusel (aastaaruanded, [sotsiaalse tulu investeeringult](../sotsiaalne-tulu-investeeringult/) arvutused, rahastajate aruanded) arvu hiljem reprodutseerida või vaidlustada, selle asemel et käsitleda seda läbipaistmatu konstandina. Vt [kulu tulemuse kohta](../kulu-tulemuse-kohta/) selle kohta, miks vabatahtliku aja väärtuse väljajätmine alahindab süstemaatiliselt tegelikku tarnekulu.
 
 ## Lõksud
 
-- **Üksik blanket-määrA kasutamine struktuuriLiselt erinevatELe rolliDeLe.** RahVusLik-keskmine-palgaMäär rakendatuD professionaalSeLe pro-bono-tunDiLe (juriidiline, finantsiline, kliiniline) drastiLiselt alaHindab seda; sobita määr aseNdatuD rolliLe, kus ülesanne on oskuSliK.
-- **TopeltLoenDus vastu tasuLiSE-personali-kulu.** Kui vabaTahtlikud substitueerivaD töö eest, mis muidu oleKs tasuLine, kindlusTa, et väärtuStamine on additiivne kontant-kulutuSeLe, mitte kihistatuD üleVa juba-infleeritud personali-hinnanguLe.
-- **Vananenud määrA tsiteerimine ühEta kuupäevaTa.** Independent Sectori ja ONS'i määrad muutuvaD aastaselt (või on vaid perioDiLiselt uuesti-hinnatuD, ONS'i juhtumis); dateerimaTa vabaTahtlikU-aja-figuur raportis on läheDal tähendUsetuseLe võrdluSeKs.
-- **VabaTahtlikU aja väärtusE käsitlemine fundraising-aktivaNa.** Need on raamatuPidamiSE-kohandus tõelisE ressursS-kulu mõistmiSeKs, ei uus raha, mida heategevusorganisatsioon saab kulutaDa; nendE kahE segaMine misLeADib nõukogu, mis loeb raamatuPidamist.
+- **Ühe üldise määra kasutamine struktuurselt erinevate rollide jaoks.** Riikliku keskmise palgamäära rakendamine professionaalsele pro bono tunnile (õigus-, finants-, kliiniline) alahindab seda drastiliselt; sobitage määr asendatava rolliga kõikjal, kus ülesanne nõuab oskusi.
+- **Topeltarvestus palgaliste töötajate kulu suhtes.** Kui vabatahtlikud asendavad tööd, mis muidu oleks tasustatud, tagage, et väärtustamine lisandub rahalisele kulule, mitte ei kihistu juba paisutatud töötajate hinnangu peale.
+- **Aegunud määra tsiteerimine ilma kuupäevata.** Independent Sectori ja ONS-i määrad muutuvad igal aastal (või hinnatakse ONS-i puhul uuesti ainult perioodiliselt); dateerimata vabatahtliku aja arv aruandes on võrdluseks peaaegu mõttetu.
+- **Vabatahtliku aja väärtuse käsitlemine raha kogumise varana.** See on kuluarvestuse korrigeerimine tegeliku ressursikulu mõistmiseks, mitte uus raha, mida heategevusorganisatsioon saab kulutada; nende kahe segiajamine eksitab raamatupidamist lugevat nõukogu.
 
 ## Allikad
 
 - Independent Sector and the Do Good Institute (University of Maryland), "Value of Volunteer Time." <https://www.independentsector.org/value-of-volunteer-time/>
 - Independent Sector, Value of Volunteer Time methodology. <https://independentsector.org/research/value-of-volunteer-time-methodology/>
 - NCVO, UK Civil Society Almanac 2024. <https://www.ncvo.org.uk/news-and-insights/news-index/uk-civil-society-almanac-2024/>
-- Office for National Statistics, volunteering valuation estimate, as cited in NCVO analysis. <https://www.ncvo.org.uk/>
+- Office for National Statistics, vabatahtliku töö väärtustamise hinnang, nagu tsiteeritud NCVO analüüsis. <https://www.ncvo.org.uk/>

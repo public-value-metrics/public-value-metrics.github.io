@@ -1,67 +1,61 @@
 # Viivituse kulu avalikes programmides (CoD)
 
-ViivituSE kulu on avalik väärtus, mis on kadunuD ühikuLe aja kohta, mille vältel programm, teenus, või süsteemI-muudatus *ei ole veel* tarnitud. See on peakoNtroller-mõõdik sellE peatükiS: see konverteerib "go-live liBiseS kuuT kuuT" naelaKs nädalaS, või WELLBYdeKs nädalaS, nii et viivitust saaB arutada samAs valuutaS, kui äriJuhtum ise.
+Viivituse kulu (Cost of Delay, CoD) on avalik väärtus, mis läheb ajaühiku kohta kaotsi, kuni programm, teenus või süsteemimuudatus on *veel* tarnimata. See on selle teemarühma peamine sillamõõdik: see teisendab lause „käivitamine nihkus kuus kuud“ naeltesse nädalas või WELLBY-desse nädalas, nii et viivituse üle saab vaielda samas vääringus nagu äriloogika enda üle.
 
 ## Miks see on oluline
 
-Reinertsen'i reegel — "kui mõõdad ainult üht asja, mõõda Viivituse Kulu" — reisib valitsuSeSSE peaaegu muutumaTa, sest avalikud programmid on ebatavaliSelt eksponeeritud selleLe: äriJuhtumid kinnitataKse prognoositud kasu-vooGu vastu, kuid vooG hakkab voolaMA ainult go-live'il, ja igA nädal libisemiST on nädal kadunuD väärtuST, mida keegi riski-registriS ei prisSetA. National Audit Office'i korDuva granskuMisE Universal Credit'i käiVitamiSeSt (vaata selle "Rolling Out Universal Credit"-raporteid, <https://www.nao.org.uk/>) illustreerib mustrit: ajaKava-libisemine oli jälgituD ja raporteeritud, kuid £-nädalas-kulu sellest, et *ei veel tarnida reformeeritud süsteemi järgmiseLe kohorDiLe taotlejateST, oli harva angtuD pealKirja-figuuriNa, kuigi see on numbEr, mis peaKs olnuD vedaMas prioriteedi ja eskalatSiooni. ÜheTa CoD-figuuriTa näeb viivitatud programm välja, kui ajaKava-probleem tarne-haldUsEle; üheGa näeb see välja, kui väärtuST-erosiooni-probleem raamatuPidamisE-ametnikuLe.
+Reinertseni reegel — „kui mõõdate ainult üht asja, mõõtke viivituse kulu“ — kandub valitsusse peaaegu muutumatult, sest avalikud programmid on sellele ebatavaliselt avatud: äriloogika kiidetakse heaks prognoositud kasuvoo alusel, kuid voog hakkab voolama alles käivitamisel, ja iga nädal hilinemist on nädal kaotatud väärtust, mida keegi riskiregistris ei hinnasta. National Audit Office'i korduv Universal Crediti juurutamise kontroll (vt aruandeid „Rolling Out Universal Credit“, <https://www.nao.org.uk/>) illustreerib mustrit: ajakava nihkumist jälgiti ja raporteeriti, kuid seda, mitu naela nädalas maksab reformitud süsteemi *veel mitte* tarnimine järgmisele taotlejate rühmale, esitati harva pealkirjanumbrina, kuigi just see number oleks pidanud prioritiseerimist ja eskaleerimist suunama. Ilma CoD-arvuta paistab hilinenud programm tarnenõukogule ajakavaprobleemina; sellega on see väärtuse kulumise probleem aruandekohustuslikule ametnikule (accounting officer).
 
 ## Arvutus
 
 ```
-CoD = kasu ühikuLe aja kohta, mis on kadunuD, kuni
-     tarnimaTa (£/nädal või WELLBYd/nädal)
+CoD = tarnimata ajal ajaühiku kohta kaotatud kasu   (£ nädalas või WELLBY-d nädalas)
 
-KoGu viivitusE-kahju = CoD × viivitusE-kestvus
+Viivituse kogukahju = CoD × viivituse kestus
 
-KasuVooD, mida summeerida avalikuTeLe programmidELe:
-  kontant-vabastavaD säästud   (pettuse/vea vähendamine,
-                                väldituD ajutiseD kulud)
-+ mitte-kontant-kapatsiteet vabastatuD  (juhtumitöötaja-/
-                                officeri-tunDiD × laetuD
-                                kulu)
-+ heaolu-kasu                 (WELLBYd × £13 000/WELLBY, HMT
-                                Green-Book-heaolu-täiendav-
-                                juhend, 2019-hinnad)
+Avalike programmide puhul liidetavad kasuvood:
+  raha vabastav sääst         (pettuste ja vigade vähenemine, välditud ajutised kulud)
++ vabanenud mitterahaline võimekus (menetlejate/ametnike tunnid × täiskulu)
++ heaolukasu                  (WELLBY-d × £13 000 WELLBY kohta, HMT Green Booki
+                               heaolu täiendavad juhised, 2019. aasta hindades)
 ```
 
-KodanikuLe-vendaTuTeLe teenustELe, denominEeri heaoluS nagu ka raHaS — vaata [heaolu-kohandatuD eluaastaD](../heaolu-kohandatud-eluaastad/) alusOleva ühikU jaoks, ja [alternatiivkulu avalikes kulutustes](../alternatiivkulu-avalikes-kulutustes/) selle jaoks, mida viivitatud nael oleKs muidu saaNud rahastaDa.
+Kodanikele suunatud teenuste puhul väljendage tulemus nii heaolus kui ka rahas — vt alusühiku kohta [heaoluga kohandatud eluaastad](../heaoluga-korrigeeritud-eluaastad/) ja selle kohta, mida hilinenud nael oleks muidu võinud rahastada, [alternatiivkulu avalikes kulutustes](../alternatiivkulu-avalikes-kulutustes/).
 
 ## Läbitöötatud näide
 
-**Kohalik omavalitsus**: eluasemeToetusE-süsteemI uuendus kärbib üleMaksu-vigA £150/nõuDe/aastas üle 20 000 live-nõuDe.
+**Kohalik omavalitsus**: eluasemetoetuse süsteemi uuendus vähendab ülemaksete vigu £150 võrra taotluse kohta aastas 20 000 kehtiva taotluse peale.
 
 ```
-Aastane kasu = 150 × 20 000 = £3 000 000/aastas
-CoD = 3 000 000 / 52 ≈ £57 700/nädal
-12-kuuLinE implementeerimiSE-viivitus maksab 52 ×
-57 700 ≈ £3 000 000 väldiTavaS vigAS.
+Aastane kasu = 150 × 20 000 = £3 000 000 aastas
+CoD = 3 000 000 / 52 ≈ £57 700 nädalas
+12-kuuline juurutusviivitus maksab 52 × 57 700 ≈ £3 000 000 välditavate vigade näol.
 ```
 
-**Keskvalitsuse agentuur**: puudE-toetuSE-hindamiSE-teenus, tarnituD kuus kuuD (26 nädalaT) hiljem, kui planeeritud, tähendab, 200 000 taotlejaT/aastas ootaVaD keskmiselt kolm nädalaT kauemiNi otsuSeLe. IgA ekstrA-nädal finantsiliSeST ebaKindluSeST modelleeritaKse −0,0018-WELLBY (eluRahulolu-punkt) efektiKs:
+**Keskvalitsuse amet**: puudetoetuse hindamise teenus, mis tarnitakse plaanitust kuus kuud (26 nädalat) hiljem, tähendab, et 200 000 taotlejat aastas ootavad otsust keskmiselt kolm nädalat kauem. Iga lisanädal rahalist ebakindlust on modelleeritud −0,0018 WELLBY (eluga rahulolu punkti) mõjuna:
 
 ```
 WELLBY-kadu taotleja kohta = 3 × 0,0018 = 0,0054
-Aastane WELLBY-kadu = 200 000 × 0,0054 = 1080 WELLBYd/aastas
-CoD_heaolu = 1080 / 52 ≈ 20,8 WELLBYd/nädal
-CoD_raha = 20,8 × £13 000 ≈ £270 000/nädal heaolu-väärtust
+Aastane WELLBY-kadu = 200 000 × 0,0054 = 1080 WELLBY-d aastas
+CoD_heaolu = 1080 / 52 ≈ 20,8 WELLBY-d nädalas
+CoD_raha = 20,8 × £13 000 ≈ £270 000 heaoluväärtust nädalas
 ```
 
-26-nädaliNe viivitus "maksab" seetõttu roughLy 540 WELLBYd — väärT ligikaudu £7 miljonit Green Booki heaolu-väärtuStamiseS — omaRAamiDes missed go-live-dato kodaniku-heaolu-sündmuseNa, ei projektiHalduse-märkuSeNa.
+26-nädalane viivitus „maksab“ seega ligikaudu 540 WELLBY-d — Green Booki heaoluväärtuse järgi umbes £7 miljonit —, mis raamib käivitamiskuupäeva möödalaskmise kodanike heaolu sündmuseks, mitte projektijuhtimise joonealuseks märkuseks.
 
 ## Seos tarkvaraarendusega
 
-CoD on, mis muudab [DORA-mõõdikud](../dora-mõõdikud-avaliku-väärtuse-jaoks/) ja [flow-mõõdikud](../flow-mõõdikud-statslikus-tarnes/) finantsiliSelt loetavaKs: lead-time pipeline'is × CoD on raha (või heaolu) põlenuD jäRJekorraDes, enne kui see jõuab kodanikuNi üldSe. Konkreetselt:
+CoD teeb [DORA mõõdikud](../dora-mõõdikud-avaliku-väärtuse-jaoks/) ja [voomõõdikud](../voomõõdikud-valitsuse-tarnes/) rahaliselt loetavaks: torustiku läbimise aeg × CoD on raha (või heaolu), mis põleb järjekordades enne, kui see kodanikuni jõuab. Konkreetselt:
 
-- **PrioriseerimiNe**: rangjasta backLog CoD ÷ kestvuSe järGi, ei sidusgruPi-seniORsuse järGi — tarkvaraInseneri-analoog Green Booki nõudeLe hinnata variante väärtuSeL, ei selleL, kes küsib.
-- **Hankimine**: 12-18-kuuLinE raamistikU-hankimiS-tsükkel oMab CoD; selle prisSetamine muudab urgentsus-casei kiirendaTuDeLe teeDeLe, ja annab sisendi otse [ehita-versus-ostA](../ehita-versus-osta-valitsuses/)-otsusteSSE, kus aeg-väärtuseNi on otsuSE-driver.
-- **KasuCase**: igA CoD-figuur tsiteeritud kinnitusel peaks ilmuMa uuesti [kasuteostuSeS](../kasuteostus/) — kui viivitusE-kulu oli reaalne, peaks kiirendatuD kasu olema mõõdetav pärast go-live'i.
+- **Prioritiseerimine**: järjestage tööjärjekord CoD ÷ kestuse järgi, mitte huvirühma staatuse järgi — tarkvaraarenduse vaste Green Booki nõudele hinnata variante väärtuse, mitte küsija järgi.
+- **Hanked**: 12–18-kuulisel raamlepingu hanketsüklil on CoD; selle hinnastamine muudab kiirendatud teede kiireloomulisuse argumenti ja toidab otse [ehitada või osta](../ehitada-või-osta-valitsuses/) otsuseid, kus väärtuseni jõudmise aeg on otsustegur.
+- **Kasu argument**: iga heakskiidul esitatud CoD-arv peaks uuesti ilmuma [kasu realiseerimisel](../kasu-realiseerimine/) — kui viivituse kulu oli päris, peaks kiirendatud kasu olema pärast käivitamist mõõdetav.
 
 ## Lõksud
 
-- **Lineaarse CoD eeldamine.** Mõned avalikud teenused oMavaD deadline-kujuLiSt väärtust (statutoorNe compliance-kuupäev — CoD hüppab enforcement-risk-tasemeTeLe pärast kuupäeva, ligi nulliLe enne) selle asemel, kui sujuva nädalaSe määra; klasseFitseeri urgentsus-profiil, enne kui multiplitseeriD.
-- **CoD väljundiTel, mida keegi ei vaja.** Viivitusel on kulu vaid, kui tarnimaTa asi oMab väärtust; süsteem, mida keegi ei kasuta, oMab nulli CoD, ükskõik, kui hiline see on.
-- **Viivituse ja diskonteerimise topelt-arvestamine.** [SotsiaalnE diskontomäär](../sotsiaalne-diskontomäär/) juba prisSetab aega multi-aastaseL hindamise-horisondil; CoD on sisE-horisondi, operatiivne versioon nädalateKs ja kuuDeKs. Kasuta CoD'd ajaKava-libisemiseKs, NPV-nihet multi-aastaseKs reFaseerimiSeKs.
+- **Lineaarse CoD eeldamine**: mõnel avalikul teenusel on tähtajakujuline väärtus (seadusjärgne nõuetele vastavuse kuupäev — pärast kuupäeva hüppab CoD täitemenetluse riski tasemele, enne seda on see nullilähedane), mitte ühtlane nädalamäär. Liigitage kiireloomulisuse profiil enne korrutamist.
+- **CoD väljunditele, mida keegi ei vaja**: viivitusel on kulu ainult siis, kui tarnimata asjal on väärtus; süsteemil, mida keegi ei kasuta, on null CoD, ükskõik kui hiljaks see jääb.
+- **Viivituse ja diskonteerimise topeltarvestus**: [sotsiaalne diskontomäär](../sotsiaalne-diskontomäär/) hinnastab aega juba mitmeaastastel hindamishorisontidel; CoD on horisondisisene, operatiivne versioon nädalate ja kuude jaoks. Kasutage CoD-d ajakava nihkumise korral ja NPV nihet mitmeaastase ümberajastamise korral.
 
 ## Allikad
 

@@ -1,37 +1,30 @@
 # Inimarengu indeks (HDI)
 
-HDI on ÜN pealKirja-alternatiiv riikide rangjastamiSeKs sissetuleku pealT üksi: see kombineerib elueA-oOtust, haridust, ja sissetulekut üheKs numbriKs 0 ja 1 vahel, premissiL — argumenteeritud ekonomist Amartya Sen'i poolt ja väljaTöötatud ÜN-ile Mahbub ul Haq'i poolt — et areng puudutab laiendamiSt, mida inimesed saaVad teha ja olla, ei lihtsalt, mida nad teenivaD. Seda on avaldatuD aastaselt UN Development Programme'i Human Development Report'is alates 1990.
+HDI on ÜRO peamine alternatiiv riikide järjestamisele ainult sissetuleku järgi: see ühendab oodatava eluea, hariduse ja sissetuleku üheks arvuks vahemikus 0 kuni 1, lähtudes eeldusest — mida põhjendas majandusteadlane Amartya Sen ja mille töötas ÜRO jaoks välja Mahbub ul Haq —, et areng tähendab inimeste võimaluste laiendamist teha ja olla, mitte ainult seda, mida nad teenivad. Seda on alates 1990. aastast avaldatud igal aastal ÜRO Arenguprogrammi (UNDP) inimarengu aruandes.
 
 ## Miks see on oluline
 
-Enne HDI'd mõõdetuD "areng" peaaegu täielikult GNP-GA elanikU kohta, mis ei ütle midagi selle kohta, kas kasv jõuab tavaliste inimeste tervisENi või hariduSeNi. Sen'i kapatsiteedI-lähenemine omaRAamiS arengu reaalseTE vabaDuSte laiendamiSeNa, ja ul Haq muutiS selle avaldatavaKs indeksiKs, millEGa UNDP saiS rangjastada igA riiki, sundiDes valitsusi, mis saiD rikKaKs sissetuleku pealT üksi, kuid ignoreerisiD tervist või haridust, konfronteeriMa halvemA rangi, kui nendE SKT soovitaB (persiA-lahe-naftariigid ja mõned ekstraktiivseD majandused on standard-näited). HDI kolme-suunaliNe struktuur on ka otseNe metodoloogiline eelKäiJa [MultidimensiOnal Poverty Index'ile](../mitmemõõtmeline-vaesuse-indeks/): mõlemad keelDuvad lubaMa üheL dimensiooniL tagasi-ostA puudujääki teiSeS, kasutaDes geomeetrilisT, ei aritmeetilisT, keskmist. UNDP avaldab täieliKud tehniliseD noteD ja alusOleva andmestiku igAle väljaanDele (<https://hdr.undp.org/data-center/human-development-index>), mis on canoniline allikas igAüheLe, mis ehitab indeksI peal, ei genereeri sedA uuesti.
+Enne HDI-d mõõdeti „arengut“ peaaegu täielikult rahvamajanduse koguprodukti järgi elaniku kohta, mis ei ütle midagi selle kohta, kas kasv jõuab tavaliste inimeste tervise või hariduseni. Seni võimekuse lähenemine (capability approach) raamis arengu ümber tegelike vabaduste laienemiseks, ja ul Haq muutis selle avaldatavaks indeksiks, mille järgi UNDP sai järjestada iga riigi, sundides valitsusi, kes rikastusid ainult sissetuleku kaudu, kuid jätsid tervise või koolihariduse unarusse, silmitsi seisma halvema kohaga, kui nende SKP viitas (Pärsia lahe naftariigid ja mõned kaevandusmajandused on tavapärased näited). HDI kolmeosaline struktuur on ka [mitmemõõtmelise vaesusindeksi](../mitmemõõtmeline-vaesusindeks/) otsene metodoloogiline eellane: mõlemad keelduvad laskmast ühel mõõtmel teise puudujääki tagasi osta, kasutades aritmeetilise asemel geomeetrilist keskmist. UNDP avaldab iga väljaande kohta täielikud tehnilised märkused ja alusandmed (<https://hdr.undp.org/data-center/human-development-index>), mis on kanooniline allikas kõigile, kes indeksile tuginevad, selle asemel et seda uuesti tuletada.
 
 ## Arvutus
 
 ```
-EluEA-OotusE Indeks (LEI)      = (LE − 20) / (85 − 20)
+Oodatava eluea indeks (LEI)        = (LE − 20) / (85 − 20)
 
-KeskmisE-AastatE-KoolihariduSe Indeks = keskmine aastaTE
-                                       arv koolihariduSeS /
-                                       15
-OodatuD-AastatE-KoolihariduSe Indeks  = oodatud aastatE arv
-                                       koolihariduSeS / 18
-HariduSE Indeks (EI)           = (KeskmiseAastateIndeks +
-                                  OodatudAastateIndeks) / 2
+Keskmise kooliaastate arvu indeks  = keskmine kooliaastate arv / 15
+Oodatava kooliaastate arvu indeks  = oodatav kooliaastate arv / 18
+Haridusindeks (EI)                 = (keskmise aastate indeks + oodatava aastate indeks) / 2
 
-SissetulekU Indeks (II)         = (ln(GNI elanikU kohta) −
-                                  ln(100)) / (ln(75000) −
-                                  ln(100))
+Sissetulekuindeks (II)             = (ln(RKT elaniku kohta) − ln(100)) / (ln(75000) − ln(100))
 
-HDI = (LEI × EI × II) ^ (1/3)     [geomeetriline keskmine
-                                   kolmest alaIndeksist]
+HDI = (LEI × EI × II) ^ (1/3)     [kolme alamindeksi geomeetriline keskmine]
 ```
 
-GeomeetriLine keskmine on tahtLik: sest see multipliTseerib, ei keskmistA, ei saaB väga kõrgE skoor ühEl dimensiooniL täielikult kompenseerida väga madalaT skoori teiSel — disain, mille UNDP adopteeriS 2010, spetsiifiLiselt karistaMaKs ebabalanssi, asendaDes eelmisE aritmeetilisE-keskmise-formula.
+Geomeetriline keskmine on teadlik valik: kuna see korrutab, mitte ei keskmista, ei saa väga kõrge skoor ühes mõõtmes täielikult tasakaalustada väga madalat skoori teises — disain, mille UNDP võttis kasutusele 2010. aastal just tasakaalutuse karistamiseks, asendades varasema aritmeetilise keskmise valemi.
 
 ## Läbitöötatud näide
 
-**KesksissetulekuGa riik**: elueA-ootuS 72 aastat, keskmine aastaTE arv koolihariduSeS 8, oodatud aastatE arv koolihariduSeS 13, GNI elanikU kohta $12 000.
+**Keskmise sissetulekuga riik**: oodatav eluiga 72 aastat, keskmine kooliaastate arv 8, oodatav kooliaastate arv 13, rahvamajanduse kogutulu (RKT) elaniku kohta $12 000.
 
 ```
 LEI = (72 − 20) / (85 − 20)              = 52 / 65   = 0,800
@@ -46,23 +39,23 @@ HDI = (0,800 × 0,628 × 0,723) ^ (1/3)
     = (0,363) ^ (1/3)                                ≈ 0,713
 ```
 
-HDI 0,713 langeb UNDP "kõrgE human-arengu" bänDiL (0,700-0,799); "väga kõrgE" algab 0,800. Märka, kui tundliK tulemus on nõrgimA alaIndeksi vastu: kui keskmine aastaTE arv koolihariduSeS oli 4, selle asemel, et olla 8 (MYSI = 0,267, EI = 0,494), langeb HDI (0,800 × 0,494 × 0,723)^(1/3) ≈ 0,639-le — kukutaDes täieliku bänDi — isegi kui mitte ükS muu asi ei muutuS.
+HDI 0,713 kuulub UNDP „kõrge inimarengu“ vahemikku (0,700–0,799); „väga kõrge“ algab 0,800-st. Pange tähele, kui tundlik on tulemus kõige nõrgema alamindeksi suhtes: kui keskmine kooliaastate arv oleks 8 asemel 4 (MYSI = 0,267, EI = 0,494), langeb HDI väärtuseni (0,800 × 0,494 × 0,723)^(1/3) ≈ 0,639 — terve vahemiku võrra allapoole —, kuigi midagi muud ei muutunud.
 
 ## Seos tarkvaraarendusega
 
-- GeomeetrilinE-keskmise-mustEr on otse taaskasutataV mistahes komposiiTseLe teenuse- või toote-skoorile, mida ei taHA, et üks tugeV dimensioon kataks kriitiliSe nõrgA üheT — nt kombineeriDes ligiPääsetAvuSe-, jõuDluSe-, ja usaldusVäärsuSe-skoorid riiklikuLe digiTeenuSeLe multiplikatiivSelt, ei kaalutud-keskmiSeGa, nii et kiiRe, kuid ligipääsemaTu, teenus ei saa skoorida "head."
-- HDI sissetuleku-log-transformatSioon (kahanev marginaalnE väärtus ekstrA naelaLe) on sama loogika, mis on [jaotuslikU-kaalumise](../jaotuslik-kaalumine/) taga hindamiSeS: ekstrA $1000 tähendab palju rohkem vaeSeLe leibkonnale, kui rikKaLe, ja mõlema käsitlemine lineaarSelt valePrisSeB mõju.
-- MistahesDashboard, mis raporteerib üksikuT segatuD "digitaalne-kaasatuS" või "kodaniku-tulemuste" skoori, peaks dokumenteerima oma agregatSiooni-formula nii selgeSõnaliselt, kui UNDP tehniliseD noteD teevaD — vaata [avaliku sektori KPId](../avaliku-sektori-kpid/) ja [avaliku väärtuse scorecard](../avaliku-väärtuse-scorecard/).
+- Geomeetrilise keskmise mustrit saab otse taaskasutada iga liitteenuse või tootehinde puhul, kus te ei taha, et üks tugev mõõde kataks kriitiliselt nõrga — näiteks avaliku digiteenuse ligipääsetavuse, jõudluse ja töökindluse hinnete korrutuslik ühendamine kaalutud keskmise asemel, nii et kiire, kuid ligipääsmatu teenus ei saaks hinnet „hea“.
+- HDI sissetuleku logaritmiline teisendus (lisanaela kahanev piirväärtus) on sama loogika, mis on hindamises aluseks [jaotuslikule kaalumisele](../jaotuslik-kaalumine/): lisa $1000 tähendab vaesele leibkonnale palju rohkem kui rikkale, ja mõlema lineaarne käsitlemine hinnastab mõju valesti.
+- Iga töölaud, mis raporteerib ühte segatud „digitaalse kaasatuse“ või „kodanike tulemuste“ hinnet, peaks dokumenteerima oma koondamisvalemi sama selgesõnaliselt nagu UNDP tehnilised märkused — vt [avaliku sektori KPI-d](../avaliku-sektori-kpi-d/) ja [avaliku väärtuse tulemuskaart](../avaliku-väärtuse-tulemuskaart/).
 
 ## Lõksud
 
-- **KeskmistAmine geomeetrilisE-keskmise asemel.** Aritmeetiline keskmine lasEb kõrgEl sissetulekul täielikult maskeeriDA halbA tervise või haridusE; 2010. aasta metodoloogia-muutuSe kogu point oli peatada see substitUtsioon.
-- **HDI võrdlemine aasta-aastalT, nagu oleKs see inflatsiooni-kohandatuD SKT.** UNDP perioDiLiselt reBaseeRib indeksit (uusEd miinimum-/maksimum-piirid, revideeritud koolihariduSe-lagEd), nii et rangi-muutuS saaB peegeldaDA metodoloogia-uuendust, ei reaalSEt nihkET; kontrolli alati, millEst HDR-väljaanDest figuUr tuleb.
-- **HDI käsitlemine vaesuSE-mõõdikuNa.** See on rahVuslik keskmine ja ütleb mitte midagi jaotuSeST riigi sees; selle jaoks, kasuta [MultidimensiOnal Poverty Index'it](../mitmemõõtmeline-vaesuse-indeks/) või UNDP eraldi Inequality-adjusted HDI.
+- **Keskmistamine geomeetrilise keskmise asemel** — aritmeetiline keskmine laseb kõrgel sissetulekul kehva tervise või hariduse täielikult varjata; kogu 2010. aasta metoodikamuudatuse mõte oli see asendamine peatada.
+- **HDI võrdlemine aastast aastasse, nagu oleks see inflatsiooniga korrigeeritud SKP** — UNDP muudab indeksi alust perioodiliselt (uued miinimum- ja maksimumpiirid, muudetud koolihariduse ülempiirid), nii et koha muutus võib peegeldada metoodika uuendust, mitte tegelikku nihet; kontrollige alati, millisest inimarengu aruande väljaandest arv pärineb.
+- **HDI käsitlemine vaesuse mõõdikuna** — see on riigi keskmine ega ütle midagi riigisisese jaotuse kohta; selleks kasutage [mitmemõõtmelist vaesusindeksit](../mitmemõõtmeline-vaesusindeks/) või UNDP eraldi ebavõrdsusega korrigeeritud HDI-d.
 
 ## Allikad
 
 - UNDP. "Human Development Index (HDI)" technical notes and data.
   <https://hdr.undp.org/data-center/human-development-index>
-- UNDP. Human Development Report 1990 (the index's introduction).
+- UNDP. Human Development Report 1990 (indeksi kasutuselevõtt).
 - Sen A. "Development as Freedom." Oxford University Press, 1999.
