@@ -60,7 +60,7 @@ Den faldende skala hæver moderat nutidsværdien af langsigtede fordele i forhol
 
 ## Forbindelse til softwareudvikling
 
-De fleste softwarebusinesscases kører over 3–5 år, godt inden for den flade 3,5 %-bånd, så den faldende skala bider sjældent direkte — men den underliggende disciplin betyder noget for enhver statslig teknologisk investering med en lang aktivlivstid (en national platform, et dataInfrastrukturprogram, en flerdekade-kontrakt):
+De fleste softwarebusinesscases kører over 3–5 år, godt inden for den flade 3,5 %-bånd, så den faldende skala bider sjældent direkte — men den underliggende disciplin betyder noget for enhver statslig teknologisk investering med en lang aktivlivstid (en national platform, et datainfrastrukturprogram, en flerdekade-kontrakt):
 
 - Brug Green Books offentliggjorte rate snarere end en intern »hurdle rate« lånt fra privat finans; revisorer og Treasury-anmeldere vil forvente standardskalaen.
 - For fordele realiseret mange år ude (en platforms langsigtede vedligeholdelsesbesparelser, en open-data-økosystems sammensatte værdi — se [åbne data-værdi](../åben-data-værdi/)), kan diskonteringsvalget vende en businesscase fra positiv til negativ; gør raten og horisonten eksplicitte antagelser, ikke begravede standarder.

@@ -1,49 +1,49 @@
 # Statslig cybersikkerhedsværdi
 
-Statslig cybersikkerhedsVærdi er disciplinen at prisSætte risikoReduktion: hvad er det værd at gøre et brud på borgerData mindre sandsynligt, givet at sikkerhedsUdgift producerer intet synligt output, når den virker, og en meget synlig en, når den fejler? For en tjeneste, der holder ydelsesRegistre, sundhedsData, eller skatteRegistre, er den "usynlig-når-virkende"-egenskab netop, hvorfor den behøver et explicit værdi-argument, ikke blot en compliance-afKrydsning.
+Statslig cybersikkerhedsværdi er disciplinen at prissætte risikoreduktion: hvad er det værd at gøre et brud på borgerdata mindre sandsynligt, givet at sikkerhedsudgift producerer intet synligt output, når den virker, og en meget synlig en, når den fejler? For en tjeneste, der holder ydelsesregistre, sundhedsdata, eller skatteregistre, er den "usynlig-når-virkende"-egenskab netop, hvorfor den behøver et explicit værdi-argument, ikke blot en compliance-afkrydsning.
 
 ## Hvorfor det betyder noget
 
-UK National Cyber Security Centres Cyber Assessment Framework (CAF) giver statslige organisationer en struktureret måde at gøre sikkerhed til en vurderbar, resultat-baseret disciplin snarere end en checkListe: det definerer fire højt-niveau-mål (styring af sikkerhedsRisiko, beskyttelse mod cyberAngreb, detektion af cyberSikkerhedsHændelser, og minimering af incidenters impact) brudt ind i bidragende resultater, en systemEjer kan vurderes mod, i samme ånd som [digital tjenesteStandard](../digital-tjenestestandard/)s punkt 9 ("skab en sikker tjeneste, der beskytter brugeres privatHed"). Hvad CAF-vurdering beskytter mod har en dokumenteret prisEtiket: IBMs Cost of a Data Breach Report sporer gennemsnitlig brud-kostpris efter sektor, og har konsekvent fundet den offentlige sektor mod den lavere ende af intervallet sammenlignet med finans eller sundhedsVæsen — seneste udgaver sætter den offentlige-sektor-gennemsnit omkring $2,6-2,9 millioner pr. brud — men "lavere end finans" er ikke "lav," og statslige brud bærer kostpriser, rapportens tal ikke fuldt fanger: tab af borgerTillid til digitale kanaler, hvilket undertrykker den [digitale optagelse](../kanalskift-besparelser/), kanalSkift-business-cases afhænger af, og den politiske og juridiske kostpris af at eksponere data, staten tvang borgere til at overLevere i første omgang.
+UK National Cyber Security Centres Cyber Assessment Framework (CAF) giver statslige organisationer en struktureret måde at gøre sikkerhed til en vurderbar, resultat-baseret disciplin snarere end en checkliste: det definerer fire højt-niveau-mål (styring af sikkerhedsrisiko, beskyttelse mod cyberangreb, detektion af cybersikkerhedshændelser, og minimering af incidenters impact) brudt ind i bidragende resultater, en systemejer kan vurderes mod, i samme ånd som [digital tjenestestandard](../digital-tjenestestandard/)s punkt 9 ("skab en sikker tjeneste, der beskytter brugeres privathed"). Hvad CAF-vurdering beskytter mod har en dokumenteret prisetiket: IBMs Cost of a Data Breach Report sporer gennemsnitlig brud-kostpris efter sektor, og har konsekvent fundet den offentlige sektor mod den lavere ende af intervallet sammenlignet med finans eller sundhedsvæsen — seneste udgaver sætter den offentlige-sektor-gennemsnit omkring $2,6-2,9 millioner pr. brud — men "lavere end finans" er ikke "lav," og statslige brud bærer kostpriser, rapportens tal ikke fuldt fanger: tab af borgertillid til digitale kanaler, hvilket undertrykker den [digitale optagelse](../kanalskift-besparelser/), kanalskift-business-cases afhænger af, og den politiske og juridiske kostpris af at eksponere data, staten tvang borgere til at overlevere i første omgang.
 
 ## Beregningen
 
-SikkerhedsInvestering værdiSættes, som al risikoReduktions-udgift værdiSættes: som en forventet-tab-reduktion, ved brug af den klassiske risiko-styrings-identitet.
+Sikkerhedsinvestering værdisættes, som al risikoreduktions-udgift værdisættes: som en forventet-tab-reduktion, ved brug af den klassiske risiko-styrings-identitet.
 
 ```
-AnnualiseretTabForventning (ALE) = EnkeltTabForventning (SLE)
-                                  × AnnualiseretForekomstRate
+Annualiserettabforventning (ALE) = Enkelttabforventning (SLE)
+                                  × Annualiseretforekomstrate
                                   (ARO)
 
-Værdi af en sikkerhedsKontrol =
+Værdi af en sikkerhedskontrol =
   ALE_før_kontrol − ALE_efter_kontrol − årlig kostpris af
   kontrollen
 
 En kontrol er værd at finansiere, når:
   (ALE_før − ALE_efter) > årlig kostpris af kontrollen
 
-CAF-vurdering udSender ikke direkte en sandsynlighed, men en
+CAF-vurdering udsender ikke direkte en sandsynlighed, men en
 tjenestes CAF-resultat-profil (hvilke bidragende resultater er
 "opnået," "delvist opnået," eller "ikke opnået") er et
 rimeligt proxy-input til at estimere ARO — et system med
-uStyret privilegeret adgang eller ingen testet incident-
+ustyret privilegeret adgang eller ingen testet incident-
 respons-plan har en materielt højere realistisk ARO end en
 med begge på plads.
 ```
 
 ## Gennemregnet eksempel
 
-**AmtsKommunes sagsStyringsSystem, der holder socialOmsorgsRegistre for 40.000 indbyggere**:
+**Amtskommunes sagsstyringssystem, der holder socialomsorgsregistre for 40.000 indbyggere**:
 
 ```
-EnkeltTabForventning (brud-kostpris), ved brug af en offentlig-
+Enkelttabforventning (brud-kostpris), ved brug af en offentlig-
 sektor-gennemsnit fra en seneste IBM Cost of a Data Breach
-Report ≈ £2,1m (konverteret, størrelsesOrden-figur — altid
-genUdled fra den aktuelle rapport-udgave snarere end at
-genBruge et fast tal)
+Report ≈ £2,1m (konverteret, størrelsesorden-figur — altid
+genudled fra den aktuelle rapport-udgave snarere end at
+genbruge et fast tal)
 
-Aktuel ARO (uStyret privilegeret adgang, ingen testet
-incident-respons, per en intern CAF-selvVurdering, der viser
+Aktuel ARO (ustyret privilegeret adgang, ingen testet
+incident-respons, per en intern CAF-selvvurdering, der viser
 multiple "ikke opnået"-resultater) ≈ estimeret 8% pr. år
   ALE_før = £2,1m × 0,08 = £168.000/år
 
@@ -65,14 +65,14 @@ Værdi af kontrollen = (168.000 − 63.000) − 45.000 = £60.000/år
 
 ## Forbindelse til softwareudvikling
 
-Ingeniører ejer de fleste af greHåndtagene i ALE-ligningen: adgangsKontrol-design, afhængighedsOg patch-hygiejne, logning- og detektions-dækning, og incident-respons-redskaber flytter alle ARO-termen direkte, hvilket er hvorfor CAF-vurdering læser som en teknisk arkitektur-gennemGang lige så meget som et politik-revisions. Dette er [teknisk gæld som offentlig-værdi-erosion](../teknisk-gæld-som-offentlig-værdi-erosion/) i sin mest akutte form — uPatchede, uMonitorerede, dårligt-adgangs-kontrollerede systemer er gæld, hvis renteBetaling er tail-risk, ikke en stabil træk — og det bør forEnes mod [samlet ejerskabsKostpris i statslig IT](../samlet-ejerskabskostpris-i-statslig-it/), så sikkerhedsUdgift ikke behandles som separat fra systemets rigtige driftsKostpris. Det er også et direkte input til [value-for-money](../værdi-for-pengene/)-vurderinger under Green Book: risiko-justeret kostpris er del af "kostpris"-siden af enhver mulighedsVurdering, ikke en eftertanke boltet på til sidst.
+Ingeniører ejer de fleste af grehåndtagene i ALE-ligningen: adgangskontrol-design, afhængighedsog patch-hygiejne, logning- og detektions-dækning, og incident-respons-redskaber flytter alle ARO-termen direkte, hvilket er hvorfor CAF-vurdering læser som en teknisk arkitektur-gennemgang lige så meget som et politik-revisions. Dette er [teknisk gæld som offentlig-værdi-erosion](../teknisk-gæld-som-offentlig-værdi-erosion/) i sin mest akutte form — upatchede, umonitorerede, dårligt-adgangs-kontrollerede systemer er gæld, hvis rentebetaling er tail-risk, ikke en stabil træk — og det bør forenes mod [samlet ejerskabskostpris i statslig IT](../samlet-ejerskabskostpris-i-statslig-it/), så sikkerhedsudgift ikke behandles som separat fra systemets rigtige driftskostpris. Det er også et direkte input til [value-for-money](../værdi-for-pengene/)-vurderinger under Green Book: risiko-justeret kostpris er del af "kostpris"-siden af enhver mulighedsvurdering, ikke en eftertanke boltet på til sidst.
 
 ## Faldgruber
 
-- **At behandle CAF-selvVurdering som sikkerhed selv.** En fuldført vurdering beskriver en sikkerhedsPosition; den skaber ikke en — værdien er i de opnåede resultater, ikke dokumentet.
-- **At bruge globale gennemsnit-brud-kostpriser som et lokalt estimat uden justering.** IBMs figurer er gennemsnit over store, varierede samples; en lille lokal myndigheds realistiske enkeltTabForventning er sjældent samme som et national-regerings-departements.
-- **At ignorere tail-risk-psykologi i investerings-beslutninger.** En lav årlig sandsynlighed gør sikkerhedsUdgift let at udSkyde uendeligt, lige op til det år, den ikke er — sensitivitets-testning af ALE-beregningen mod et interval af AROer, som i det gennemregnede eksempel, modvirker dette.
-- **Kun at tælle den IBM-stil-brud-kostpris, ikke tillids-kostprisen.** Et brud, der undertrykker borgerVillighed til at bruge digitale kanaler, eroderer [kanalSkift-besparelser](../kanalskift-besparelser/)-casen for år efterfølgende, en kostpris sjældent inkluderet i brud-kostpris-estimater.
+- **At behandle CAF-selvvurdering som sikkerhed selv.** En fuldført vurdering beskriver en sikkerhedsposition; den skaber ikke en — værdien er i de opnåede resultater, ikke dokumentet.
+- **At bruge globale gennemsnit-brud-kostpriser som et lokalt estimat uden justering.** IBMs figurer er gennemsnit over store, varierede samples; en lille lokal myndigheds realistiske enkelttabforventning er sjældent samme som et national-regerings-departements.
+- **At ignorere tail-risk-psykologi i investerings-beslutninger.** En lav årlig sandsynlighed gør sikkerhedsudgift let at udskyde uendeligt, lige op til det år, den ikke er — sensitivitets-testning af ALE-beregningen mod et interval af AROer, som i det gennemregnede eksempel, modvirker dette.
+- **Kun at tælle den IBM-stil-brud-kostpris, ikke tillids-kostprisen.** Et brud, der undertrykker borgervillighed til at bruge digitale kanaler, eroderer [kanalskift-besparelser](../kanalskift-besparelser/)-casen for år efterfølgende, en kostpris sjældent inkluderet i brud-kostpris-estimater.
 
 ## Kilder
 

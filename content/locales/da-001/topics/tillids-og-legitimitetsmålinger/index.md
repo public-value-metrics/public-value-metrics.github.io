@@ -1,51 +1,51 @@
 # Tillids- og legitimitetsmålinger
 
-Legitimitet og støtte er et af de tre ben i Mark Moores "strategiske trekant" i *Creating Public Value* (1995) — sammen med offentlig værdi selv og operationel kapacitet — og det er benet, oftest tilbage uMålt, fordi i modsætning til et budget eller en outputTælling, legitimitet har intet obvious enkelt tal knyttet til det. Tillids- og legitimitetsMålinger er familien af proxy-målinger regeringer bruger til at udFylde det gab: institutionelle tillidsUndersøgelser, tilsynsOrgan-tillidsVurderinger, klage- og appel-data, og politiske/lovgivnings-støtte-indikatorer.
+Legitimitet og støtte er et af de tre ben i Mark Moores "strategiske trekant" i *Creating Public Value* (1995) — sammen med offentlig værdi selv og operationel kapacitet — og det er benet, oftest tilbage umålt, fordi i modsætning til et budget eller en outputtælling, legitimitet har intet obvious enkelt tal knyttet til det. Tillids- og legitimitetsmålinger er familien af proxy-målinger regeringer bruger til at udfylde det gab: institutionelle tillidsundersøgelser, tilsynsorgan-tillidsvurderinger, klage- og appel-data, og politiske/lovgivnings-støtte-indikatorer.
 
 ## Hvorfor det betyder noget
 
-Moores argument er, at en offentlig leder, der leverer rigtig værdi, men mister politisk og offentlig legitimitet, i sidste ende vil miste det autoriserende miljø nødvendigt for at fortsætte med at levere den — finansiering bliver skåret, mandater bliver smallere, og tjenesten sulter uanset, hvor gode dens resultater er. Legitimitet er derfor ikke en PR-eftertanke boltet på en leveringsScorecard; det er et bærende input til, om missionen kan fortsætte overHovedet, hvilket er hvorfor det sidder som et ligeStillet perspektiv i en [offentlig værdi scorecard](../offentlig-værdi-scorecard/) snarere end en fodnote. OECD's "Trust in Government"-undersøgelsesProgram er det ledende tværNationale forsøg på at kvantificere dette: det sporer andelen af borgere over OECD-medlemsStater, der siger de har tillid til deres nationale regering, og dets langSigtede data viser, tillid er højt sensitiv til chok — både 2008-finansKrisen og COVID-19-pandemien producerede skarpe national-niveau-svingninger, ofte fulgt af kun partiel genOprettelse, med OECD's analyse konsekvent findende, at opfattet *kompetence* (leverer regering, hvad den siger, den vil) og opfattet *fairness/integritet* (ses regering handle uden korruption eller favorisering) er de to stærkeste drivere af tillidsTallet, distinkt fra tilfredshed med nogen enkelt transaktion. Regeringer forsøger i stigende grad også at operationalisere legitimitet på et mere granulært niveau — Storbritanniens uafhængige regulatorer og inspektorater (National Audit Office, Parliamentary and Health Service Ombudsman, sektorRegulatorer som Ofsted og Care Quality Commission) fungerer som institutionaliserede legitimitetsKontroller, der omdanner "stoler offentligheden stadig på denne tjeneste" til revisible vurderinger.
+Moores argument er, at en offentlig leder, der leverer rigtig værdi, men mister politisk og offentlig legitimitet, i sidste ende vil miste det autoriserende miljø nødvendigt for at fortsætte med at levere den — finansiering bliver skåret, mandater bliver smallere, og tjenesten sulter uanset, hvor gode dens resultater er. Legitimitet er derfor ikke en PR-eftertanke boltet på en leveringsscorecard; det er et bærende input til, om missionen kan fortsætte overhovedet, hvilket er hvorfor det sidder som et ligestillet perspektiv i en [offentlig værdi scorecard](../offentlig-værdi-scorecard/) snarere end en fodnote. OECD's "Trust in Government"-undersøgelsesprogram er det ledende tværnationale forsøg på at kvantificere dette: det sporer andelen af borgere over OECD-medlemsstater, der siger de har tillid til deres nationale regering, og dets langsigtede data viser, tillid er højt sensitiv til chok — både 2008-finanskrisen og COVID-19-pandemien producerede skarpe national-niveau-svingninger, ofte fulgt af kun partiel genoprettelse, med OECD's analyse konsekvent findende, at opfattet *kompetence* (leverer regering, hvad den siger, den vil) og opfattet *fairness/integritet* (ses regering handle uden korruption eller favorisering) er de to stærkeste drivere af tillidstallet, distinkt fra tilfredshed med nogen enkelt transaktion. Regeringer forsøger i stigende grad også at operationalisere legitimitet på et mere granulært niveau — Storbritanniens uafhængige regulatorer og inspektorater (National Audit Office, Parliamentary and Health Service Ombudsman, sektorregulatorer som Ofsted og Care Quality Commission) fungerer som institutionaliserede legitimitetskontroller, der omdanner "stoler offentligheden stadig på denne tjeneste" til revisible vurderinger.
 
 ## Beregningen
 
-Tillid og legitimitet er et rammeFormet emne, hvis brugbare kvantitative proxyer er:
+Tillid og legitimitet er et rammeformet emne, hvis brugbare kvantitative proxyer er:
 
 ```
-InstitutionelTillidsIndeks (OECD-stil)
-  = % af undersøgelsesRespondenter, der svarer "ja" på et
+Institutioneltillidsindeks (OECD-stil)
+  = % af undersøgelsesrespondenter, der svarer "ja" på et
     tillid-til-regering-spørgsmål, sporet over tid, opdelt
     efter demografisk gruppe
 
-LegitimitetsProxy-sæt (intet enkelt tal substituerer for
+Legitimitetsproxy-sæt (intet enkelt tal substituerer for
 konstruktet):
-  - Oprettholdte klager pr. 1.000 tjenesteBrugere
-    (ombudsmand eller intern klageData)
-  - Juridisk revision/appel-succesRate mod organets
+  - Oprettholdte klager pr. 1.000 tjenestebrugere
+    (ombudsmand eller intern klagedata)
+  - Juridisk revision/appel-succesrate mod organets
     beslutninger
   - Uafhængig regulator-/inspektorat-vurdering (f.eks.
     "fremragende" til "utilstrækkelig"-bånd)
-  - Lovgivnings-/tilsynsUdvalgs-tillidsAfstemninger eller
-    kritiskRapport-frekvens
-  - Informationsfrihed-anmodningsVolumen og offentliggørelses-
-    /afvisningsRate, som en proxy for opfattet transparens
+  - Lovgivnings-/tilsynsudvalgs-tillidsafstemninger eller
+    kritiskrapport-frekvens
+  - Informationsfrihed-anmodningsvolumen og offentliggørelses-
+    /afvisningsrate, som en proxy for opfattet transparens
 
 Legitimitet bekræftes, beregnes ikke: en forsvarlig
-legitimitetsVurdering trianguler flere af ovenstående snarere
+legitimitetsvurdering trianguler flere af ovenstående snarere
 end at stole på nogen enkelt proxy.
 ```
 
 ## Gennemregnet eksempel
 
-**National skatteMyndighed**: legitimitetsTriangulering for en årlig offentlig værdi-rapport.
+**National skattemyndighed**: legitimitetstriangulering for en årlig offentlig værdi-rapport.
 
 ```
-OECD-stil tillidsProxy (departement-specifik tillidsUnder-
+OECD-stil tillidsproxy (departement-specifik tillidsunder-
 søgelse):
   58% af respondenter siger, de har tillid til myndigheden
   til at "behandle mig fair" (ned fra 64% to år forinden)
 
-KlageData:
-  Oprettholdte klager: 4,2 pr. 1.000 skatteYder-interaktioner
+Klagedata:
+  Oprettholdte klager: 4,2 pr. 1.000 skatteyder-interaktioner
   (op fra 3,1 pr. 1.000)
 
 Ombudsmand-henvisninger:
@@ -57,22 +57,22 @@ Læst over alle tre: tillid falder, oprettholdte klager
 stiger, og uafhængige ombudsmand-fund sider i stigende grad
 mod myndigheden — tre uafhængige signaler konvergerende på
 samme retning, hvilket er, hvad der gør dette til et
-troværdigt legitimitetsFund snarere end noise i en enkelt
+troværdigt legitimitetsfund snarere end noise i en enkelt
 serie.
 ```
 
-Et enkelt af disse tal, der bevæger sig, ville være svag evidens; tre uafhængige målinger, der bevæger sig sammen over samme periode, er mønstret, der gør en legitimitetsPåstand forsvarlig.
+Et enkelt af disse tal, der bevæger sig, ville være svag evidens; tre uafhængige målinger, der bevæger sig sammen over samme periode, er mønstret, der gør en legitimitetspåstand forsvarlig.
 
 ## Forbindelse til softwareudvikling
 
-LegitimitetsMålinger produceres sjældent af et enkelt teams dashboard, hvilket selv er designLektionen: byg rapporteringsPipelines, der kan indtage og forene data fra uafhængige eksterne kilder (ombudsmand-sagsBehandlingsSystemer, regulator-vurderingsFeeds, undersøgelsesLeverandører) snarere end at arkitekte legitimitetsRapportering som en intern-kun-måling, fordi internt-sourcede legitimitetsPåstande ("vi vurderer os selv som troværdige") bærer lille evidensMæssig vægt — samme uafhængighedsProblem bemærket for legitimitetsPerspektivet i en [offentlig værdi scorecard](../offentlig-værdi-scorecard/). Klage- og appel-dataPipelines fortjener samme dataKvalitetsStringens som enhver resultatPipeline, der fødrer [betaling-efter-resultater](../betaling-efter-resultater-og-sociale-virkningsobligationer/)-kontrakter, da et underRapporteret eller dårligt kategoriseret klageDatasæt stille underEstimerer et legitimitetsProblem, før det bliver synligt i en tillidsUndersøgelse et år senere. Se [borgerTilfredshedsMålinger](../borgertilfredshedsmålinger/) for transaktion-niveau-modparten til denne institution-niveau-måling, og [offentlig værdi](../offentlig-værdi/) for Moores fulde strategiske-trekant-ramme, dette ben tilhører.
+Legitimitetsmålinger produceres sjældent af et enkelt teams dashboard, hvilket selv er designlektionen: byg rapporteringspipelines, der kan indtage og forene data fra uafhængige eksterne kilder (ombudsmand-sagsbehandlingssystemer, regulator-vurderingsfeeds, undersøgelsesleverandører) snarere end at arkitekte legitimitetsrapportering som en intern-kun-måling, fordi internt-sourcede legitimitetspåstande ("vi vurderer os selv som troværdige") bærer lille evidensmæssig vægt — samme uafhængighedsproblem bemærket for legitimitetsperspektivet i en [offentlig værdi scorecard](../offentlig-værdi-scorecard/). Klage- og appel-datapipelines fortjener samme datakvalitetsstringens som enhver resultatpipeline, der fødrer [betaling-efter-resultater](../betaling-efter-resultater-og-sociale-virkningsobligationer/)-kontrakter, da et underrapporteret eller dårligt kategoriseret klagedatasæt stille underestimerer et legitimitetsproblem, før det bliver synligt i en tillidsundersøgelse et år senere. Se [borgertilfredshedsmålinger](../borgertilfredshedsmålinger/) for transaktion-niveau-modparten til denne institution-niveau-måling, og [offentlig værdi](../offentlig-værdi/) for Moores fulde strategiske-trekant-ramme, dette ben tilhører.
 
 ## Faldgruber
 
-- **At behandle tilfredshed som en proxy for legitimitet.** En borger kan være tilfreds med en enkelt transaktions interface, mens han mistror institutionen samlet (eller vice versa) — se [borgerTilfredshedsMålinger](../borgertilfredshedsmålinger/) for, hvorfor de to skal rapporteres separat.
-- **At stole på en enkelt selvRapporteret måling.** En internt-kørt tillidsUndersøgelse uden uafhængig bekræftelse (ombudsmand-data, regulator-vurderinger) er let at afvise som selv-bedømmelse; triangulér.
-- **At ignorere demografisk opdeling.** Samlede nationale tillidsTal kan maskere skarpt divergerende legitimitet blandt specifikke grupper (efter alder, etnicitet, indkomst, eller region) — OECD's egne Trust in Government-udgivelser opdeler netop af denne grund.
-- **At læse en enkelt chok-drevet dukkert som en permanent tendens.** TillidsTal bevæger sig skarpt omkring kriser (finansKrak, pandemier, højProfil-skandaler) og genOpretter delvist; et enkelt post-chok-dataPunkt bør ikke ekstrapoleres til et langSigtet fald uden mere data.
+- **At behandle tilfredshed som en proxy for legitimitet.** En borger kan være tilfreds med en enkelt transaktions interface, mens han mistror institutionen samlet (eller vice versa) — se [borgertilfredshedsmålinger](../borgertilfredshedsmålinger/) for, hvorfor de to skal rapporteres separat.
+- **At stole på en enkelt selvrapporteret måling.** En internt-kørt tillidsundersøgelse uden uafhængig bekræftelse (ombudsmand-data, regulator-vurderinger) er let at afvise som selv-bedømmelse; triangulér.
+- **At ignorere demografisk opdeling.** Samlede nationale tillidstal kan maskere skarpt divergerende legitimitet blandt specifikke grupper (efter alder, etnicitet, indkomst, eller region) — OECD's egne Trust in Government-udgivelser opdeler netop af denne grund.
+- **At læse en enkelt chok-drevet dukkert som en permanent tendens.** Tillidstal bevæger sig skarpt omkring kriser (finanskrak, pandemier, højprofil-skandaler) og genopretter delvist; et enkelt post-chok-datapunkt bør ikke ekstrapoleres til et langsigtet fald uden mere data.
 
 ## Kilder
 
