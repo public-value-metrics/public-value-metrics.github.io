@@ -1,5 +1,6 @@
 <script>
 	import SearchGate from '#lib/SearchGate.svelte';
+	import { browser } from '$app/env';
 	import { resolve } from '$app/paths';
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
@@ -199,7 +200,7 @@
 				detectFromSystem: true,
 				storageKey: 'public-value-metrics.theme'
 			}}
-			locales={locales}
+			locales={browser ? locales : []}
 			localeProps={{
 				value: locale ?? '',
 				defaultValue: fallbackLocale,
