@@ -1,57 +1,86 @@
 # Effektevaluering versus procesevaluering
 
-Effektevaluering spørger, om et program forårsagede dets tilsigtede resultater. Procesevaluering spørger, om programmet faktisk blev leveret som designet — til hvem, ved hvilken dosis, og med hvilke barrierer eller fremmende faktorer langs vejen. Disse er forskellige spørgsmål, der kræver forskellige metoder, og HM Treasurys Magenta Book behandler bestilling af begge sammen som standardpraksis, fordi et svagt eller nul-effektresultat er uforklarligt alene: det kan ikke sige dig, om programmets underliggende teori var forkert, eller om en god teori simpelthen aldrig blev ordentligt leveret.
+Effektevaluering spørger, om et program forårsagede de tilsigtede resultater. Procesevaluering spørger,
+om programmet faktisk blev leveret som designet – til hvem, i hvilken dosis og med hvilke barrierer og
+fremmende faktorer undervejs. Det er forskellige spørgsmål, der kræver forskellige metoder, og HM
+Treasurys Magenta Book behandler det som standardpraksis at bestille begge sammen, fordi et svagt
+resultat eller et nulresultat for effekten ikke kan tolkes alene: det kan ikke fortælle, om programmets
+underliggende teori var forkert, eller om en god teori simpelthen aldrig blev leveret ordentligt.
 
-## Hvorfor det betyder noget
+## Hvorfor det er vigtigt
 
-Statslige evalueringer har gentagne gange fundet ingen målbar effekt fra et program, mens de ikke havde nogen procesevaluering til at forklare hvorfor — hvilket efterlod ordregivere ude af stand til at skelne "denne idé fungerer ikke" (teorisvigt) fra "denne idé blev aldrig faktisk prøvet ordentligt" (implementeringssvigt). Medical Research Councils vejledning om procesevaluering af komplekse interventioner, udgivet i BMJ i 2015 og bredt citeret sammen med Magenta Book, formaliserede troskab, dosis, og rækkevidde som de kerneting en procesevaluering skal måle. At bestille en effektevaluering uden en procesevaluering risikerer at opgive et genuint sundt programdesign, fordi det blev leveret til halvdelen af den tilsigtede befolkning ved en fraktion af den tilsigtede intensitet — en fejl en systembygger er godt placeret til at forhindre, fordi leveringstroskab er netop, hvad operationelle datasystemer kan fange i næsten-realtid.
+Offentlige evalueringer har gang på gang ikke fundet nogen målbar effekt af et program uden at have en
+procesevaluering, der kunne forklare hvorfor – så bestillerne ikke kunne skelne mellem "denne idé virker
+ikke" (teorisvigt) og "denne idé blev aldrig rigtig afprøvet" (implementeringssvigt). Medical Research
+Councils vejledning i procesevaluering af komplekse indsatser, offentliggjort i BMJ i 2015 og bredt citeret
+sammen med Magenta Book, formaliserede troskab, dosis og rækkevidde som de centrale ting, en
+procesevaluering skal måle. At bestille en effektevaluering uden en procesevaluering risikerer, at man
+opgiver et reelt sundt programdesign, fordi det blev leveret til halvdelen af den tiltænkte målgruppe
+med en brøkdel af den tiltænkte intensitet – en fejl, som en systemudvikler er godt placeret til at
+forhindre, fordi leverancens troskab netop er det, driftsdatasystemer kan registrere næsten i realtid.
 
-## Beregningen
+## Matematikken
 
 ```
 Procesevaluering spørger:
- - Blev det leveret til målbefolkningen, ved den planlagte
-   dosis/intensitet?
- - Matchede levering logikmodel-/forandringsteori-designet?
- - Hvilke barrierer eller fremmende faktorer påvirkede
-   levering?
- Metoder: troskabskontroller mod forhåndsspecificerede
-          tærskler, casestudier, interviews, administrative
-          leveringsdata.
+ - Blev det leveret til målgruppen, i den planlagte dosis/intensitet?
+ - Svarede leverancen til designet i logikmodellen/forandringsteorien?
+ - Hvilke barrierer eller fremmende faktorer påvirkede leverancen?
+ Metoder: tjek af troskab mod forudfastsatte tærskler, casestudier, interview,
+          administrative leverancedata.
 
 Effektevaluering spørger:
- - Hvad ændrede sig, og hvor meget af den ændring kan
-   tilskrives programmet?
- Metoder: RCT, DiD, PSM, RDD — se effektevalueringsmetoder —
-          mod en kontrafaktual.
+ - Hvad ændrede sig, og hvor meget af ændringen kan tilskrives programmet?
+ Metoder: RCT, DiD, PSM, RDD – se effektevalueringsmetoder – mod et kontrafaktisk scenarie.
 
-Kombineret diagnose:
- Ingen effekt + høj troskab  → teorisvigt: modellen selv
-                               producerede ikke resultatet
- Ingen effekt + lav troskab  → implementeringssvigt: modellen
-                               blev aldrig ordentligt testet
- Effekt fundet + høj troskab → gentag med tillid
- Effekt fundet + lav troskab → undersøg yderligere: effekten
-                               kan være skrøbelig eller
-                               stedspecifik
+Samlet diagnose:
+ Ingen effekt  + høj troskab  → teorisvigt: modellen selv skabte ikke resultatet
+ Ingen effekt  + lav troskab  → implementeringssvigt: modellen blev aldrig ordentligt afprøvet
+ Effekt fundet + høj troskab  → gentag med sikkerhed
+ Effekt fundet + lav troskab  → undersøg nærmere: effekten kan være skrøbelig eller stedspecifik
 ```
 
-## Gennemregnet eksempel
+## Regneeksempel
 
-**Lokal myndighed (forældreprogram)**: en effektevaluering ved brug af difference-in-differences finder en ændring på +2 procentpoint i en børnevelfærdsmåling — ikke statistisk signifikant. Procesevalueringen, kørt sideløbende, finder, at programmet kun nåede 210 af de 500 målrettede familier (42% rækkevidde), og af dem fuldførte kun 95 den forhåndsspecificerede troskabstærskel på 75%+ sessioner deltaget — 19% af det oprindeligt planlagte rækkevidde. Konklusion: det svage effektresultat er konsistent med et implementeringssvigt, ikke evidens for, at programmodellen ikke fungerer; det passende svar er at fikse henvisningsvejen, der forårsagede 58%-faldet, ikke at opgive programdesignet.
+**Kommune (forældreprogram)**: en effektevaluering med forskel-i-forskelle finder en ændring på +2
+procentpoint i et mål for børns trivsel – ikke statistisk signifikant. Procesevalueringen, der kørte
+sideløbende, viser, at programmet kun nåede 210 af de 500 familier i målgruppen (42 % rækkevidde), og at
+kun 95 af dem nåede den forudfastsatte tærskel for troskab på fremmøde til mindst 75 % af sessionerne –
+19 % af den oprindeligt planlagte rækkevidde. Konklusion: det svage effektresultat stemmer overens med et
+implementeringssvigt, ikke med evidens for, at programmodellen ikke virker; det rette svar er at rette
+op på den henvisningsvej, der forårsagede frafaldet på 58 %, ikke at opgive programdesignet.
 
-**Velgørenhedsorganisation (digital kompetenceprogram)**: en effektevaluering finder en stærk effekt (+18 procentpoint på en digital tillids-score), og en parallel procesevaluering bekræfter 92% troskab mod det planlagte kursus over alle 12 leveringssteder. Kombineret kan finansieren skalere programmet med tillid, fordi effekten viser sig at holde konsistent snarere end at være produktet af et usædvanligt godt sted.
+**Velgørende organisation (program for digitale færdigheder)**: en effektevaluering finder en stærk
+effekt (+18 procentpoint på en score for digital selvtillid), og en sideløbende procesevaluering
+bekræfter 92 % troskab mod det planlagte forløb på alle 12 leveringssteder. Samlet kan bevillingsgiveren
+skalere programmet med sikkerhed, fordi effekten er vist at holde konsekvent i stedet for at være
+resultatet af ét usædvanligt godt sted.
 
-## Forbindelse til softwareudvikling
+## Sammenhængen med softwareudvikling
 
-Procesevalueringsdata er netop, hvad leveringssystemer er godt placeret til at fange: fremmøde mod plan, sessionsdosering, og dropfald ved hvert stadie af en henvisningseller tilmeldingstragt — samme tragtanalytik ingeniører allerede bygger for produktfunktioner, anvendt på et socialt programs leveringspipeline i stedet. At fødre troskabs- og rækkeviddemålinger til programledere i næsten-realtid, snarere end at vente på en slut-af-bevilling-evaluering, lader en brudt henvisningsvej fikses midt-i-programmet i stedet for kun at blive opdaget, når finansieringsperioden er endt. Se [effektevalueringsmetoder](../effektevalueringsmetoder/) for de kausale design, procesevaluering er koblet med, [forandringsteori](../forandringsteori/) og [logikmodel](../logikmodel/) for designet, procesevaluering kontrollerer troskab mod, og [fordelsrealisering](../fordelsrealisering/) for sporing af levering igennem til de resultater, der blev lovet.
+Data til procesevaluering er præcis det, leverancesystemer er godt placeret til at registrere: fremmøde
+mod plan, sessionsdosis og frafald på hvert trin i en henvisnings- eller tilmeldingstragt – den samme
+tragtanalyse, som udviklere allerede bygger til produktfunktioner, blot anvendt på et socialt programs
+leverancepipeline. At give programledere mål for troskab og rækkevidde næsten i realtid i stedet for at
+vente på en evaluering ved tilskuddets afslutning gør, at en defekt henvisningsvej kan rettes midt i
+programmet i stedet for først at blive opdaget, når finansieringsperioden er slut. Se
+[effektevalueringsmetoder](../effektevalueringsmetoder/) for de årsagsdesign, procesevaluering parres
+med, [forandringsteori](../forandringsteori/) og [logikmodel](../logikmodel/) for det design,
+procesevalueringen tjekker troskab mod, og [gevinstrealisering](../gevinstrealisering/) for at følge
+leverancen helt frem til de resultater, der blev lovet.
 
 ## Faldgruber
 
-- **At bestille effektevaluering alene.** Et nul eller svagt resultat kan derefter ikke tolkes som teorisvigt eller implementeringssvigt, hvilket netop er den distinktion, der betyder noget for at beslutte, hvad der skal gøres næst.
-- **At behandle procesevaluering som en blød tilføjelse.** Den behøver samme stringens og forhåndsspecificerede troskabskriterier som effektdesignet, eller den kollapser til anekdote, når resultaterne kommer ind.
-- **At forveksle "til tiden og inden for budget" med "leveret som designet".** Procesevaluering kontrollerer troskab mod modellen — dosis, målgruppe, indhold — ikke projektstyrings-RAG-status.
-- **At ikke forhåndsregistrere troskabstærskler.** At beslutte efter faktum, hvad tæller som "tilstrækkelig dosis", gør enhver forklaring af et skuffende effektresultat til at se ud som efterfølgende undskyldninger.
+- **At bestille effektevaluering alene.** Et nulresultat eller et svagt resultat kan så ikke tolkes som
+  teorisvigt eller implementeringssvigt, hvilket netop er den skelnen, der betyder noget for, hvad man
+  skal gøre bagefter.
+- **At behandle procesevaluering som et blødt tilvalg.** Den kræver samme stringens og forudfastsatte
+  kriterier for troskab som effektdesignet, ellers falder den sammen til anekdoter, når resultaterne
+  kommer.
+- **At forveksle "til tiden og inden for budgettet" med "leveret som designet".** Procesevaluering tjekker
+  troskab mod modellen – dosis, målgruppe, indhold – ikke projektstyringens RAG-status.
+- **Ikke at forhåndsregistrere tærskler for troskab.** At beslutte bagefter, hvad der tæller som
+  "tilstrækkelig dosis", får enhver forklaring på et skuffende effektresultat til at ligne bortforklaringer.
 
 ## Kilder
 

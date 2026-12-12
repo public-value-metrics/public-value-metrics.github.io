@@ -1,87 +1,131 @@
 # Additionalitet og dødvægt
 
-Additionalitet spørger, om en intervention forårsagede et resultat, der ellers ikke ville have fundet sted. Dødvægt er dens spejl: den del af et resultat, der ville have forekommet alligevel, selv uden programmet, bevillingen, eller subsidiet. Næsten enhver effektpåstand fra et statsligt program eller en velgørenhedsorganisation overdriver sin effekt, før dødvægt trækkes fra, hvilket er, hvorfor britisk evalueringsvejledning behandler det som den første og vigtigste justering af ethvert overskriftstal.
+Additionalitet handler om, hvorvidt en indsats har skabt et resultat, som ellers ikke ville være
+indtruffet. Dødvægt er det spejlvendte begreb: den del af et resultat, som ville være opstået alligevel,
+også uden programmet, tilskuddet eller støtten. Næsten enhver effektpåstand fra et offentligt program
+eller en velgørende organisation overdriver virkningen, indtil dødvægten er trukket fra. Derfor
+behandler britisk evalueringsvejledning den som den første og vigtigste korrektion af ethvert
+overskriftstal.
 
-## Hvorfor det betyder noget
+## Hvorfor det er vigtigt
 
-»Vi støttede 500 virksomheder i at vokse« lyder som en bedrift, men hvis 300 af disse virksomheder ville have vokset alligevel — fordi den lokale økonomi var i opsving, fordi de havde andre finansieringskanaler, fordi de allerede var på en vækstbane, før programmet startede — er programmets sande additionelle bidrag 200, ikke 500. HM Treasurys Magenta Book og den mangeårige HM Treasury/BIS »Additionality Guide« (udviklet oprindeligt til regionale udviklings- og regenereringsprogrammer og bredt anvendt i britisk statsevaluering siden) formaliserer dødvægt som den indledende justering i den standard nettoeffektsekvens: brutto effekt minus dødvægt, minus forskydning, minus lækage, justeret for multiplikatoreffekter, er lig nettoadditionel effekt. At springe dette trin over er den enkelte mest almindelige måde, offentlige og sociale sektorers effektpåstande opblæses, forsætligt eller ikke — et bevillingsprogram, der kun måler brutto deltagerresultater, uden en sammenligningsgruppe, kan ikke skelne sin egen effekt fra, hvad der ville have sket alligevel.
+"Vi hjalp 500 virksomheder med at vokse" lyder som en bedrift. Men hvis 300 af virksomhederne ville
+være vokset alligevel – fordi den lokale økonomi var i bedring, fordi de havde andre finansieringskilder,
+eller fordi de allerede var i vækst, før programmet startede – er programmets reelle merbidrag 200, ikke
+500. Det britiske finansministeriums (HM Treasury) Magenta Book og den mangeårige "Additionality Guide"
+fra HM Treasury og BIS (oprindeligt udviklet til regionaludviklings- og byfornyelsesprogrammer og siden
+bredt brugt i britisk offentlig evaluering) gør dødvægt til den første korrektion i standardberegningen
+af nettoeffekt: bruttoeffekt minus dødvægt, minus fortrængning, minus lækage, korrigeret for
+multiplikatoreffekter, giver den additionelle nettoeffekt. At springe dette trin over er den mest
+udbredte måde, hvorpå effektpåstande i den offentlige og sociale sektor bliver pustet op, bevidst eller
+ej. Et tilskudsprogram, der kun måler deltagernes bruttoresultater uden en sammenligningsgruppe, kan ikke
+skelne sin egen effekt fra det, der ville være sket under alle omstændigheder.
 
-Dødvægt er ikke en fast procentdel; den afhænger helt af kontrafaktualen for den specifikke befolkning og intervention (se [kontrafaktisk analyse](../kontrafaktisk-analyse/)). Engelske regionaludviklingsevalueringer under de tidligere Regional Development Agencies fandt almindeligvis dødvægtsrater i intervallet 20–60 % afhængigt af typen af erhvervsstøtte, hvilket er hvorfor troværdige programevalueringer rapporterer et dødvægt-justeret interval snarere end et enkelt antaget tal, og hvorfor finansierer som National Lottery Community Fund og Big Society Capital kræver, at bevillingsmodtagere eksplicit adresserer dødvægt i resultatrapportering snarere end at rapportere brutto deltagerantal.
+Dødvægt er ikke en fast procentsats. Den afhænger helt af det kontrafaktiske scenarie for den konkrete
+målgruppe og indsats (se [kontrafaktisk analyse](../kontrafaktisk-analyse/)). Evalueringer af
+regionaludvikling under de tidligere engelske Regional Development Agencies fandt typisk dødvægt på
+20–60 % afhængigt af typen af erhvervsstøtte. Derfor angiver troværdige programevalueringer et interval
+korrigeret for dødvægt frem for ét antaget tal, og derfor kræver bevillingsgivere som National Lottery
+Community Fund og Big Society Capital, at modtagerne eksplicit forholder sig til dødvægt i deres
+resultatrapportering i stedet for at opgøre bruttoantallet af deltagere.
 
-## Beregningen
+## Matematikken
 
-Den standard nettoeffektjusteringssekvens, som fastsat i britisk evalueringsvejledning (Magenta Book; HM Treasury/BIS Additionality Guide; ESIF og strukturfondsevalueringsvejledning):
-
-```
-Brutto resultat
-  − Dødvægt       (hvad der ville have sket alligevel)
-  − Forskydning   (aktivitet/fordel flyttet fra et andet
-                   sted, ikke skabt — se forskydning-og-
-                   tilskrivning)
-  − Lækage        (fordel, der tilfalder uden for
-                   målgruppen/-området)
-  × Multiplikator  (yderligere indirekte/induceret
-                    økonomisk aktivitet, hvor positiv)
-  = Nettoadditionel effekt
-```
-
-Dødvægtsrate som en andel:
-
-```
-Dødvægtsrate = resultater, der ville have forekommet uden
-               interventionen / samlede brutto resultater
-               observeret
-
-Nettoadditionelle resultater = Brutto resultater × (1 −
-                               Dødvægtsrate)
-```
-
-## Gennemregnet eksempel
-
-**Erhvervsstøttebevillingsprogram**: en regional bevillingsordning rapporterer 500 støttede virksomheder, der øgede beskæftigelsen det følgende år, et gennemsnit på 3 job hver — en brutto påstand på 1.500 job.
-
-En matchet sammenligningsgruppe af lignende ikke-støttede virksomheder (se [kontrafaktisk analyse](../kontrafaktisk-analyse/)) viser, at 40 % af de støttede virksomheders beskæftigelsesvækst ville have sket alligevel, baseret på hvordan den matchede gruppe klarede sig over samme periode.
+Standardrækkefølgen for korrektion til nettoeffekt, som den er beskrevet i britisk evalueringsvejledning
+(Magenta Book; HM Treasury/BIS Additionality Guide; evalueringsvejledning for ESIF og strukturfondene):
 
 ```
-Dødvægtsrate = 40%
-Nettoadditionelle job = 1.500 × (1 − 0,40) = 900 job
+Bruttoresultat
+  − Dødvægt          (det, der ville være sket alligevel)
+  − Fortrængning     (aktivitet/gevinst flyttet fra et andet sted, ikke skabt – se
+                       fortrængning og tilskrivning)
+  − Lækage           (gevinst, der tilfalder nogen uden for målgruppen/-området)
+  × Multiplikator    (yderligere indirekte/afledt økonomisk aktivitet, hvor den er positiv)
+  = Additionel nettoeffekt
 ```
 
-Programmets ærligt rapporterbare bedrift er 900 job, ikke 1.500 — en 40 % reduktion rent fra dødvægtsjusteringen, før forskydning eller lækage overhovedet overvejes.
-
-**Velgørenhedsbeskæftigelsesprogram**: en velgørenhedsorganisation placerer 200 langtidsarbejdsløse i job til en kostpris på £600.000 (£3.000 pr. placering, brutto). Nationale arbejdsmarkedsdata viser, at uden nogen intervention finder omkring 15 % af en sammenlignelig langtidsarbejdsløs kohorte arbejde inden samme periode gennem naturlig jobmarkedsomsætning.
+Dødvægt som andel:
 
 ```
-Dødvægtsrate = 15%
-Nettoadditionelle placeringer = 200 × (1 − 0,15) = 170
-Sand kostpris pr. additionel placering = £600.000 / 170 ≈
-£3.529
+Dødvægtsandel = resultater, der ville være opstået uden indsatsen
+                / samlede observerede bruttoresultater
+
+Additionelle nettoresultater = Bruttoresultater × (1 − Dødvægtsandel)
 ```
 
-Bruttotallet for kostpris pr. placering (£3.000) underdriver den reelle kostpris for velgørenhedsorganisationens additionelle bidrag med omkring 15 %.
+## Regneeksempel
 
-## Forbindelse til softwareudvikling
+**Tilskudsprogram til erhvervsstøtte**: en regional tilskudsordning oplyser, at 500 støttede virksomheder
+øgede beskæftigelsen året efter med i gennemsnit 3 job hver – en bruttopåstand om 1.500 job.
 
-Additionalitet og dødvægt betyder direkte noget for alle, der bygger effektmålings- eller bevillingsstyringssoftware til den offentlige eller sociale sektor:
+En matchet sammenligningsgruppe af lignende virksomheder uden støtte (se
+[kontrafaktisk analyse](../kontrafaktisk-analyse/)) viser, at 40 % af de støttede virksomheders
+beskæftigelsesvækst ville være sket alligevel, ud fra hvordan den matchede gruppe klarede sig i samme
+periode.
 
-- Resultatrapporteringssystemer bør fange en sammenligningsgruppe eller baseline ved design, ikke blot deltagerresultater — at eftermontere en kontrafaktual efter et system er lanceret uden en er langt sværere end at bygge fangsten ind fra starten (se [kontrafaktisk analyse](../kontrafaktisk-analyse/)).
-- Dashboards, der kun rapporterer brutto deltagerantal, vil systematisk overdrive effekt til finansierer og tilsynsorganer; hvor dødvægtsestimater eksisterer (fra evalueringslitteratur eller en sammenligningsgruppe), bør softwaren eksponere nettoaf-dødvægt-tallet sammen med bruttoen, ikke i stedet for den.
-- Dette forbinder direkte til [social afkast på investering](../socialt-afkast-på-investering/), hvis SROI-forhold kun er troværdigt, når dødvægt (og forskydning) er trukket fra de påståede brutto resultater — en SROI-beregner, der udelader dette trin, vil producere opblæste forhold, der ikke overlever granskning.
+```
+Dødvægtsandel = 40 %
+Additionelle nettojob = 1.500 × (1 − 0,40) = 900 job
+```
+
+Det, programmet ærligt kan rapportere, er 900 job, ikke 1.500 – en reduktion på 40 % alene på grund af
+dødvægt, før fortrængning eller lækage overhovedet er medregnet.
+
+**Beskæftigelsesprogram i en velgørende organisation**: organisationen får 200 langtidsledige i job for
+£600.000 (£3.000 pr. placering, brutto). Nationale arbejdsmarkedsdata viser, at omkring 15 % af en
+sammenlignelig gruppe langtidsledige uden nogen indsats finder arbejde i samme periode gennem den
+naturlige omsætning på arbejdsmarkedet.
+
+```
+Dødvægtsandel = 15 %
+Additionelle nettoplaceringer = 200 × (1 − 0,15) = 170
+Reel omkostning pr. additionel placering = £600.000 / 170 ≈ £3.529
+```
+
+Bruttotallet for omkostning pr. placering (£3.000) undervurderer den reelle omkostning ved
+organisationens merbidrag med omkring 15 %.
+
+## Sammenhængen med softwareudvikling
+
+Additionalitet og dødvægt har direkte betydning for alle, der bygger software til effektmåling eller
+tilskudsforvaltning i den offentlige eller sociale sektor:
+
+- Systemer til resultatrapportering bør fra starten registrere en sammenlignings- eller baselinegruppe,
+  ikke kun deltagernes resultater. Det er langt sværere at eftermontere et kontrafaktisk scenarie, når
+  et system er sat i drift uden, end at bygge registreringen ind fra begyndelsen (se
+  [kontrafaktisk analyse](../kontrafaktisk-analyse/)).
+- Dashboards, der kun viser bruttoantal af deltagere, vil systematisk overdrive effekten over for
+  bevillingsgivere og tilsynsorganer. Hvor der findes skøn over dødvægt (fra evalueringslitteraturen
+  eller en sammenligningsgruppe), bør softwaren vise tallet fratrukket dødvægt ved siden af bruttotallet,
+  ikke i stedet for det.
+- Det hænger direkte sammen med [socialt afkast af investeringer](../socialt-afkast-af-investeringer/), hvor
+  SROI-forholdet først er troværdigt, når dødvægt (og fortrængning) er trukket fra de påståede
+  bruttoresultater. En SROI-beregner, der udelader dette trin, giver oppustede forholdstal, som ikke
+  holder til et kritisk eftersyn.
 
 ## Faldgruber
 
-- **At rapportere brutto resultater som om de alle var additionelle.** Dette er den enkelte mest almindelige effektmålingsfejl i bevillings- og programrapportering; spørg altid »ville dette være sket alligevel?« før offentliggørelse af et overskriftstal.
-- **At antage, at en enkelt dødvægtsprocent gælder alle steder.** Dødvægt varierer enormt efter sektor, befolkning, og lokale økonomiske forhold; brug en sammenligningsgruppe eller sektorspecifik evidens snarere end at genbruge et tal fra en urelateret evaluering.
-- **At forveksle dødvægt med forskydning.** Dødvægt handler om kontrafaktiske resultater for samme deltagere; forskydning handler om effekter på andre mennesker eller steder — se [forskydning og tilskrivning](../forskydning-og-tilskrivning/). At sammenblande de to fører til dobbelttælling eller underregistrering af justeringen.
-- **Selvrapporteret dødvægt fra deltagere.** At spørge modtagere »ville dette være sket uden vores hjælp?« producerer systematisk lave dødvægtsestimater (deltagere har tendens til at kreditere programmet); en uafhængig sammenligningsgruppe er langt mere pålidelig.
+- **At rapportere bruttoresultater, som om de alle var additionelle.** Det er den mest udbredte fejl i
+  effektmåling i tilskuds- og programrapportering. Spørg altid "ville det være sket alligevel?", før et
+  overskriftstal offentliggøres.
+- **At antage, at én dødvægtsprocent gælder overalt.** Dødvægt varierer meget mellem sektorer,
+  målgrupper og lokale økonomiske forhold. Brug en sammenligningsgruppe eller sektorspecifik evidens i
+  stedet for at genbruge et tal fra en evaluering af noget helt andet.
+- **At forveksle dødvægt med fortrængning.** Dødvægt handler om de kontrafaktiske resultater for de
+  samme deltagere; fortrængning handler om virkninger for andre mennesker eller steder – se
+  [fortrængning og tilskrivning](../fortrængning-og-tilskrivning/). Blandes de to sammen, bliver
+  korrektionen talt dobbelt eller for lidt.
+- **Dødvægt oplyst af deltagerne selv.** At spørge modtagerne "ville det være sket uden vores hjælp?"
+  giver systematisk for lave skøn over dødvægt (deltagerne tilskriver gerne programmet æren). En
+  uafhængig sammenligningsgruppe er langt mere pålidelig.
 
 ## Kilder
 
-- HM Treasury, »The Magenta Book: Central Government Guidance on Evaluation« (2020).
+- HM Treasury, "The Magenta Book: Central Government Guidance on Evaluation" (2020).
   <https://www.gov.uk/government/publications/the-magenta-book>
 - HM Treasury / Department for Business, Innovation and Skills, "Additionality Guide: A Standard
-  Approach to Assessing the Additional Impact of Interventions" (3rd edition), originally developed
-  with English Partnerships and the Housing Corporation.
-- European Commission, »Evalsed: The Resource for the Evaluation of Socio-Economic Development« —
-  guidance on deadweight, displacement, and leakage in structural-funds evaluation.
-- National Lottery Community Fund, »Guidance on Outcomes and Impact Reporting.« <https://www.tnlcommunityfund.org.uk/>
+  Approach to Assessing the Additional Impact of Interventions" (3. udgave), oprindeligt udviklet
+  sammen med English Partnerships og Housing Corporation.
+- Europa-Kommissionen, "Evalsed: The Resource for the Evaluation of Socio-Economic Development" –
+  vejledning om dødvægt, fortrængning og lækage i evaluering af strukturfondene.
+- National Lottery Community Fund, "Guidance on Outcomes and Impact Reporting." <https://www.tnlcommunityfund.org.uk/>

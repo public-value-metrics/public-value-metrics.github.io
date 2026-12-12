@@ -1,63 +1,110 @@
 # Offentlig værdi
 
-Offentlig værdi er den værdi, som en regering eller en organisation i den sociale sektor skaber for borgerne samlet set — ikke blot de outputs, den producerer, eller de penge, den bruger, men om samfundet er bedre stillet, fordi organisationen eksisterer og handlede, som den gjorde. Mark Moores »strategiske trekant« fra 1995 er standardtesten: et offentligt initiativ er kun berettiget, når det er *legitimt og støttet*, *substantielt værdifuldt*, og *operationelt leveringsdueligt*, alle tre på samme tid.
+Offentlig værdi er den værdi, som en offentlig eller social organisation skaber for borgerne samlet set –
+ikke kun de output, den frembringer, eller de penge, den bruger, men om samfundet er bedre stillet, fordi
+organisationen findes og handlede, som den gjorde. Mark Moores "strategiske trekant" fra 1995 er
+standardtesten: et offentligt initiativ er kun berettiget, når det er *legitimt og har opbakning*,
+*skaber reel værdi* og *kan leveres driftsmæssigt* – alle tre på én gang.
 
-## Hvorfor det betyder noget
+## Hvorfor det er vigtigt
 
-Værdi i den private sektor er relativt let at prissætte: indtægter minus kostpris, afgjort af kunder, der kan gå deres vej. Offentlig værdi har intet tilsvarende markedssignal. En fængselsmyndighed, en skattemyndighed, og et børnebeskyttelsesteam producerer alle ting, borgerne ikke blot kan afvise at købe, og »kunden« (skatteyderen, gerningsmanden, barnet) er ofte ikke den samme person som den politiske principal, der godkender budgettet. Moores *Creating Public Value: Strategic Management in Government* (Harvard University Press, 1995) leverer den manglende disciplin: en leder bør kunne angive (1) hvilken offentlig værdi deres initiativ skaber, (2) hvorfra deres legitimitet og finansiering til at forfølge det kommer — en minister, et råd, et mandat, en bevilling — og (3) om deres organisation faktisk kan levere det med de mennesker, teknologi, og processer, der er til hånde. Et program, der scorer godt på kun én eller to ben af trekanten, er endnu ikke berettiget, uanset hvor velmenende det er.
+Værdi i den private sektor er forholdsvis let at prissætte: indtægter minus omkostninger, afgjort af kunder,
+der kan gå deres vej. Offentlig værdi har intet tilsvarende markedssignal. Et fængselsvæsen, en
+skattemyndighed og et team for børnebeskyttelse frembringer alle noget, som borgerne ikke bare kan sige nej
+tak til at købe, og "kunden" (skatteyderen, den dømte, barnet) er ofte ikke den samme person som den
+politiske principal, der bevilger budgettet. Moores *Creating Public Value: Strategic Management in
+Government* (Harvard University Press, 1995) leverer den manglende disciplin: en leder bør kunne angive (1)
+hvilken offentlig værdi initiativet skaber, (2) hvor legitimiteten og finansieringen til at forfølge den
+kommer fra – en minister, et byråd, et mandat, et tilskud – og (3) om organisationen faktisk kan levere det
+med de mennesker, den teknologi og de processer, den har. Et program, der kun scorer godt på et eller to af
+trekantens ben, er endnu ikke berettiget, uanset hvor velment det er.
 
-Dette har praktisk betydning, fordi de fleste softwaresvigt i den offentlige sektor ikke er teknologisvigt. Et system kan være teknisk fremragende og operationelt leveringsdueligt og stadig mislykkes, fordi ingen i det legitimerende miljø — ministre, tilsynsudvalg, offentligheden — faktisk ønskede den ting, det optimerer for. Den digitale Universal Credit-tjeneste og NHS National Programme for IT citeres begge i britisk offentlig forvaltningslitteratur som tilfælde, hvor de operationelle og legitimitetsmæssige ben af trekanten var ude af trit med missionsbenet.
+Det har praktisk betydning, fordi de fleste softwarefejl i den offentlige sektor ikke er teknologiske fejl.
+Et system kan være teknisk fremragende og driftsmæssigt leverbart og alligevel fejle, fordi ingen i det
+legitimerende miljø – ministre, kontroludvalg, offentligheden – faktisk ønskede det, systemet optimerer
+for. Den digitale tjeneste for Universal Credit og NHS' National Programme for IT nævnes begge i britisk
+forvaltningslitteratur som tilfælde, hvor trekantens ben for drift og legitimitet var ude af trit med
+benet for formål.
 
-## Beregningen
+## Matematikken
 
-Offentlig værdi er en ramme, ikke en formel, men den strukturerer ellers vage investeringssager til tre testbare spørgsmål:
+Offentlig værdi er en ramme, ikke en formel, men den strukturerer ellers vage investeringssager i tre
+spørgsmål, der kan testes:
 
 ```
-Test af den strategiske trekant — fortsæt kun, hvis alle tre
-holder:
+Test efter den strategiske trekant – gå kun videre, hvis alle tre holder:
 
-1. Legitimitet og støtte: Hvem har godkendt dette, og
-   bakker det legitimerende miljø (lovgivende forsamling,
-   minister, råd, bestyrelse, offentlig mening) stadig op om
-   det, mens ressourcer forpligtes?
+1. Legitimitet og opbakning: Hvem har godkendt dette, og bakker det godkendende
+   miljø (parlament, minister, byråd, bestyrelse, den offentlige mening) stadig
+   op, efterhånden som ressourcerne bindes?
 
-2. Offentlig værdi: Hvilket specifikt, beskriveligt gode
-   producerer dette for borgere eller samfundet — sikkerhed,
-   sundhed, mulighed, tillid, retfærdighed — og for hvem?
+2. Offentlig værdi: Hvilket konkret, beskriveligt gode skaber dette for
+   borgerne eller samfundet – sikkerhed, sundhed, muligheder, tillid, retfærdighed –
+   og for hvem?
 
-3. Operationel kapacitet: Kan organisationen faktisk levere
-   det med nuværende personale, teknologi, partnere, og
-   juridisk bemyndigelse — eller en troværdig plan for at
-   opnå dem?
+3. Driftsmæssig kapacitet: Kan organisationen faktisk levere det med det
+   nuværende personale, den nuværende teknologi, partnere og juridiske
+   hjemmel – eller en troværdig plan for at skaffe dem?
 ```
 
-Et svagt initiativ fejler typisk mindst et ben: teknisk leveringsdueligt, men uden mandat (et datadelingspilotprojekt, ingen har godkendt); populært, men ikke leveringsdueligt (en lovet digital tjeneste uden teknisk kapacitet); eller godkendt og leveringsdueligt, men værditomt (et dashboard, ingen bruger).
+Et svagt initiativ fejler typisk på mindst ét ben: teknisk leverbart, men uden mandat (et pilotprojekt om
+datadeling, som ingen har godkendt); populært, men umuligt at levere (en lovet digital tjeneste uden
+udviklingskapacitet); eller godkendt og leverbart, men tomt for værdi (et dashboard, som ingen bruger).
 
-## Gennemregnet eksempel
+## Regneeksempel
 
-**Lokal myndighed**: et kommunalt digitalt team foreslår et AI-triageværktøj til boligtilskudsansøgninger.
+**Kommune**: et kommunalt digitalt team foreslår et AI-værktøj til visitering af ansøgninger om
+boligstøtte.
 
-- *Legitimitet*: kommunens kabinet har godkendt en digital-først-strategi, men de valgte medlemmer med ansvar for social sikkerhed har ikke specifikt godkendt automatiseret beslutningstagning — et hul, ikke et grønt lys.
-- *Offentlig værdi*: hurtigere behandling (påstået fordel: fra 10 dage til 2 dage) er kun reel værdi, hvis ansøgere ikke fejlagtigt afvises; værdipåstanden skal omfatte nøjagtighed, ikke kun hastighed.
-- *Operationel kapacitet*: kommunen har én dataforsker og ingen modelovervågningsproces, så den påståede 2-dages gennemløbstid er ikke leveringsdueligt lige nu ved den angivne fejlrate.
+- *Legitimitet*: kommunens økonomiudvalg har godkendt en strategi med digitalt som udgangspunkt, men de
+  folkevalgte med ansvar for social sikring har ikke specifikt godkendt automatiske afgørelser – et hul,
+  ikke grønt lys.
+- *Offentlig værdi*: hurtigere sagsbehandling (påstået gevinst: fra 10 dage til 2 dage) er kun reel værdi,
+  hvis ansøgerne ikke fejlagtigt får afslag; påstanden om værdi skal omfatte nøjagtighed, ikke kun
+  hastighed.
+- *Driftsmæssig kapacitet*: kommunen har én dataanalytiker og ingen proces for overvågning af modellen, så
+  den påståede behandlingstid på 2 dage kan ikke leveres i dag med den angivne fejlrate.
 
-To ud af tre ben fejler. Moores ramme siger: fortsæt ikke som afgrænset — sikr først eksplicit godkendelse til automatiserede beslutninger og byg overvågningskapacitet, eller den »offentlige værdi«, der påstås i businesscasen, er fiktiv.
+To af tre ben fejler. Moores ramme siger: gå ikke videre i det nuværende omfang – sikr først en udtrykkelig
+godkendelse af automatiske afgørelser, og opbyg kapacitet til overvågning, ellers er den "offentlige værdi",
+der påstås i business casen, fiktiv.
 
-**Central regering**: en skattemyndigheds digitale indberetningstjeneste har stærk legitimitet (lovfæstet mandat) og stærk operationel kapacitet (et eksisterende team leverer pålideligt), men svag offentlig værdi, hvis anvendelsen er lav, fordi de digitalt udelukkede — se [digital inklusion](../digital-inklusion/) — skubbes ind i en kanal, de ikke kan bruge. Trekanten afslører, hvad et rent leveringsdashboard ville skjule.
+**Staten**: en skattemyndigheds tjeneste til selvangivelse online har stærk legitimitet (lovbestemt mandat)
+og stærk driftsmæssig kapacitet (et eksisterende team leverer pålideligt), men svag offentlig værdi, hvis
+anvendelsen er lav, fordi de digitalt udelukkede – se [digital inklusion](../digital-inklusion/) – skubbes
+over i en kanal, de ikke kan bruge. Trekanten afslører det, et dashboard, der kun ser på leverancen, ville
+skjule.
 
-## Forbindelse til softwareudvikling
+## Sammenhængen med softwareudvikling
 
-Offentlig værdi er det overordnede koncept, hele dette repository befinder sig under: [value for money](../værdi-for-pengene/) giver økonomi-/effektivitets-/effektivitetstesten for, om ressourcer blev brugt godt; [alternativkostning i offentlige udgifter](../alternativkostning-i-offentlige-udgifter/) prissætter, hvad pengene ellers kunne have gjort; og [additionalitet og dødvægt](../additionalitet-og-dødvægt/), [forskydning og tilskrivning](../forskydning-og-tilskrivning/), og [kontrafaktisk analyse](../kontrafaktisk-analyse/) tester sammen, om den påståede værdi er reel snarere end antaget. For ingeniører er den strategiske trekant en nyttig præ-mortem for enhver produktbeslutning i den offentlige sektor:
+Offentlig værdi er paraplybegrebet for hele dette repository: [valuta for pengene](../valuta-for-pengene/)
+giver testen for sparsommelighed, produktivitet og effektivitet, om ressourcerne blev brugt godt;
+[alternativomkostninger ved offentlige udgifter](../alternativomkostninger-ved-offentlige-udgifter/) prissætter, hvad
+pengene ellers kunne have gjort; og [additionalitet og dødvægt](../additionalitet-og-dødvægt/),
+[fortrængning og tilskrivning](../fortrængning-og-tilskrivning/) og
+[kontrafaktisk analyse](../kontrafaktisk-analyse/) tester tilsammen, om den påståede værdi er reel og
+ikke blot antaget. For udviklere er den strategiske trekant en nyttig præ-mortem for enhver
+produktbeslutning i den offentlige sektor:
 
-- Før man afgrænser en funktion, spørg hvem der godkendte den, og om denne godkendelse stadig holder — en funktion bygget til en minister, der siden er flyttet videre, kan stiltiende have tabt sit legitimitetsben.
-- Behandl »kan vi bygge det« og »bør vi bygge det« som genuint separate spørgsmål; teknisk kapacitet besvarer kun det tredje ben af trekanten.
-- Produktkravsdokumenter for offentlige tjenester bør angive den offentlige værdipåstand eksplicit, ikke kun brugerhistorien, fordi brugerværdi og offentlig værdi ikke altid er den samme ting (se [resultater versus output](../resultater-versus-output/)).
+- Spørg, før en funktion afgrænses, hvem der godkendte den, og om godkendelsen stadig gælder – en funktion
+  bygget til en minister, der siden er flyttet videre, kan i stilhed have mistet sit legitimitetsben.
+- Behandl "kan vi bygge det" og "bør vi bygge det" som reelt separate spørgsmål; udviklingskapacitet
+  besvarer kun trekantens tredje ben.
+- Kravdokumenter for offentlige tjenester bør angive påstanden om offentlig værdi udtrykkeligt, ikke kun
+  brugerhistorien, fordi værdi for brugeren og offentlig værdi ikke altid er det samme (se
+  [resultater versus output](../resultater-versus-output/)).
 
 ## Faldgruber
 
-- **At behandle operationel kapacitet som tilstrækkelig berettigelse.** »Vi kan bygge det« besvarer kun ét ben af trekanten; teams med stærk leveringskapacitet leverer rutinemæssigt ting, ingen godkendte at ville have, og som ikke skaber noget beskriveligt offentligt gode.
-- **At forveksle legitimitet med lovlighed.** Et program kan være lovligt og stadig mangle den politiske og offentlige støtte, der er nødvendig for at bære det gennem en svær leveringsfase; juridisk dækning er ikke det samme som et mandat.
-- **At antage, at offentlig værdi er, hvad det bestillende departement siger, den er.** Moores model kræver, at værdipåstanden kan testes mod borgernes faktiske interesser, ikke blot hævdes af finansieren — ellers kollapser rammen til selvcertificering.
+- **At behandle driftsmæssig kapacitet som tilstrækkelig begrundelse.** "Vi kan bygge det" besvarer kun ét
+  af trekantens ben; teams med stærk leveranceevne leverer rutinemæssigt ting, som ingen har godkendt et
+  ønske om, og som ikke skaber noget beskriveligt offentligt gode.
+- **At forveksle legitimitet med lovlighed.** Et program kan være lovligt og alligevel mangle den politiske
+  og folkelige opbakning, der skal til for at holde det gennem en vanskelig leverancefase; juridisk dækning
+  er ikke det samme som et mandat.
+- **At antage, at offentlig værdi er det, det bestillende ministerium siger, den er.** Moores model kræver,
+  at påstanden om værdi kan testes op mod borgernes faktiske interesser og ikke blot påstås af
+  bevillingsgiveren – ellers falder rammen sammen til selvcertificering.
 
 ## Kilder
 
@@ -65,5 +112,5 @@ Offentlig værdi er det overordnede koncept, hele dette repository befinder sig 
   1995.
 - Moore MH. *Recognizing Public Value*. Harvard University Press, 2013.
 - Benington J, Moore MH (eds). *Public Value: Theory and Practice*. Palgrave Macmillan, 2011.
-- HM Treasury, »The Green Book: Central Government Guidance on Appraisal and Evaluation« (2022).
+- HM Treasury, "The Green Book: Central Government Guidance on Appraisal and Evaluation" (2022).
   <https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government>

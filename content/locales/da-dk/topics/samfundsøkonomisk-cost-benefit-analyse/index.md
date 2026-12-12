@@ -1,78 +1,121 @@
 # Samfundsøkonomisk cost-benefit-analyse (SCBA)
 
-Samfundsøkonomisk cost-benefit-analyse konverterer hver kostpris og fordel af en politik eller et program — marked og ikke-marked — til en fælles monetær enhed, diskonterer fremtidige flows til nutidsværdi, og nettofører dem til at producere et enkelt tal: gør dette forslag samfundet bedre stillet, og med hvor meget?
+Samfundsøkonomisk cost-benefit-analyse omregner hver omkostning og gevinst ved en politik eller et program –
+markedsomsatte og ikke-markedsomsatte – til en fælles pengeenhed, tilbagediskonterer fremtidige strømme til
+nutidsværdi og modregner dem for at nå frem til ét tal: gør dette forslag samfundet bedre stillet, og hvor
+meget?
 
-## Hvorfor det betyder noget
+## Hvorfor det er vigtigt
 
-SCBA er standardkvantitativmetoden i den økonomiske sag i [Green Book-vurdering](../green-book-vurdering/): HM Treasurys vejledning kræver, at forslag demonstrerer en positiv netto nutids samfundsværdi (NPSV), hvor fordele troværdigt kan pengegøres, ved brug af betalingsvillighed som det grundlæggende vurderingsprincip for ikke-marked goder (<https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government>, Kapitel 5). Disciplinen, det tvinger, er, at »samfundsøkonomisk« cost-benefit-analyse ikke er samme øvelse som en privat sektors investeringsvurdering: den skal inkludere kostpriser og fordele, der falder på tredjeparter, som ikke er part i transaktionen (eksternaliteter), den skal bruge [samfundsmæssig diskonteringsrate](../samfundsmæssig-diskonteringsrate/) snarere end en kommerciel kapitalkostpris, og den bør anvende [distributionsmæssig vægtning](../distributionsmæssig-vægtning/), hvor en krone betyder mere for en fattigere husstand end en rigere.
+SCBA er standardmetoden for kvantitativ analyse i den økonomiske del af
+[vurdering efter Green Book](../vurdering-efter-green-book/): HM Treasurys vejledning kræver, at forslag påviser en
+positiv samfundsmæssig nettonutidsværdi (NPSV), hvor gevinsterne troværdigt kan værdisættes i penge, med
+betalingsvilje som det grundlæggende værdisætningsprincip for ikke-markedsomsatte goder
+(<https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government>,
+kapitel 5). Den disciplin, metoden håndhæver, er, at "samfundsøkonomisk" cost-benefit-analyse ikke er den
+samme øvelse som en investeringsvurdering i den private sektor: den skal omfatte omkostninger og gevinster,
+der rammer tredjeparter, som ikke er part i transaktionen (eksternaliteter), den skal bruge den
+[samfundsmæssige diskonteringsrate](../samfundsmæssig-diskonteringsrate/) i stedet for en kommerciel kapitalomkostning,
+og den bør anvende [fordelingsvægtning](../fordelingsvægtning/), hvor et pund betyder mere for en
+fattigere husstand end for en rigere.
 
-Hvor SCBA bryder sammen er netop, hvor dens kritikere forventer: goder uden markedsanalog — ren luft, social kohæsion, værdien af et reddet liv — skal pengegøres ved brug af [stated preference](../stated-preference-vurdering/) eller [revealed preference](../revealed-preference-vurdering/)-metoder, eller en [skyggepris](../skyggepris/) skal konstrueres. Når pengegørelse er omstridt snarere end blot svær, anbefaler Green Book selv at falde tilbage på [kosteffektivitetsanalyse](../kosteffektivitetsanalyse-i-regeringen/) eller [multikriterie-beslutningsanalyse](../multikriterie-beslutningsanalyse/) snarere end at tvinge et tal, ingen tror på.
+Hvor SCBA bryder sammen, er netop der, hvor kritikerne forventer det: goder uden en markedsanalogi – ren
+luft, social sammenhængskraft, værdien af et reddet liv – skal værdisættes med metoder baseret på
+[udtrykte præferencer](../værdisætning-ud-fra-udtrykte-præferencer/) eller [afslørede præferencer](../værdisætning-ud-fra-afslørede-præferencer/),
+eller der skal konstrueres en [skyggepris](../skyggepriser/). Når værdisætningen er omstridt og ikke blot
+vanskelig, anbefaler Green Book selv at falde tilbage på
+[omkostningseffektivitetsanalyse](../omkostningseffektivitetsanalyse-i-den-offentlige-sektor/) eller
+[multikriterieanalyse](../multikriterieanalyse/) i stedet for at tvinge et tal igennem, som
+ingen tror på.
 
-## Beregningen
+## Matematikken
 
 ```
-NPSV = Σ [t=0 til T] (Fordel_t − Kostpris_t) / (1 + r)^t
+NPSV = Σ [t=0 til T] (Gevinst_t − Omkostning_t) / (1 + r)^t
 
 hvor:
-  Fordel_t = alle pengegjorte fordele i år t, inklusive
-             ikke-marked goder værdisat via stated/revealed
-             preference eller skyggepris
-  Kostpris_t = alle pengegjorte kostpriser i år t, inklusive
-               alternativkostning af ressourcer (se
-               ../opportunity-cost-in-public-spending/)
-  r = samfundsmæssig diskonteringsrate (HM Treasury sætter
-      3,5% faldende til lavere rater efter år 30, i henhold
-      til Green Book Annex A)
-  T = vurderingsperiode
+  Gevinst_t    = alle værdisatte gevinster i år t, herunder ikke-markedsomsatte
+                 goder værdisat via udtrykte/afslørede præferencer eller skyggepris
+  Omkostning_t = alle værdisatte omkostninger i år t, herunder ressourcernes
+                 alternativomkostning (se alternativomkostninger ved offentlige udgifter)
+  r            = samfundsmæssig diskonteringsrate (HM Treasury fastsætter 3,5 %, faldende
+                 til lavere rater efter år 30, jf. Green Book bilag A)
+  T            = vurderingsperiode
 
-Fordel-kostforhold (BCR) = Σ NV(Fordele) / Σ NV(Kostpriser)
+Forhold mellem gevinst og omkostning (BCR) = Σ NV(Gevinster) / Σ NV(Omkostninger)
 ```
 
-En BCR over 1 (eller NPSV over nul) indikerer netto samfundsværdi. Green Books value-for-money-kategorier (som brugt i transport- og infrastrukturvurdering) mærker BCR-intervaller: under 1,0 er dårlig value for money, 1,0–1,5 er lav, 1,5–2,0 er middel, 2,0–4,0 er høj, og over 4,0 er meget høj. Sensitivitetsanalyse — genkøring af NPSV under pessimistiske og optimistiske antagelser — er obligatorisk, ikke valgfri, fordi pengegjorte ikke-marked fordele bærer brede usikkerhedsbånd.
+En BCR over 1 (eller en NPSV over nul) viser samfundsmæssig nettoværdi. Green Books kategorier for valuta
+for pengene (som de bruges i vurderinger af transport og infrastruktur) navngiver BCR-intervaller: under
+1,0 er dårlig valuta for pengene, 1,0–1,5 er lav, 1,5–2,0 er middel, 2,0–4,0 er høj, og over 4,0 er meget
+høj. Følsomhedsanalyse – at beregne NPSV igen under pessimistiske og optimistiske antagelser – er
+obligatorisk, ikke valgfri, fordi værdisatte ikke-markedsomsatte gevinster har brede usikkerhedsbånd.
 
-## Gennemregnet eksempel
+## Regneeksempel
 
-**Lokal myndighed**: en kommune vurderer en investering på £3m i et nyt cykel- og gangnetværk over en 20-årig vurderingsperiode ved en 3,5 % diskonteringsrate.
+**Kommune**: en kommune vurderer en investering på £3 mio. i et nyt net af cykel- og gangstier over en
+vurderingsperiode på 20 år med en diskonteringsrate på 3,5 %.
 
 ```
-Kostpriser: £3m kapital i år 0, £50.000/år vedligeholdelse
-(år 1-20)
-NV(vedligeholdelse) ≈ £50.000 × 14,2 (20-årig annuitetsfaktor
-ved 3,5%) ≈ £710.000
-Samlet NV(kostpriser) ≈ £3,71m
+Omkostninger: £3 mio. i anlæg i år 0, £50.000/år til vedligeholdelse (år 1-20)
+NV(vedligeholdelse) ≈ £50.000 × 14,2 (annuitetsfaktor for 20 år ved 3,5 %) ≈ £710.000
+Samlet NV(omkostninger) ≈ £3,71 mio.
 
-Fordele (alle pengegjort via offentliggjorte DfT/WHO-
-værdisætningsredskaber):
-  Sundhedsfordel fra øget fysisk aktivitet: £180.000/år
-  Fraværsreduktion: £40.000/år
-  Trafikaflastning (færre bilture): £60.000/år
-  Samlet fordelsflow: £280.000/år
-NV(fordele) ≈ £280.000 × 14,2 ≈ £3,98m
+Gevinster (alle værdisat med offentliggjorte værdisætningsværktøjer fra DfT/WHO):
+  Sundhedsgevinst fra mere fysisk aktivitet: £180.000/år
+  Mindre sygefravær: £40.000/år
+  Mindre trængsel (færre bilture): £60.000/år
+  Samlet gevinststrøm: £280.000/år
+NV(gevinster) ≈ £280.000 × 14,2 ≈ £3,98 mio.
 
-NPSV = £3,98m − £3,71m = +£0,27m
-BCR = 3,98 / 3,71 = 1,07 → "lav" value for money
+NPSV = £3,98 mio. − £3,71 mio. = +£0,27 mio.
+BCR = 3,98 / 3,71 = 1,07 → "lav" valuta for pengene
 ```
 
-Ordningen rydder barren, men kun lige; en sensitivitetskørsel ved et 20 % lavere sundhedsfordelsestimat (afspejlende genuin usikkerhed i fysisk-aktivitetsvurdering) vender BCR under 1,0, hvilket netop er, hvorfor Green Book kræver, at sensitivitetstabellen offentliggøres sammen med overskriftstallet, ikke blot det centrale estimat.
+Projektet kommer over barren, men kun lige; en følsomhedskørsel med et 20 % lavere skøn over
+sundhedsgevinsten (som afspejler den reelle usikkerhed i værdisætningen af fysisk aktivitet) vender BCR til
+under 1,0, og netop derfor kræver Green Book, at følsomhedstabellen offentliggøres sammen med
+overskriftstallet, ikke kun det centrale skøn.
 
-**Velgørenhedsorganisation**: et program til forebyggelse af spædbarnsdødelighed, der koster £500.000/år, evalueres ved brug af værdien af et statistisk liv (VSL) — en skyggepris, ikke en observeret markedspris — på omkring £2,1m (HM Treasurys 2023-opdaterede tal, selv udledt fra stated-preference-studier). At afværge en spædbarnsdød pr. år mod en kostpris på £500.000 giver en BCR på 4,2, komfortabelt »meget høj« value for money — men hele resultatet hviler på VSL-tallet, hvilket er, hvorfor enhver SCBA, der bruger VSL, skal afsløre det som en antagelse, ikke en fakta.
+**Velgørende organisation**: et program til forebyggelse af spædbørnsdødelighed, der koster £500.000 om
+året, evalueres ved hjælp af værdien af et statistisk liv (VSL) – en skyggepris, ikke en observeret
+markedspris – på omkring £2,1 mio. (HM Treasurys tal opdateret i 2023, som selv er udledt af undersøgelser af
+udtrykte præferencer). At afværge ét spædbarnsdødsfald om året mod en omkostning på £500.000 giver en BCR
+på 4,2, et godt stykke inde i "meget høj" valuta for pengene – men hele resultatet hviler på VSL-tallet, og
+derfor skal enhver SCBA, der bruger VSL, oplyse det som en antagelse, ikke en kendsgerning.
 
-## Forbindelse til softwareudvikling
+## Sammenhængen med softwareudvikling
 
-SCBA er den naturlige ramme for platform- og infrastrukturinvesteringsbeslutninger i statslig software — at sammenligne en delt identitetsplatform mod departementale punktløsninger, for eksempel, kræver pengegørelse af fordele som reduceret dobbelt onboarding-omkostning, reduceret svindel, og hurtigere tid-til-tjeneste, der ikke har nogen markedspris i sig selv. Ingeniører, der bygger den underliggende tjeneste, bør forvente, at programledere spørger om input til denne analyse: enhedsomkostninger af transaktioner (se [kostpris pr. transaktion](../kostpris-pr-transaktion/)), forventede volumener, og degradations-/nedetidskostpriser. Disciplinen, der betyder mest at importere: diskontér fremtidige fordele, navngiv den kontrafaktiske baseline eksplicit (se [kontrafaktisk analyse](../kontrafaktisk-analyse/)), og præsentér aldrig et enkelt punktestimat uden dets sensitivitetsinterval.
+SCBA er den naturlige ramme for beslutninger om investering i platforme og infrastruktur i offentlig
+software – at sammenligne en fælles identitetsplatform med ministeriers egne punktløsninger kræver fx, at
+man værdisætter gevinster som lavere omkostninger til dobbelt onboarding, mindre svindel og hurtigere tid
+til tjeneste, som ikke har nogen markedspris i sig selv. Udviklere, der bygger den underliggende tjeneste,
+bør forvente, at programledere beder om input til analysen: enhedsomkostninger for transaktioner (se
+[omkostning pr. transaktion](../omkostning-pr-transaktion/)), forventede mængder og omkostninger ved forringet
+drift/nedetid. Den disciplin, det er vigtigst at tage med: tilbagediskontér fremtidige gevinster, navngiv
+den kontrafaktiske baseline udtrykkeligt (se [kontrafaktisk analyse](../kontrafaktisk-analyse/)), og
+præsentér aldrig et enkelt punktestimat uden dets følsomhedsinterval.
 
 ## Faldgruber
 
-- **Dobbelttælling af fordele.** At tælle både »sparet tid« og »produktivitet opnået fra den tid« som separate fordelslinjer overdriver sagen; sparet tid er fordelen, dens nedstrøms anvendelse er ikke en additionel en, med mindre uafhængigt dokumenteret.
-- **At udelade forskudte kostpriser.** En ordning, der flytter trængsel fra en vej til en anden, eller flytter svindel fra en kanal til en anden, har ikke skabt den nettofordel, dens overskrift-NPSV antyder — se [forskydning og tilskrivning](../forskydning-og-tilskrivning/).
-- **At bruge en privat diskonteringsrate.** At anvende en kommerciel kapitalkostpris (sig 8–10 %) i stedet for den samfundsmæssige diskonteringsrate underdriver systematisk langsigtede offentlige fordele som sundheds- og miljøgevinster — se [samfundsmæssig diskonteringsrate](../samfundsmæssig-diskonteringsrate/).
-- **At pengegøre det uomstridte og vifte af det omstridte.** Hvis to tredjedele af et forslags fordel er en selvsikkert pengegjort effektivitetsbesparelse og en tredjedel er en usikkert pengegjort velfærdsgevinst, blander overskrift-NPSV stiltiende et hårdt tal med et blødt; rapportér dem separat.
+- **At tælle gevinster dobbelt.** At regne både "sparet tid" og "produktivitet vundet af den tid" som
+  separate gevinstlinjer overdriver sagen; den sparede tid er gevinsten, og brugen af den længere nede i
+  kæden er ikke en ekstra gevinst, medmindre det er dokumenteret uafhængigt.
+- **At udelade fortrængte omkostninger.** Et projekt, der flytter trængsel fra én vej til en anden eller
+  svindel fra én kanal til en anden, har ikke skabt den nettogevinst, som overskriftens NPSV antyder – se
+  [fortrængning og tilskrivning](../fortrængning-og-tilskrivning/).
+- **At bruge en privat diskonteringsrate.** At anvende en kommerciel kapitalomkostning (fx 8–10 %) i stedet
+  for den samfundsmæssige diskonteringsrate undervurderer systematisk offentlige gevinster med lang
+  horisont som sundheds- og miljøgevinster – se [samfundsmæssig diskonteringsrate](../samfundsmæssig-diskonteringsrate/).
+- **At værdisætte det ubestridte og vifte det omstridte væk.** Hvis to tredjedele af et forslags gevinst er
+  en sikkert værdisat effektiviseringsgevinst og en tredjedel en usikkert værdisat trivselsgevinst,
+  blander overskriftens NPSV i stilhed et hårdt tal med et blødt; rapportér dem hver for sig.
 
 ## Kilder
 
-- HM Treasury. »The Green Book: appraisal and evaluation in central government.« 2022, Chapter 5.
+- HM Treasury. "The Green Book: appraisal and evaluation in central government." 2022, Chapter 5.
   <https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government>
-- HM Treasury. »Green Book supplementary guidance: value of a statistical life.« 2023.
+- HM Treasury. "Green Book supplementary guidance: value of a statistical life." 2023.
   <https://www.gov.uk/government/publications/green-book-supplementary-guidance-value-of-a-statistical-life>
-- Department for Transport. »TAG unit A1.1: cost-benefit analysis.« Transport Analysis Guidance.
+- Department for Transport. "TAG unit A1.1: cost-benefit analysis." Transport Analysis Guidance.
   <https://www.gov.uk/guidance/transport-analysis-guidance-tag>

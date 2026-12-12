@@ -1,14 +1,28 @@
 # Forandringsteori
 
-En forandringsteori er en eksplicit, baglæns-kortlagt kausal vej fra et langsigtet mål til de forudsætninger og aktiviteter, der skal eksistere for, det kan opnås, sammen med antagelserne, der forbinder hvert led. Den bygges ved at starte ved det resultat, du ønsker, og spørge »hvad skal være sandt umiddelbart før dette, for dette at ske?«, gentagne gange, indtil du nårer aktiviteter, du faktisk kan levere — hvilket er den modsatte retning af en [logikmodel](../logikmodel/), og hvorfor de to er komplementære snarere end udskiftelige.
+En forandringsteori er en eksplicit årsagskæde, kortlagt baglæns fra et langsigtet mål til de
+forudsætninger og aktiviteter, der skal være på plads, for at det kan nås, sammen med de antagelser, der
+forbinder hvert led. Den bygges ved at begynde med det resultat, man ønsker, og gentagne gange spørge "hvad
+skal være sandt umiddelbart før dette, for at det kan ske?", indtil man når aktiviteter, man faktisk kan
+levere – hvilket er den modsatte retning af en [logikmodel](../logikmodel/), og derfor supplerer de to
+hinanden i stedet for at kunne bytte plads.
 
-## Hvorfor det betyder noget
+## Hvorfor det er vigtigt
 
-Baglænskortlægningmetoden blev formaliseret af Center for Theory of Change og ActKnowledge, bygget på evaluator Carol Weiss's arbejde med at gøre programantagelser eksplicitte, så de kunne testes snarere end tages på tro. Britisk bevillingsevaluering har absorberet dette direkte: HM Treasurys Magenta Book behandler en forandringsteori som udgangspunktet for ethvert evalueringsdesign, og finansierer som National Lottery Community Fund kræver, at ansøgere artikulerer en, før de vil finansiere et forslag. Grunden til, det betyder noget for en softwareingeniør, er, at en forandringsteori er dokumentet, der bør bestemme, hvad dit system behøver at måle — hvis den kausale kæde siger »ydelsesoptag afhænger af, at ansøgere modtager en personaliseret beregning«, er det en testbar påstand, dit produkt kan instrumenteres til at dokumentere, eller afvise.
+Metoden med baglæns kortlægning blev formaliseret af Center for Theory of Change og ActKnowledge på
+grundlag af evaluatoren Carol Weiss' arbejde med at gøre programmers antagelser eksplicitte, så de kunne
+testes i stedet for at blive taget for givet. Britisk evaluering af tilskud har optaget dette direkte: HM
+Treasurys Magenta Book behandler en forandringsteori som udgangspunktet for ethvert evalueringsdesign, og
+bevillingsgivere som National Lottery Community Fund kræver, at ansøgere formulerer en, før de vil
+finansiere et forslag. Grunden til, at det betyder noget for en softwareudvikler, er, at en forandringsteori
+er det dokument, der bør afgøre, hvad systemet skal måle – hvis årsagskæden siger, at "anvendelsen af
+ydelser afhænger af, at ansøgerne får en personlig beregning", er det en påstand, der kan testes, og som
+produktet kan instrumenteres til at underbygge eller afvise.
 
-## Beregningen
+## Matematikken
 
-En forandringsteori er strukturel snarere end numerisk. Hvert led bør bære både en antagelse og en indikator, der kunne vise, antagelsen er falsk:
+En forandringsteori er strukturel snarere end numerisk. Hvert led bør bære både en antagelse og en
+indikator, der kan vise, at antagelsen er forkert:
 
 ```
 Langsigtet resultat (målet)
@@ -18,39 +32,63 @@ Mellemliggende resultat N
   ...
 Mellemliggende resultat 1
   ↑ forudsætning + antagelse + indikator
-Aktiviteter / interventioner
-  ↑ ressourcer forpligtet
+Aktiviteter / indsatser
+  ↑ afsatte ressourcer
 Input
 ```
 
-Denne struktur fødrer direkte ind i [effektevalueringsmetoder](../effektevalueringsmetoder/), som eksisterer for at teste, om antagelserne ved hvert led faktisk holder, og ind i [kontrafaktisk analyse](../kontrafaktisk-analyse/), som tester, om det langsigtede resultat ville have fundet sted alligevel.
+Strukturen indgår direkte i [effektevalueringsmetoder](../effektevalueringsmetoder/), som findes for at
+teste, om antagelserne i hvert led faktisk holder, og i [kontrafaktisk analyse](../kontrafaktisk-analyse/),
+som tester, om det langsigtede resultat ville være sket alligevel.
 
-## Gennemregnet eksempel
+## Regneeksempel
 
-**Lokal myndighed (hjemløshedsforebyggelse)**: langsigtet resultat er varige lejemål ved 12 måneder for husstande i risiko for udsættelse.
+**Kommune (forebyggelse af hjemløshed)**: det langsigtede resultat er varige lejemål efter 12 måneder for
+husstande i risiko for udsættelse.
 
-- Forudsætning: husstande har en realistisk, betalelig tilbagebetalingsplan for restancer.
-  Antagelse: sagsbehandler-forhandlede planer er mere holdbare end dommer-beordrede.
-  Indikator: % planer stadig aktive ved 6 måneder.
-- Forudsætning: husstande ansøger om de ydelser, de er berettiget til.
-  Antagelse: en digital ydelsesberegner øger korrekte ansøgninger versus papirformularer.
-  Indikator: ansøgningsnøjagtighedsrate, sammenlignet før/efter redskabslancering.
-- Aktiviteter: sagsbehandler-triage, digital ydelsesberegner, restanceforhandling.
+- Forudsætning: husstandene har en realistisk og overkommelig afdragsplan for restancer.
+  Antagelse: planer forhandlet af en sagsbehandler er mere holdbare end retskendte.
+  Indikator: % af planerne, der stadig er aktive efter 6 måneder.
+- Forudsætning: husstandene søger de ydelser, de har ret til.
+  Antagelse: en digital ydelsesberegner øger antallet af korrekte ansøgninger i forhold til papirblanketter.
+  Indikator: andelen af korrekte ansøgninger før og efter udrulningen af værktøjet.
+- Aktiviteter: visitation ved sagsbehandler, digital ydelsesberegner, forhandling om restancer.
 
-I en pilotkohorte på 120 husstande holdt ydelsesberegnerantagelsen for 102 husstande (85 %), der fortsatte med at ansøge korrekt, dokumenteret af en efterfølgende procesevaluering — hvilket giver programteamet evidens for det specifikke led snarere end en enkelt ende-til-ende-påstand om forhindret hjemløshed.
+I en pilotgruppe på 120 husstande holdt antagelsen om ydelsesberegneren for 102 husstande (85 %), som
+efterfølgende søgte korrekt, dokumenteret af en efterfølgende procesevaluering – hvilket giver
+programteamet evidens for netop det led i stedet for én samlet påstand fra ende til anden om forebygget
+hjemløshed.
 
-**Velgørenhedsorganisation (ungdomsmentorskab)**: langsigtet resultat er reduceret skoleudvisning. Baglænskortlagte forudsætninger: forbedret emotionel regulering ← pålidelig en-til-en-relation med en mentor ← konsistent ugentlig kontakt over to perioder. Teorien gør eksplicit, at manglende forudsætningen »konsistent ugentlig kontakt« (sig, på grund af mentoromsætning) forudsiger, at resultatet ikke vil følge, hvilket er en testbar, falsificerbar påstand snarere end en forhåbning.
+**Velgørende organisation (mentorordning for unge)**: det langsigtede resultat er færre bortvisninger fra
+skolen. Baglæns kortlagte forudsætninger: bedre følelsesregulering → en tillidsfuld én-til-én-relation til
+en mentor → stabil ugentlig kontakt over to semestre. Teorien gør det eksplicit, at hvis forudsætningen om
+"stabil ugentlig kontakt" ikke opfyldes (fx på grund af udskiftning blandt mentorerne), forudsiger den, at
+resultatet ikke vil følge – en påstand, der kan testes og falsificeres, ikke et håb.
 
-## Forbindelse til softwareudvikling
+## Sammenhængen med softwareudvikling
 
-En forandringsteori bør forme et produkts datamodel, før et enkelt dashboard bygges: identificér, hvilke led behøver en indikator, og instrumentér specifikt for dem, snarere end at standardisere til hvad er lettest at logge. Det disciplinerer også roadmap-samtaler — en funktion, der ikke kortlægger til noget led i kæden, er ikke åbenlyst værd at bygge. Se [logikmodel](../logikmodel/) for den fremadskuende ansvarlighedskæde bygget når teorien er aftalt, [socialt afkast på investering](../socialt-afkast-på-investering/) for en metode, der afhænger af en forandringsteori for at afgrænse, hvilke resultater at værdisætte, og [resultater versus output](../resultater-versus-output/) for distinktionen, de mellemliggende-resultat-led afhænger af.
+En forandringsteori bør forme et produkts datamodel, før der bygges et eneste dashboard: identificér, hvilke
+led der har brug for en indikator, og instrumentér netop for dem i stedet for at falde tilbage på det, der er
+lettest at logge. Den disciplinerer også samtaler om køreplanen – en funktion, der ikke svarer til noget led
+i kæden, er ikke oplagt værd at bygge. Se [logikmodel](../logikmodel/) for den fremadrettede ansvarskæde,
+der bygges, når teorien er aftalt, [socialt afkast af investeringer](../socialt-afkast-af-investeringer/) for en
+metode, der afhænger af en forandringsteori til at afgrænse, hvilke resultater der skal værdisættes, og
+[resultater versus output](../resultater-versus-output/) for den skelnen, som leddene med mellemliggende
+resultater bygger på.
 
 ## Faldgruber
 
-- **At forveksle det med en logikmodel.** En forandringsteori er kausal og forklarende (hvorfor vi tror, dette virker); en logikmodel er sekventiel og beskrivende (hvad sker i hvilken orden). At producere kun en efterlader enten »hvorfor«et eller ansvarlighedssporet manglende.
-- **At lade antagelser være implicitte.** Hele værdien af baglæns kortlægning er at bringe testbare antagelser til overfladen; en forandringsteori, der blot lister bokse og pile uden at nævne, hvad kunne gøre hvert led falsk, er dekoration.
-- **At bygge det en gang og lægge det på hylden.** En forandringsteori skrevet til en finansieringsansøgning og aldrig genbesøgt stopper med at være nyttig, det moment evidens begynder at modsige et led.
-- **At springe interessentinput over.** En forandringsteori bygget helt af ordregivere uden input fra frontlinjepersonale eller modtagere har tendens til at kode antagelser, ingen der leverer tjenesten faktisk tror på.
+- **At forveksle den med en logikmodel.** En forandringsteori er kausal og forklarende (hvorfor vi tror, det
+  virker); en logikmodel er sekventiel og beskrivende (hvad der sker i hvilken rækkefølge). Laver man kun den
+  ene, mangler enten "hvorfor" eller ansvarssporet.
+- **At lade antagelserne være underforståede.** Hele værdien ved baglæns kortlægning er at bringe
+  antagelser, der kan testes, frem i lyset; en forandringsteori, der blot opstiller kasser og pile uden at
+  navngive, hvad der kan gøre hvert led forkert, er pynt.
+- **At bygge den én gang og lægge den på hylden.** En forandringsteori skrevet til en ansøgning om midler og
+  aldrig taget op igen holder op med at være nyttig, i det øjeblik evidensen begynder at modsige et led.
+- **At springe interessenternes input over.** En forandringsteori bygget udelukkende af bestillere uden input
+  fra frontmedarbejdere eller modtagere har en tendens til at indeholde antagelser, som ingen af dem, der
+  leverer tjenesten, faktisk tror på.
 
 ## Kilder
 

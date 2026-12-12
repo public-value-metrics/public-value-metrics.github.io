@@ -1,67 +1,61 @@
 # AI-produktivitet i den offentlige sektor
 
-Målinger for, hvad AI-kodnings-assistance faktisk gør til ingeniør-output — forslags-accept-rater, kontrollerede-studie-hastighedsforøgelser, PR-gennemstrømning, og kode-retention — bærer en genuint kontradiktorisk evidens-base selv før offentlig-sektor-begrænsninger tilføjes: data-klassificering begrænser, hvilke dele af en legacy-ejendom et AI-redskab overhovedet må røre, indkøbs-cykler betyder, redskabet under evaluering er ofte en model-generation bag aktuel kapacitet, og sikkerheds-godkendelses-krav styrer, hvem må bruge det på hvad.
+Målinger af, hvad AI-kodeassistenter reelt gør ved udviklernes output – hvor stor en andel af forslagene der accepteres, hastighedsgevinster i kontrollerede studier, gennemløb af pull requests og hvor meget kode der overlever – hviler på et oprigtigt modstridende evidensgrundlag, allerede før de offentlige begrænsninger lægges oven i: dataklassifikation afgør, hvilke dele af en ældre systemportefølje et AI-værktøj overhovedet må røre, indkøbsforløb betyder, at det værktøj, der evalueres, ofte er en modelgeneration bagud i forhold til det nyeste, og krav til sikkerhedsgodkendelse styrer, hvem der må bruge det på hvad.
 
-## Hvorfor det betyder noget
+## Hvorfor det er vigtigt
 
-De to mest-citerede kontrollerede studier peger i modsatte retninger. Peng et al.'s 2023-GitHub-Copilot-RCT fandt udviklere fuldførte en greenfield-HTTP-server-opgave 55,8% hurtigere med Copilot (1t11m vs. 2t41m, n=95). METR's 2025-RCT fandt erfarne open-source-udviklere, der arbejdede på *deres egne mature repositorier*, var 19% langsommere med tidlig-2025-AI-redskaber, mens de troede, de var omkring 20% hurtigere. Begge studier er solide; kontradiktionen er fundet — greenfield-opgave-virkning overføres ikke til mature-kodebase-effektivitet, og meget af statslig ingeniørarbejde er mature-kodebase-arbejde på ejendomme, der er ældre og mere idiosynkratiske end den median-kommercielle repositorium. Central Digital and Data Offices Generative AI Framework for HMG (2024, <https://www.gov.uk/government/publications/generative-ai-framework-for-hmg>) fastsætter principper for ansvarlig adoption netop fordi denne evidens-base ikke simpelthen kan importeres fra leverandør-demonstrationer; departementer forventes at evaluere redskaber mod deres egne data-håndtering- og sikkerheds-krav før udrulning.
+De to mest citerede kontrollerede studier peger i hver sin retning. Peng m.fl.'s randomiserede forsøg med GitHub Copilot fra 2023 fandt, at udviklere løste en opgave med at bygge en HTTP-server fra bunden 55,8 % hurtigere med Copilot (1 t 11 min mod 2 t 41 min, n=95). METR's randomiserede forsøg fra 2025 fandt, at erfarne open source-udviklere, der arbejdede i *deres egne modne kodebaser*, var 19 % langsommere med AI-værktøjer fra begyndelsen af 2025 – samtidig med at de troede, de var omkring 20 % hurtigere. Begge studier er solide; modsigelsen er selve resultatet. Effekt på nye opgaver overføres ikke til effekt i modne kodebaser, og meget offentligt udviklingsarbejde foregår i modne kodebaser i systemporteføljer, der er ældre og mere særprægede end den typiske kommercielle kodebase. Central Digital and Data Office's Generative AI Framework for HMG (2024, <https://www.gov.uk/government/publications/generative-ai-framework-for-hmg>) opstiller principper for ansvarlig indførelse netop fordi dette evidensgrundlag ikke bare kan overtages fra leverandørernes demonstrationer; ministerierne forventes at vurdere værktøjerne op mod deres egne krav til datahåndtering og sikkerhed før udrulning.
 
-## Beregningen
-
-```
-Accept-rate      = accepterede forslag / viste forslag
-Retention-rate   = AI-kode overlevende til merge / accepteret
-                   AI-kode
-Hastighedsforøgelse = (t_kontrol − t_AI) / t_kontrol (fra
-                   kontrolleret sammenligning KUN)
-Gennemstrømnings-delta = Δ mergede PR'er/udvikler/uge
-
-Offentlig-sektor-dækningsfaktor:
-  berettiget-kodebase-andel = LOC på systemer, hvor klassi-
-    ficeringen (OFFICIAL, OFFICIAL-SENSITIVE, SECRET) tillader
-    redskabet overhovedet
-
-Værdimodel = udviklere × berettiget-dækning × tid sparet ×
-             belastet rate × udnyttelse
-             — hver term behøver lokal måling, og dæknings-
-             faktoren har intet privat-sektor-ækvivalent
-```
-
-## Gennemregnet eksempel
-
-Et statsligt departement piloterer en AI-kodnings-assistent over 300 udviklere, men kun systemer klassificeret OFFICIAL er berettiget for redskabs-brug — 70% af ejendommen efter hovedtælling-allokering, med de resterende 30% (højere-klassificerings-systemer) udelukket helt.
+## Matematikken
 
 ```
-Berettigede udviklere = 300 × 0,70 = 210
+Acceptrate          = accepterede forslag / viste forslag
+Fastholdelsesrate   = AI-kode, der overlever til merge / accepteret AI-kode
+Hastighedsgevinst   = (t_kontrol − t_AI) / t_kontrol  (KUN fra kontrolleret sammenligning)
+Ændring i gennemløb = Δ mergede PR'er/udvikler/uge
 
-Pilot-resultat: selvrapporteret tid sparet 40 min/dag;
-              målt opgave-niveau-besparelse 12 min/dag (0,2t)
-              — METR-perceptions-gabet, reproduceret i det
-              vilde
+Dækningsfaktor i den offentlige sektor:
+  andel af kodebasen, der er omfattet = kodelinjer i systemer, hvor klassifikationen
+    (OFFICIAL, OFFICIAL-SENSITIVE, SECRET) overhovedet tillader værktøjet
 
-Værdi-sæt det MÅLTE tal:
-  210 × 0,2t × 220 dage × £55/time belastet × 0,6 udnyttelse
+Værdimodel = udviklere × omfattet dækning × sparet tid × belastet sats × udnyttelse
+             – hvert led kræver lokal måling, og dækningsfaktoren
+             har ingen pendant i den private sektor
+```
+
+## Regneeksempel
+
+Et ministerium afprøver en AI-kodeassistent på tværs af 300 udviklere, men kun systemer klassificeret som OFFICIAL må bruge værktøjet – 70 % af porteføljen målt på bemanding, mens de resterende 30 % (systemer med højere klassifikation) er helt udelukket.
+
+```
+Omfattede udviklere = 300 × 0,70 = 210
+
+Pilotresultat: selvrapporteret sparet tid 40 min/dag;
+               målt besparelse på opgaveniveau 12 min/dag (0,2 t)
+               – METR's opfattelseskløft, genskabt i praksis
+
+Værdisæt det MÅLTE tal:
+  210 × 0,2 t × 220 dage × £55/t belastet × 0,6 udnyttelse
   = 210 × 44 timer × £55 × 0,6
-  = 9.240 timer × £55 × 0,6 ≈ £304.920/år kapacitet
+  = 9.240 timer × £55 × 0,6 ≈ £304.920/år i kapacitet
 
-Kostpris: 210 licenserede sæder × £22/måned × 12 ≈
-£55.440/år
+Omkostning: 210 licenser × £22/måned × 12 ≈ £55.440/år
 
-Netto kapacitets-ratio ≈ 304.920 / 55.440 ≈ 5,5:1
+Nettokapacitetsforhold ≈ 304.920 / 55.440 ≈ 5,5:1
 ```
 
-Finansierbart ved groft en-tredjedel af det selvrapporterede fordel, og kun efter klassificerings-loftet er anvendt — at licensere alle 300 udviklere på styrken af det selvrapporterede tal ville have overvurderet både den berettigede befolkning og den sande besparelse.
+Det kan finansieres ved omkring en tredjedel af den selvrapporterede gevinst, og først når loftet fra klassifikationen er lagt på. Havde man købt licenser til alle 300 udviklere på grundlag af det selvrapporterede tal, ville både den omfattede gruppe og den reelle besparelse være overdrevet.
 
-## Forbindelse til softwareudvikling
+## Sammenhængen med softwareudvikling
 
-Disciplinerne, der overføres direkte: kør **pragmatiske forsøg** på departementets egen kodebase og rigtige tickets, ikke leverandør-demonstrations-opgaver, fordi METR-resultatet specifikt er et mature-kodebase-fund; behandl **accept-rate som en proxy, ikke et resultat** — høj accept med lav retention er software-ækvivalenten til overdiagnose; kobl hver gennemstrømnings-påstand med en **stabilitets-kontrol**, da DORAs 2025-rapport fandt, AI-adoption hæver gennemstrømning men degraderer ændrings-stabilitet, hvilket er netop den netto-fordel-analyse [DORA-målinger for offentlig værdi](../dora-målinger-for-offentlig-værdi/) er bygget til at køre; og vær ærlig om, at AI-redskaber kan udvide, ikke smalne, gabet på [teknisk-gæld](../teknisk-gæld-som-offentlig-værdi-erosion/)-tunge legacy-ejendomme, fordi træningsdata underrepræsenterer COBOL, 4GL, og skræddersyet mainframe-kode almindelig i regeringen, så forslags-kvalitet på netop de systemer, der mest behøver hjælp, er ofte den svageste. Dette sidder sammen med det bredere [AI i regeringsværdi](../ai-i-regeringsværdi/)-spørgsmål og bør styres af samme [statslig cybersikkerhedsværdi](../statslig-cybersikkerhedsværdi/)-begrænsninger, der begrænser, hvor noget tredjepart-redskab overhovedet må se kode eller data.
+De discipliner, der kan overføres direkte: kør **pragmatiske forsøg** på ministeriets egen kodebase og rigtige opgaver, ikke på leverandørens demonstrationsopgaver, fordi METR-resultatet netop handler om modne kodebaser; behandl **acceptraten som en indikator, ikke et resultat** – høj accept med lav fastholdelse er softwareverdenens udgave af overdiagnosticering; par enhver påstand om gennemløb med et **stabilitetstjek**, da DORA's rapport fra 2025 fandt, at AI øger gennemløbet men forringer stabiliteten af ændringer, hvilket er præcis den nettogevinstanalyse, som [DORA-målinger for offentlig værdi](../dora-målinger-for-offentlig-værdi/) er bygget til at foretage; og vær ærlig om, at AI-værktøjer kan øge, ikke mindske, afstanden i ældre systemporteføljer med meget [teknisk gæld](../teknisk-gæld-som-udhuling-af-offentlig-værdi/), fordi træningsdata underrepræsenterer den COBOL, de 4GL-sprog og den skræddersyede mainframekode, der er udbredt i den offentlige sektor. Kvaliteten af forslagene er derfor ofte lavest netop i de systemer, der har mest brug for hjælp. Det hører sammen med det bredere spørgsmål om [værdien af AI i den offentlige sektor](../værdien-af-ai-i-den-offentlige-sektor/) og bør styres af de samme begrænsninger fra [værdien af cybersikkerhed i den offentlige sektor](../værdien-af-cybersikkerhed-i-den-offentlige-sektor/), som afgør, hvor et tredjepartsværktøj overhovedet må se kode eller data.
 
 ## Faldgruber
 
-- **Leverandør-studie-transplantering.** At anvende greenfield-RCT-hastighedsforøgelser på legacy-integrations-arbejde er netop fejlen, METR-studiet eksponerede.
-- **Selvrapport som måling.** Et 20-procentpoint-perceptions-versus-målt-gab er den største kendte bias i denne litteratur, og det inflaterer business-cases, der stoler på udvikler-undersøgelser alene.
-- **At ignorere klassificerings-loftet.** Licenserings- og værdi-modeller bygget på total hovedtælling snarere end den berettigede, klassificerings-godkendte delmængde, overvurderer systematisk både kostpris-effektivitet og opnåelig dækning.
-- **Indkøbs-cyklus-lag.** Framework-baseret redskabs-indkøb kan betyde, en pilot evaluerer en model-generation, der er 12-18 måneder bag, hvad er offentligt tilgængeligt ved tidspunktet for fuld udrulning, hvilket gør den originale business-cases hastighedsforøgelse-antagelse forfalden før go-live.
+- **At overføre leverandørstudier**: at bruge hastighedsgevinster fra randomiserede forsøg på nye opgaver på integrationsarbejde i ældre systemer er netop den fejl, METR-studiet afslørede.
+- **Selvrapportering som måling**: en kløft på 20 procentpoint mellem opfattet og målt effekt er den største kendte bias i denne litteratur, og den puster business cases op, der alene bygger på spørgeskemaer til udviklerne.
+- **At overse loftet fra klassifikationen**: licens- og værdimodeller bygget på den samlede bemanding i stedet for den omfattede, klassifikationsgodkendte delmængde overdriver systematisk både omkostningseffektiviteten og den opnåelige dækning.
+- **Forsinkelse fra indkøbsforløbet**: indkøb via rammeaftaler kan betyde, at et pilotprojekt evaluerer en modelgeneration, der er 12–18 måneder bagud i forhold til det offentligt tilgængelige, når den fulde udrulning sker, så den oprindelige business cases antagelse om hastighedsgevinst er forældet før idriftsættelsen.
 
 ## Kilder
 

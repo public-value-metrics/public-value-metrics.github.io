@@ -1,64 +1,100 @@
 # Blandet værdi
 
-Blandet værdi er Jed Emersons proposition, at al organisatorisk og investerings-aktivitet samtidigt skaber værdi langs tre linjer — økonomisk, social, og miljømæssig — og at disse ikke er tre separate afkast at handle mod hinanden, men en enkelt, uskilbar værdi-proposition. Der er ikke noget sådant, i Emersons rammesætning, som et rent finansielt afkast eller et rent socialt — hvert pund brugt, investeret, eller givet producerer en blanding af alle tre.
+Blandet værdi (blended value) er Jed Emersons tese om, at al organisatorisk aktivitet og al investering
+samtidig skaber værdi langs tre linjer – økonomisk, social og miljømæssig – og at det ikke er tre
+separate afkast, der skal afvejes mod hinanden, men ét samlet, udeleligt værditilbud. I Emersons
+forståelse findes der ikke et rent finansielt afkast eller et rent socialt afkast; hvert pund, der
+bruges, investeres eller gives i tilskud, giver en blanding af alle tre.
 
-## Hvorfor det betyder noget
+## Hvorfor det er vigtigt
 
-Emerson satte ideen op i »The Blended Value Proposition: Integrating Social and Financial Returns« (California Management Review, 2003), skrevet direkte mod det tyvende-århundredes konvention af at sortere kapital i to siloer — filantropi, der blev forventet at producere socialt afkast og helt tilgive finansielt afkast, og investering, der blev forventet at producere finansielt afkast og behandle sociale eller miljømæssige effekter som en eksternalitet. Emersons argument var, at denne sortering altid var en fiktion: en bevilling, der finansierer en dårligt kørt organisation, destruerer værdi langs alle tre linjer, og en profitabel forretning, der forurener en flod, destruerer værdi langs alle tre linjer også, uanset hvordan dens aktionærers afkast ser ud på papir.
+Emerson fremlagde idéen i "The Blended Value Proposition: Integrating Social and Financial Returns"
+(California Management Review, 2003), skrevet direkte imod det 20. århundredes konvention om at
+sortere kapital i to siloer: filantropi, som forventedes at give socialt afkast og helt se bort fra
+finansielt afkast, og investering, som forventedes at give finansielt afkast og behandle sociale eller
+miljømæssige virkninger som en eksternalitet. Emersons argument var, at denne sortering altid havde
+været en fiktion: et tilskud til en dårligt drevet organisation ødelægger værdi langs alle tre linjer,
+og en rentabel virksomhed, der forurener en å, ødelægger også værdi langs alle tre linjer, uanset
+hvordan aktionærernes afkast ser ud på papiret.
 
-Ideen kører parallelt med John Elkingtons »tredobbelte bundlinje« (mennesker, planet, profit), opfundet i 1994 og udviklet i hans 1997-bog »Cannibals with Forks,« som skubbede selskaber til at rapportere mod social og miljømæssig præstation sammen med finansiel præstation. Blandet værdi skubbede samme logik yderligere ind i selve kapitalallokering, og det er den intellektuelle forfader til impact-investerings-feltet: Global Impact Investing Network (GIIN), grundlagt i 2009, eksisterer specifikt for at bygge infrastrukturen — inklusive IRIS+-målingskataloget, se [tilskudsresultatrapportering](../tilskudsresultatrapportering/) — der lader en investor faktisk måle blandingen snarere end hævde den.
+Idéen løber parallelt med John Elkingtons "tredobbelte bundlinje" (people, planet, profit), som han
+introducerede i 1994 og udfoldede i bogen "Cannibals with Forks" fra 1997, der pressede virksomheder til
+at rapportere om sociale og miljømæssige resultater ved siden af de finansielle. Blandet værdi førte
+samme logik videre ind i selve kapitalallokeringen, og den er den intellektuelle forfader til feltet
+impact investing: Global Impact Investing Network (GIIN), grundlagt i 2009, findes netop for at bygge
+den infrastruktur – herunder metrikkataloget IRIS+, se
+[resultatrapportering for tilskud](../resultatrapportering-for-tilskud/) – der gør det muligt for en investor
+faktisk at måle blandingen i stedet for blot at påstå den.
 
-## Beregningen
+## Matematikken
 
-Blandet værdi er en ramme, ikke en formel, og Emerson advarede eksplicit mod at reducere det til simpel addition af tre scores. Strukturen den foreslår:
+Blandet værdi er en ramme, ikke en formel, og Emerson advarede udtrykkeligt mod at reducere den til en
+simpel sum af tre scorer. Den struktur, den foreslår:
 
 ```
-Hver enhed af kapital deployeret (bevilling, investering,
-kontrakt, køb) producerer:
-  - en økonomisk effekt      (finansielt afkast, kostpris
-                              sparet, indtægt genereret)
-  - en social effekt         (velvære, kapacitet, lighed-
-                              sændring for mennesker)
-  - en miljømæssig effekt    (naturkapital beskyttet,
-                              degraderet, eller genoprettet)
+Enhver enhed kapital, der sættes i spil (tilskud, investering, kontrakt, indkøb), giver:
+  - en økonomisk virkning   (finansielt afkast, sparede omkostninger, skabt indtægt)
+  - en social virkning      (ændring i trivsel, evner eller lighed for mennesker)
+  - en miljømæssig virkning (naturkapital beskyttet, forringet eller genoprettet)
 
-Disse er ikke separat optimerede og derefter summerede. En
-beslutning, der maksimerer den økonomiske linje mens den
-destruerer den sociale linje, er ikke "blandet værdi plus
-en kostpris" — det er en netto-værdi-destruerende beslutning,
-fuldstop.
+De optimeres ikke hver for sig for så at blive lagt sammen. En beslutning, der maksimerer
+den økonomiske linje og samtidig ødelægger den sociale, er ikke "blandet værdi plus
+en omkostning" – den er en beslutning, der netto ødelægger værdi. Punktum.
 ```
 
-I praksis approksimerer organisationer blandingen med en scorecard: navngivne indikatorer mod hver linje, rapporteret sammen, ikke nettet ned til et tal. Dette er samme instinkt bag [socialt afkast på investering](../socialt-afkast-på-investering/) (som faktisk forsøger pengegjort netting) og [naturkapitalregnskab](../naturkapital-regnskab/) (som gør det samme for den miljømæssige linje) — begge er partielle, enkelt-linje-svar på spørgsmålet, blandet værdi stiller fuldt ud.
+I praksis tilnærmer organisationer sig blandingen med et scorecard: navngivne indikatorer for hver linje,
+rapporteret samlet, ikke modregnet til ét tal. Det er samme instinkt, der ligger bag
+[socialt afkast af investeringer](../socialt-afkast-af-investeringer/) (som forsøger en monetariseret
+modregning) og [naturkapitalregnskab](../naturkapitalregnskab/) (som gør det samme for den
+miljømæssige linje) – begge er delvise svar på én linje på det spørgsmål, blandet værdi stiller i sin
+helhed.
 
-## Gennemregnet eksempel
+## Regneeksempel
 
-En impact-investor vælger mellem to £500.000-lån:
+En impact-investor skal vælge mellem to lån på hver £500.000:
 
-- **Lån A**: til en social virksomhed, der kører en jobtrænings-café for ex-indsatte, ved 2 % rente (under 6 %-markedsraten for ækvivalent-risiko-udlån), forventet at placere 40 mennesker/år i varigt arbejde.
-- **Lån B**: et markedsrate-lån ved 6 % til en konventionel detailforretning uden angivet socialt eller miljømæssigt mål.
+- **Lån A**: til en socialøkonomisk virksomhed, der driver en café med jobtræning for tidligere
+  indsatte, til 2 % i rente (under markedsrenten på 6 % for udlån med tilsvarende risiko), og som
+  forventes at få 40 personer om året i varig beskæftigelse.
+- **Lån B**: et lån til markedsrente på 6 % til en almindelig detailvirksomhed uden noget erklæret
+  socialt eller miljømæssigt formål.
 
-En rent finansiel linse foretrækker B (6 % > 2 %). En blandet-værdi-linse spørger investoren om at angive alle tre linjer for begge:
+En rent finansiel betragtning foretrækker B (6 % > 2 %). En betragtning ud fra blandet værdi beder
+investoren om at angive alle tre linjer for begge:
 
-| | Økonomisk (årlig) | Social (årlig) | Miljømæssig |
+| | Økonomisk (årligt) | Socialt (årligt) | Miljømæssigt |
 |---|---|---|---|
-| Lån A | £10.000 rente | 40 mennesker placeret i arbejde; hver plads-år bærer en plausibel undgået-recidiv-besparelse til staten, trukket fra Justitsministeriets recidiv-kostprisanalyser | Neutral |
-| Lån B | £30.000 rente | Ingen angivet | Neutral |
+| Lån A | £10.000 i renter | 40 personer i arbejde; hvert placeringsår giver en sandsynlig besparelse for staten på undgået ny kriminalitet, hentet fra justitsministeriets (Ministry of Justice) analyser af omkostninger ved tilbagefald | Neutralt |
+| Lån B | £30.000 i renter | Intet angivet | Neutralt |
 
-Lån A's blandede afkast dominerer klart, når den sociale linje er prissat, selv om dens finansielle linje alene taber til Lån B med £20.000 om året. Blandet værdi fortæller ikke investoren at ignorere £20.000-gabet — det fortæller dem ikke at foregive, det er det enkelte tal, der eksisterer.
+Lån A's blandede afkast er klart bedst, når den sociale linje er prissat, selv om dets finansielle
+linje alene taber til lån B med £20.000 om året. Blandet værdi siger ikke, at investoren skal se bort
+fra forskellen på £20.000 – den siger, at man ikke skal lade, som om det er det eneste tal, der findes.
 
-## Forbindelse til softwareudvikling
+## Sammenhængen med softwareudvikling
 
-Rapporteringseller portefølje-styrings-software for fonde, impact-fonde, eller lokal-myndigheds-bestillingsteams er ofte bygget med en finansiel hovedbog som den primære datamodel og sociale eller miljømæssige felter boltet på som fritekst-noter. Blandet værdi antyder det modsatte design: tre førsteklasse, lige-struktureret værdistrømme knyttet til hver transaktion eller bevillingspost, hver med sin egen enhed, kilde, og tillidsniveau, vist sammen snarere end nettet ned til et enkelt misledende-præcist score. Se [socialt afkast på investering](../socialt-afkast-på-investering/) og [offentlig værdi scorecard](../offentlig-værdi-scorecard/) for to strukturerede måder at bygge det display uden at kollapse blandingen.
+Software til rapportering eller porteføljestyring for fonde, impact-fonde eller kommunale
+indkøbsteams bygges ofte med et finansielt regnskab som den primære datamodel, mens sociale eller
+miljømæssige felter er boltet på som fritekstnoter. Blandet værdi peger på det modsatte design: tre
+førsteklasses, lige strukturerede værdistrømme knyttet til hver transaktion eller tilskudspost, hver
+med sin egen enhed, kilde og sikkerhedsgrad, vist sammen i stedet for modregnet til én vildledende
+præcis score. Se [socialt afkast af investeringer](../socialt-afkast-af-investeringer/) og
+[scorecard for offentlig værdi](../scorecard-for-offentlig-værdi/) for to strukturerede måder at bygge den
+visning på uden at lade blandingen falde sammen.
 
 ## Faldgruber
 
-- **At summere de tre linjer til et tal.** Emersons egen skrivning advarer mod dette; et enkelt blandet tal skjuler, hvilken linje faktisk gør arbejdet, og inviterer cherry-picking.
-- **»Blend-washing«.** At hævde en stærk social eller miljømæssig linje uden en navngivet indikator eller målingsmetode, for at retfærdiggøre et under-marked-finansielt afkast, der ellers ville se ud som underpræstation.
-- **At ignorere negative blandinger.** Et finansielt succesfuldt program kan have en negativ social eller miljømæssig linje; blandet værdi kræver rapportering af dårlige nyheder på enhver linje, ikke kun gode nyheder på en.
+- **At lægge de tre linjer sammen til ét tal.** Emerson advarer selv imod det; ét blandet tal skjuler,
+  hvilken linje der faktisk gør arbejdet, og indbyder til at plukke de gode tal ud.
+- **Blend-washing.** At påstå en stærk social eller miljømæssig linje uden en navngiven indikator eller
+  målemetode for at retfærdiggøre et finansielt afkast under markedsniveau, som ellers ville ligne
+  dårlige resultater.
+- **At overse negative blandinger.** Et finansielt succesfuldt program kan have en negativ social eller
+  miljømæssig linje; blandet værdi kræver, at man rapporterer dårlige nyheder på enhver linje, ikke kun
+  gode nyheder på én.
 
 ## Kilder
 
-- Emerson J. »The Blended Value Proposition: Integrating Social and Financial Returns.« California Management Review, 2003;45(4). <https://www.blendedvalue.org/>
-- Elkington J. »Cannibals with Forks: The Triple Bottom Line of 21st Century Business.« Capstone, 1997.
+- Emerson J. "The Blended Value Proposition: Integrating Social and Financial Returns." California Management Review, 2003;45(4). <https://www.blendedvalue.org/>
+- Elkington J. "Cannibals with Forks: The Triple Bottom Line of 21st Century Business." Capstone, 1997.
 - Global Impact Investing Network (GIIN), About IRIS+. <https://iris.thegiin.org/about/>

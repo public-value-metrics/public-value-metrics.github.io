@@ -1,78 +1,137 @@
 # Kontrafaktisk analyse
 
-En kontrafaktual er et estimat af, hvad der ville have fundet sted i absence af en intervention. Uden en kan en observeret ændring efter et program lanceres ikke skelnes fra en ændring, der ville have fundet sted alligevel — ingen kontrafaktual, ingen evidens for effekt, uanset hvor overbevisende før-og-efter-tallene ser ud. HM Treasurys Magenta Book behandler konstruktion af en troværdig kontrafaktual som den centrale metodologiske opgave i effektevaluering, vigtigere end noget andet enkelt designvalg.
+Et kontrafaktisk scenarie er et skøn over, hvad der ville være sket uden en indsats. Uden et sådant kan en
+observeret ændring efter et programs start ikke skelnes fra en ændring, der ville være sket alligevel –
+intet kontrafaktisk scenarie, ingen evidens for effekt, uanset hvor overbevisende før- og eftertallene
+ser ud. HM Treasurys Magenta Book behandler opbygningen af et troværdigt kontrafaktisk scenarie som den
+centrale metodiske opgave i effektevaluering, vigtigere end noget andet enkelt designvalg.
 
-## Hvorfor det betyder noget
+## Hvorfor det er vigtigt
 
-»Kriminalitet faldt 15 % i året efter vi introducerede programmet« er ikke evidens for, at programmet virkede, med mindre du ved, hvad der ville have sket med kriminalitet uden det — kriminalitet kunne være faldet 20 % alligevel på grund af urelaterede økonomiske eller demografiske tendenser, hvilket betyder, at programmet faktisk gjorde tingene værre relativt til kontrafaktualen, trods det rå tal forbedredes. Dette er den enkelte mest almindelige analytiske fejl i offentlige og sociale sektorers effektpåstande: at fejltage en før/efter-sammenligning for evidens for kausalitet. Magenta Book er eksplicit om, at effektevaluering eksisterer for at besvare et kontrafaktisk spørgsmål — »hvilken forskel gjorde denne intervention?« — og at besvare det kræver at estimere, ikke blot beskrive, den verden, der ikke fandt sted.
+"Kriminaliteten faldt 15 % året efter, at vi indførte programmet" er ikke evidens for, at programmet
+virkede, medmindre man ved, hvad der ville være sket med kriminaliteten uden det – kriminaliteten kunne
+være faldet 20 % alligevel på grund af uafhængige økonomiske eller demografiske tendenser, hvilket ville
+betyde, at programmet faktisk gjorde tingene værre i forhold til det kontrafaktiske scenarie, selv om
+det rå tal blev bedre. Det er den mest udbredte analytiske fejl i påstande om effekt i den offentlige og
+sociale sektor: at forveksle en før/efter-sammenligning med evidens for årsagssammenhæng. Magenta Book
+siger udtrykkeligt, at effektevaluering findes for at besvare et kontrafaktisk spørgsmål – "hvilken
+forskel gjorde denne indsats?" – og at besvarelsen kræver, at man estimerer, ikke blot beskriver, den
+verden, der ikke fandt sted.
 
-Forskellige metoder konstruerer kontrafaktualen med forskellige grader af tillid, og statslig evalueringsvejledning rangerer dem tilsvarende. Randomiserede kontrollerede forsøg (RCT'er), hvor individer eller områder tilfældigt tildeles at modtage en intervention eller ikke, producerer den stærkeste kontrafaktual, fordi randomisering sikrer, at behandlings- og kontrolgrupperne i gennemsnit kun adskiller sig i at modtage interventionen. Cabinet Office og What Works Network har promoveret RCT'er over hele britisk offentlig politik siden »Test, Learn, Adapt«-rapporten fra 2012 af Behavioural Insights Team, netop fordi svagere design er sårbare for confounding — den observerede forskel kan afspejle, hvem der valgte at deltage, ikke effekten af programmet. Hvor randomisering er upraktisk eller uetisk (som det ofte er for programmer med en lovfæstet ret, eller for hele-befolkning-politikændringer), fastsætter Magenta Book et eksplicit hierarki af svagere men stadig nyttige alternativer: matchede sammenligningsgrupper, difference-in-differences-design, regressionsdiskontinuitet omkring berettigelsestærskler, og, som en sidste udvej, simpel før/efter-sammenligning — klart markeret som den svageste form for evidens, tilbøjelig til at forveksle programmets effekt med effekten af alt andet, der ændrede sig på samme tid.
+Forskellige metoder opbygger det kontrafaktiske scenarie med forskellig grad af sikkerhed, og
+offentlig evalueringsvejledning rangordner dem derefter. Randomiserede kontrollerede forsøg (RCT'er),
+hvor personer eller områder tilfældigt fordeles til at modtage en indsats eller ej, giver det stærkeste
+kontrafaktiske scenarie, fordi lodtrækningen sikrer, at indsats- og kontrolgruppen i gennemsnit kun
+adskiller sig ved at modtage indsatsen. Cabinet Office og What Works Network har fremmet RCT'er i hele
+den britiske politik siden rapporten "Test, Learn, Adapt" fra Behavioural Insights Team i 2012, netop
+fordi svagere design er sårbare over for confounding – den observerede forskel kan afspejle, hvem der
+valgte at deltage, ikke programmets effekt. Hvor lodtrækning er upraktisk eller uetisk (som det ofte er
+for programmer med et lovbestemt retskrav eller for politikændringer for hele befolkningen), opstiller
+Magenta Book et eksplicit hierarki af svagere, men stadig nyttige alternativer: matchede
+sammenligningsgrupper, forskel-i-forskelle-design, regressionsdiskontinuitet omkring tærskler for
+berettigelse og som sidste udvej en simpel før/efter-sammenligning – tydeligt markeret som den svageste
+form for evidens, der let forveksler programmets effekt med effekten af alt det andet, der ændrede sig
+samtidig.
 
-## Beregningen
+## Matematikken
 
-Den kontrafaktiske indramning, anvendelig på tværs af alle metoder:
+Den kontrafaktiske tilgang, der gælder for alle metoder:
 
 ```
-Estimeret effekt = Resultat(med intervention) −
-                   Resultat(kontrafaktual: uden intervention)
+Estimeret effekt = Resultat(med indsats) − Resultat(kontrafaktisk: uden indsats)
 
 IKKE:
-Estimeret effekt ≠ Resultat(efter) − Resultat(før)
-                   [forveksler tid med behandling]
+Estimeret effekt ≠ Resultat(efter) − Resultat(før)   [blander tid sammen med indsats]
 ```
 
-Difference-in-differences, et af de mest almindelige kvasi-eksperimentelle design i statslig evaluering, isolerer behandlingseffekten ved at trække sammenligningsgruppens egen før/efter-ændring fra:
+Forskel-i-forskelle (difference-in-differences, DiD), et af de mest anvendte kvasieksperimentelle
+design i offentlig evaluering, isolerer indsatsens effekt ved at trække sammenligningsgruppens egen
+før/efter-ændring fra:
 
 ```
-DiD-estimat = [Resultat(behandlet, efter) −
-              Resultat(behandlet, før)]
-            − [Resultat(sammenligning, efter) −
-              Resultat(sammenligning, før)]
+DiD-estimat = [Resultat(indsats, efter) − Resultat(indsats, før)]
+            − [Resultat(sammenligning, efter) − Resultat(sammenligning, før)]
 ```
 
-Dette fjerner enhver tendens fælles for begge grupper (f.eks. et nationalt økonomisk skift, der påvirker alle), hvilket kun efterlader den differentielle ændring, der kan tilskrives interventionen.
+Det fjerner enhver tendens, der er fælles for begge grupper (fx et nationalt økonomisk skift, der
+påvirker alle), og efterlader kun den forskel i ændring, der kan tilskrives indsatsen.
 
-## Gennemregnet eksempel
+## Regneeksempel
 
-**Beskæftigelsesprogram, før/efter (svagt design)**: en jobstøtteordning rapporterer, at deltagerbeskæftigelsen steg fra 40 % til 55 % over et år — en naiv konklusion på »+15 procentpoint på grund af programmet.«
+**Beskæftigelsesprogram, før/efter (svagt design)**: en ordning for jobstøtte oplyser, at
+beskæftigelsen blandt deltagerne steg fra 40 % til 55 % i løbet af et år – en naiv konklusion om "+15
+procentpoint på grund af programmet".
 
-**Samme program, difference-in-differences (stærkere design)**: en matchet sammenligningsgruppe af lignende ikke-deltagere, hentet fra samme lokale arbejdsmarked, viser beskæftigelsen stige fra 38 % til 47 % over samme år (et nationalt økonomisk opsving var i gang).
+**Samme program, forskel-i-forskelle (stærkere design)**: en matchet sammenligningsgruppe af lignende
+ikke-deltagere fra samme lokale arbejdsmarked viser, at beskæftigelsen steg fra 38 % til 47 % i samme år
+(et nationalt økonomisk opsving var i gang).
 
 ```
-Behandlet gruppes ændring:   55% − 40% = +15 procentpoint
-Sammenligningsgruppes ændring: 47% − 38% = +9 procentpoint
+Ændring i indsatsgruppen:       55 % − 40 % = +15 procentpoint
+Ændring i sammenligningsgruppen: 47 % − 38 % = +9 procentpoint
 
-DiD-estimat (sand programmeffekt) = 15 − 9 = +6 procentpoint
+DiD-estimat (programmets reelle effekt) = 15 − 9 = +6 procentpoint
 ```
 
-Den ærlige tilskrivbare effekt er 6 procentpoint, ikke 15 — mere end halvdelen af den tilsyneladende før/efter-forbedring ville have fundet sted uanset programmet, drevet af samme økonomiske opsving, der hæver sammenligningsgruppen.
+Den ærlige effekt, der kan tilskrives programmet, er 6 procentpoint, ikke 15 – mere end halvdelen af den
+tilsyneladende forbedring fra før til efter ville være sket uanset programmet, drevet af det samme
+økonomiske opsving, som løftede sammenligningsgruppen.
 
-**Regressionsdiskontinuitet, berettigelsestærskel**: en bevillingsordning er kun tilgængelig for virksomheder med færre end 50 ansatte. At sammenligne resultater for virksomheder lige under tærsklen (45–49 ansatte, berettigede) mod virksomheder lige over den (50–54 ansatte, ikke-berettigede) giver en troværdig kontrafaktual, fordi virksomheder på begge sider af en arbitrær administrativ afskæring ellers er ligeartede — tærsklen, ikke nogen underliggende virksomhedskarakteristik, bestemmer berettigelse. En gennemsnitlig resultatforskel på £2.000 mellem de to grupper, kun observeret ved tærsklen, kan tilskrives bevillingen med langt større tillid end en simpel sammenligning af alle berettigede versus alle ikke-berettigede virksomheder (som adskiller sig systematisk i størrelse).
+**Regressionsdiskontinuitet, tærskel for berettigelse**: en tilskudsordning er kun åben for
+virksomheder med færre end 50 ansatte. At sammenligne resultaterne for virksomheder lige under tærsklen
+(45–49 ansatte, berettigede) med virksomheder lige over den (50–54 ansatte, ikke berettigede) giver et
+troværdigt kontrafaktisk scenarie, fordi virksomheder på hver side af en vilkårlig administrativ grænse
+ellers ligner hinanden – det er tærsklen, ikke nogen underliggende egenskab ved virksomheden, der afgør
+berettigelsen. En gennemsnitlig forskel i resultat på £2.000 mellem de to grupper, observeret netop ved
+tærsklen, kan tilskrives tilskuddet med langt større sikkerhed end en simpel sammenligning af alle
+berettigede med alle ikke-berettigede virksomheder (som systematisk adskiller sig i størrelse).
 
-## Forbindelse til softwareudvikling
+## Sammenhængen med softwareudvikling
 
-Kontrafaktisk tænkning bør forme, hvordan effektsporingssystemer og evalueringspipelines for statslig og social sektors software designes:
+Kontrafaktisk tænkning bør forme, hvordan systemer til effektopfølgning og evalueringspipelines i
+software til den offentlige og sociale sektor designes:
 
-- Byg sammenligningsgruppefangst ind i et system fra starten — registrering af, hvem var berettiget men ikke tilmeldt, eller en matchet ikke-deltagerkohorte — snarere end at eftermontere det efter et program allerede har kørt og kun før/efter-data eksisterer.
-- Hvor randomisering er muligt (en faset udrulning, en digital tjeneste aktiveret for nogle brugere før andre), instrumentér systemet til at bevare tilfældig tildeling som et forespørgselbart felt; en faset udrulning ødelægger ved et uheld sin egen evalueringsværdi, hvis tildelingsordenen ikke logges.
-- Dette er den fundamentale metode bag [effektevalueringsmetoder](../effektevalueringsmetoder/) og er det, der adskiller det fra [effektevaluering versus procesevaluering](../effektevaluering-versus-procesevaluering/), hvor den sidste spørger, om et program blev leveret som tilsigtet snarere end om det forårsagede en effekt.
-- [Additionalitet og dødvægt](../additionalitet-og-dødvægt/) og [forskydning og tilskrivning](../forskydning-og-tilskrivning/) er begge, i kernen, kontrafaktiske spørgsmål — dødvægt er »hvad ville dette specifikke resultat have været uden interventionen«, anvendt på justeringsniveau snarere end fuldt evalueringsdesign.
+- Byg registrering af en sammenligningsgruppe ind i systemet fra starten – registrér, hvem der var
+  berettiget, men ikke tilmeldt, eller en matchet gruppe af ikke-deltagere – i stedet for at
+  eftermontere det, når et program allerede har kørt, og der kun findes før/efter-data.
+- Hvor lodtrækning er mulig (en trinvis udrulning, en digital tjeneste, der åbnes for nogle brugere før
+  andre), så instrumentér systemet, så den tilfældige fordeling bevares som et felt, der kan søges i;
+  en trinvis udrulning ødelægger utilsigtet sin egen evalueringsværdi, hvis rækkefølgen for
+  fordelingen ikke logges.
+- Det er den grundlæggende metode bag [effektevalueringsmetoder](../effektevalueringsmetoder/) og det,
+  der adskiller den fra [effektevaluering versus procesevaluering](../effektevaluering-versus-procesevaluering/),
+  hvor sidstnævnte spørger, om et program blev leveret som tiltænkt, snarere end om det forårsagede en
+  effekt.
+- [Additionalitet og dødvægt](../additionalitet-og-dødvægt/) og
+  [fortrængning og tilskrivning](../fortrængning-og-tilskrivning/) er begge i bund og grund
+  kontrafaktiske spørgsmål – dødvægt er "hvad ville netop dette resultat have været uden indsatsen",
+  anvendt som en korrektion snarere end som et fuldt evalueringsdesign.
 
 ## Faldgruber
 
-- **At behandle før/efter som evidens for kausalitet.** Dette er den mest almindelige og mest konsekvensfulde fejl i offentlig og social sektors effektrapportering; en før/efter-ændring forveksler programmets effekt med alt andet, der ændrede sig over samme periode.
-- **At bruge en sammenligningsgruppe, der systematisk adskiller sig fra den behandlede gruppe.** En matchet sammenligningsgruppe skal være genuint ligeartet på relevante karakteristika (se [kontrafaktisk analyse](../kontrafaktisk-analyse/)-metodehierarkiet i Magenta Book); at sammenligne programdeltagere (som opted in, og ofte er mere motiverede) mod ikke-deltagere (som ikke gjorde) risikerer selektionsbias forklædt som programmeffekt.
-- **At ødelægge randomiseringsmuligheder gennem dårligt leveringsdesign.** En faset eller randomiseret udrulning bevarer kun sin evalueringsværdi, hvis tildeling er genuint tilfældig og registreret — at lade lokale ledere vælge, hvem der går først, besejrer formålet.
-- **At overpåstå præcision fra et svagt design.** Et før/efter-estimat bør præsenteres som indikativt, ikke som en målt effektstørrelse; Magenta Books evidenshierarki eksisterer, så styrken af en påstand matcher styrken af det design, der producerede den.
+- **At behandle før/efter som evidens for årsagssammenhæng.** Det er den mest udbredte og mest
+  konsekvensrige fejl i effektrapportering i den offentlige og sociale sektor; en før/efter-ændring
+  blander programmets effekt sammen med alt andet, der ændrede sig i samme periode.
+- **At bruge en sammenligningsgruppe, der systematisk adskiller sig fra indsatsgruppen.** En matchet
+  sammenligningsgruppe skal reelt ligne indsatsgruppen på de relevante egenskaber (se
+  metodehierarkiet for [kontrafaktisk analyse](../kontrafaktisk-analyse/) i Magenta Book); at
+  sammenligne programdeltagere (som selv har tilmeldt sig og ofte er mere motiverede) med
+  ikke-deltagere (som ikke har) risikerer, at selektionsbias forklæder sig som programeffekt.
+- **At ødelægge muligheden for lodtrækning gennem dårligt leverancedesign.** En trinvis eller
+  randomiseret udrulning bevarer kun sin evalueringsværdi, hvis fordelingen er reelt tilfældig og
+  registreret – lader man lokale ledere vælge, hvem der kommer først, forsvinder formålet.
+- **At påstå for stor præcision ud fra et svagt design.** Et før/efter-estimat bør præsenteres som
+  vejledende, ikke som en målt effektstørrelse; Magenta Books evidenshierarki findes, for at styrken af
+  en påstand matcher styrken af det design, der frembragte den.
 
 ## Kilder
 
-- HM Treasury, »The Magenta Book: Central Government Guidance on Evaluation« (2020), and its
+- HM Treasury, "The Magenta Book: Central Government Guidance on Evaluation" (2020), and its
   supplementary guide on quasi-experimental methods.
   <https://www.gov.uk/government/publications/the-magenta-book>
 - Cabinet Office / Behavioural Insights Team, "Test, Learn, Adapt: Developing Public Policy with
   Randomized Controlled Trials" (2012).
 - What Works Network, standards of evidence guidance. <https://www.gov.uk/guidance/what-works-network>
 - Angrist JD, Pischke J-S. *Mostly Harmless Econometrics: An Empiricist's Companion*. Princeton
-  University Press, 2009 (standard reference for difference-in-differences and regression
-  discontinuity methods).
+  University Press, 2009 (standardreference for metoderne forskel-i-forskelle og
+  regressionsdiskontinuitet).

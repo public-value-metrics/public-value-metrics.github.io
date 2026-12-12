@@ -1,56 +1,90 @@
 # Effektevalueringsmetoder
 
-Effektevalueringsmetoder er de statistiske og eksperimentelle design brugt til at estimere, hvad en politik eller et program faktisk forårsagede, distinkt fra, hvad der ville have sket alligevel — randomiserede kontrollerede forsøg (RCT'er), difference-in-differences, propensity score matching, og regressionsdiskontinuitetsdesign er de fire mest almindeligt brugte i britisk offentlig politik. De eksisterer, fordi de fleste statslige interventioner ikke kan testes i et laboratorium: du kan ikke randomisere, hvilken by der får en ny busrute, på den måde du kan randomisere, hvilken patient der får en medicin, så disse metoder låner samme kausale logik uden altid at kræve tilfældig tildeling.
+Effektevalueringsmetoder er de statistiske og eksperimentelle design, der bruges til at estimere, hvad
+en politik eller et program faktisk forårsagede, adskilt fra det, der ville være sket alligevel –
+randomiserede kontrollerede forsøg (RCT'er), forskel-i-forskelle, propensity score matching og
+regressionsdiskontinuitet er de fire, der bruges mest i britisk politik. De findes, fordi de fleste
+offentlige indsatser ikke kan afprøves i et laboratorium: man kan ikke trække lod om, hvilken by der får en
+ny busrute, på samme måde som man kan trække lod om, hvilken patient der får et lægemiddel, så disse
+metoder låner den samme årsagslogik uden altid at kræve tilfældig fordeling.
 
-## Hvorfor det betyder noget
+## Hvorfor det er vigtigt
 
-HM Treasurys Magenta Book, Annex A om kvasi-eksperimentelle metoder, er den britiske regerings canoniske vejledning om at vælge mellem disse design, og organer som Education Endowment Foundation og What Works Centre for Local Economic Growth institutionaliserer et evidenshierarki bygget omkring dem — RCT'er, hvor randomisering er mulig og etisk, kvasi-eksperimentelle design, hvor det ikke er. Valget af metode er ikke en teknisk eftertanke: det bestemmer, om en evaluering kan besvare "forårsagede programmet dette?" eller kun "skete dette efter programmet startede?", hvilket er samme spørgsmål [kontrafaktisk analyse](../kontrafaktisk-analyse/) er bygget til at tvinge praktikere til at stille, før nogen evaluering bestilles.
+HM Treasurys Magenta Book, bilag A om kvasieksperimentelle metoder, er den britiske stats kanoniske
+vejledning i at vælge mellem disse design, og organer som Education Endowment Foundation og What Works
+Centre for Local Economic Growth institutionaliserer et evidenshierarki bygget op omkring dem – RCT'er,
+hvor lodtrækning er mulig og etisk forsvarlig, kvasieksperimentelle design, hvor den ikke er. Valget af
+metode er ikke en teknisk eftertanke: det afgør, om en evaluering kan besvare "forårsagede programmet
+dette?" eller kun "skete dette, efter at programmet startede?", hvilket er det samme spørgsmål, som
+[kontrafaktisk analyse](../kontrafaktisk-analyse/) er bygget til at tvinge praktikere til at stille,
+før nogen evaluering bestilles.
 
-## Beregningen
+## Matematikken
 
 ```
 RCT:
-  Effekt = gennemsnit(resultat | behandlingsgruppe) −
-          gennemsnit(resultat | kontrolgruppe)
-  (gyldig fordi tildeling til behandling er tilfældig)
+  Effekt = gennemsnit(resultat | indsatsgruppe) − gennemsnit(resultat | kontrolgruppe)
+  (gyldigt, fordi fordelingen til indsatsen er tilfældig)
 
-Difference-in-differences (DiD):
-  Effekt = [resultat_efter(behandlet) −
-          resultat_før(behandlet)] − [resultat_efter(kontrol)
-          − resultat_før(kontrol)]
-  (kræver en "parallelle tendenser"-antagelse: behandlet og
-   kontrol ville have bevæget sig sammen uden interventionen)
+Forskel-i-forskelle (DiD):
+  Effekt = [resultat_efter(indsats) − resultat_før(indsats)]
+         − [resultat_efter(kontrol) − resultat_før(kontrol)]
+  (kræver en antagelse om "parallelle tendenser": indsats- og kontrolgruppe ville have
+   bevæget sig ens uden indsatsen)
 
 Propensity score matching (PSM):
- 1. Estimér P(behandling = 1 | kovariater X) for hver enhed
-    → propensityscore
- 2. Match behandlede enheder med ikke-behandlede enheder med
-    lignende propensityscorer
- 3. Effekt = gennemsnit(resultat | behandlet) −
-    gennemsnit(resultat | matchet kontrol)
+  1. Estimér P(indsats = 1 | kovariater X) for hver enhed → propensity score
+  2. Match enheder med indsats med enheder uden indsats, der har lignende propensity scores
+  3. Effekt = gennemsnit(resultat | indsats) − gennemsnit(resultat | matchet kontrol)
 
-Regressionsdiskontinuitetsdesign (RDD):
-  Effekt = spring i resultat observeret ved
-          berettigelsestærsklen, sammenligning af enheder
-          lige over versus lige under afskæringen
+Regressionsdiskontinuitet (RDD):
+  Effekt = spring i resultatet observeret ved tærsklen for berettigelse,
+           hvor enheder lige over og lige under grænsen sammenlignes
 ```
 
-## Gennemregnet eksempel
+## Regneeksempel
 
-**Lokal myndighed (difference-in-differences for et program for familier i vanskeligheder)**: resultatet er skolefremmøde. Det behandlede område bevæger sig fra 84% til 89% fremmøde (+5 procentpoint) over programperioden; et sammenligneligt men ubehandlet område bevæger sig fra 85% til 87% (+2 procentpoint) over samme periode. DiD-effektestimat: 5 − 2 = +3 procentpoint tilskrivbart programmet. Anvendt på en kohorte af 2.000 elever i det behandlede område er dette konsistent med omkring 60 yderligere elever (3% × 2.000), der når den højere fremmødekategori, en ekstrapolering der bør rapporteres med dens parallelle-tendenser-forbehold, ikke som en præcis hovedtælling.
+**Kommune (forskel-i-forskelle for et program for familier med komplekse problemer)**: resultatet er
+fremmøde i skolen. Indsatsområdet går fra 84 % til 89 % fremmøde (+5 procentpoint) i programperioden;
+et sammenligneligt område uden indsats går fra 85 % til 87 % (+2 procentpoint) i samme periode.
+DiD-estimat for effekten: 5 − 2 = +3 procentpoint, der kan tilskrives programmet. Anvendt på en årgang
+af 2.000 elever i indsatsområdet svarer det til omkring 60 flere elever (3 % × 2.000), der når den højere
+fremmødekategori – en ekstrapolation, der bør rapporteres med forbeholdet om parallelle tendenser, ikke
+som et præcist antal.
 
-**Velgørenhedsorganisation (propensity score matching for en beskæftigelighedsvelgørenhedsorganisation)**: 300 programdeltagere matches med 300 individer fra et større administrativt datasæt ved brug af propensityscorer bygget fra alder, tidligere beskæftigelseshistorie, og kvalifikationsniveau. Tolv-måneders beskæftigelsesrate: matchet behandlet gruppe 46%, matchet sammenligningsgruppe 33%. PSM-effektestimat: 46% − 33% = +13 procentpoint tilskrivbart programmet, betinget af ingen uobserveret confounder (som motivation), der driver både deltagelse og resultat.
+**Velgørende organisation (propensity score matching for en organisation, der styrker
+beskæftigelsesegnethed)**: 300 programdeltagere matches med 300 personer fra et større administrativt
+datasæt ved hjælp af propensity scores bygget på alder, tidligere beskæftigelse og
+uddannelsesniveau. Beskæftigelsesfrekvens efter tolv måneder: matchet indsatsgruppe 46 %, matchet
+sammenligningsgruppe 33 %. PSM-estimat for effekten: 46 % − 33 % = +13 procentpoint, der kan tilskrives
+programmet, under forudsætning af at ingen uobserveret confounder (som motivation) driver både deltagelse
+og resultat.
 
-## Forbindelse til softwareudvikling
+## Sammenhængen med softwareudvikling
 
-Om nogen af disse design er mulige senere afhænger stærkt af dataingeniørbeslutninger truffet tidligt. RDD behøver en nøjagtigt registreret løbende variabel og en genuint ren berettigelsesafskæring; DiD behøver sammenlignelige paneldata over tid for både behandlede og sammenligningsområder, hvilket betyder konsistente joins over systemer og år; PSM behøver rige baseline-kovariatdata fanget før behandling, ikke rekonstrueret efterfølgende. En datamodel designet sammen med en [forandringsteori](../forandringsteori/) og [logikmodel](../logikmodel/) fra starten — fangende baseline-kovariater, datoer, og sammenligningsgruppe-berettigede registre — er det, der gør en stringent effektevaluering mulig senere, i stedet for en dyr efterfølgende hastværk. Se [effektevaluering versus procesevaluering](../effektevaluering-versus-procesevaluering/) for det komplementære spørgsmål, disse metoder ikke besvarer alene.
+Om nogen af disse design senere er mulige, afhænger i høj grad af beslutninger om datahåndtering, der
+træffes tidligt. RDD kræver en præcist registreret tildelingsvariabel og en reelt skarp grænse for
+berettigelse; DiD kræver sammenlignelige paneldata over tid for både indsats- og
+sammenligningsområder, hvilket betyder konsistente sammenkædninger på tværs af systemer og år; PSM
+kræver rige baselinedata om kovariater, registreret før indsatsen, ikke rekonstrueret bagefter. En
+datamodel, der fra starten er designet sammen med en [forandringsteori](../forandringsteori/) og en
+[logikmodel](../logikmodel/) – og som registrerer baselinekovariater, datoer og poster, der kan indgå i
+en sammenligningsgruppe – er det, der gør en stringent effektevaluering mulig senere i stedet for et dyrt
+kapløb bagefter. Se [effektevaluering versus procesevaluering](../effektevaluering-versus-procesevaluering/)
+for det supplerende spørgsmål, som disse metoder ikke besvarer alene.
 
 ## Faldgruber
 
-- **At tvinge en RCT, hvor umuligt eller uetisk**, eller omvendt aldrig overveje et kvasi-eksperimentelt design, når en genuin mulighed for en — en politikafskæring, en fasent udrulning — var tilgængelig og ubrugt.
-- **At ignorere parallelle-tendenser-antagelsen i DiD.** Hvis sammenligningsområdet allerede divergerede fra det behandlede område før interventionen, er to-punkt-sammenligningen kontamineret; kontrollér for-tendenser, ikke blot før/efter.
-- **At kun matche på observerede kovariater i PSM.** Uobserveret selektion, som deltagermotivation, kan biase estimatet, selv når observerede kovariater er godt balancerede.
-- **Manipulering af den løbende variabel i RDD.** Hvis mennesker kan påvirke deres score til at falde lige inden for en berettigelsestærskel, isolerer diskontinuiteten ikke længere en kausal effekt.
+- **At presse et RCT igennem, hvor det er umuligt eller uetisk**, eller omvendt aldrig at overveje et
+  kvasieksperimentelt design, når en reel mulighed for et – en politisk fastsat grænse, en trinvis
+  udrulning – var til stede og ikke blev brugt.
+- **At overse antagelsen om parallelle tendenser i DiD.** Hvis sammenligningsområdet allerede bevægede
+  sig væk fra indsatsområdet før indsatsen, er sammenligningen af to tidspunkter forurenet; tjek
+  tendenserne før, ikke kun før/efter.
+- **Kun at matche på observerede kovariater i PSM.** Uobserveret selektion, som deltagernes motivation,
+  kan skævvride estimatet, selv når de observerede kovariater er godt afbalancerede.
+- **Manipulation af tildelingsvariablen i RDD.** Hvis folk kan påvirke deres score, så de lige netop
+  falder inden for en tærskel for berettigelse, isolerer diskontinuiteten ikke længere en årsagseffekt.
 
 ## Kilder
 

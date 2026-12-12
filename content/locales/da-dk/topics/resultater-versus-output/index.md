@@ -1,43 +1,77 @@
 # Resultater versus output
 
-Et output er det direkte, optællelige produkt af en aktivitet — det eksisterer i det øjeblik levering sker, uanset hvilken effekt det har. Et resultat er ændringen, der følger for de mennesker, det sted, eller det system, der er involveret. »500 mennesker deltog i en jobsøgningsworkshop« er et output: det er sandt, selv om ingen af dem finder arbejde. »500 menneskers beskæftigelsesudsigter forbedredes« er en resultatpåstand, og det kræver evidens for ændring, ikke blot evidens for deltagelse — forvirringen der producerer flere misvisende bevillingsrapporter end næsten noget andet målingsfejl i sektoren.
+Et output er det direkte, tællelige produkt af en aktivitet – det findes, i det øjeblik leveringen sker,
+uanset hvilken virkning det har. Et resultat er den forandring, der følger for de mennesker, det sted
+eller det system, det drejer sig om. "500 personer deltog i en workshop om jobsøgning" er et output: det
+er sandt, selv om ingen af dem finder arbejde. "500 personers beskæftigelsesmuligheder blev bedre" er en
+påstand om et resultat, og den kræver evidens for forandring, ikke blot for fremmøde – den sammenblanding,
+der giver flere vildledende tilskudsrapporter end næsten nogen anden målefejl i sektoren.
 
-## Hvorfor det betyder noget
+## Hvorfor det er vigtigt
 
-HM Treasurys Magenta Book og finansierer som National Lottery Community Fund kræver begge resultatrapportering specifikt fordi output er, hvad programmer rapporterer som standard: de er billige at tælle, altid tilgængelige, og ser altid positive ud. En outputtælling kan litterært aldrig gå ned som et resultat af, at programmet mislykkes — flere sessioner leveret er altid »mere«, mens et resultat kan afsløre, at et program ikke fungerer. National Audit Office har gentagne gange kritiseret statslige programmer for at rapportere aktivitetsniveauer, som om de var evidens for succes; et softwaresystem, der kun gør output lette at rapportere, forstærker dette som standard, fordi output ikke kræver nogen opfølgningsdatasamling, og resultater gør.
+HM Treasurys Magenta Book og bevillingsgivere som National Lottery Community Fund kræver begge
+resultatrapportering, netop fordi output er det, programmer rapporterer som standard: de er billige at
+tælle, altid tilgængelige og ser altid positive ud. Et optalt output kan bogstaveligt talt aldrig falde,
+fordi programmet fejler – flere leverede sessioner er altid "mere", mens et resultat kan afsløre, at et
+program ikke virker. National Audit Office har gentagne gange kritiseret offentlige programmer for at
+rapportere aktivitetsniveauer, som om de var evidens for succes; et softwaresystem, der kun gør det let at
+rapportere output, forstærker det som standard, fordi output ikke kræver opfølgende dataindsamling, mens
+resultater gør.
 
-## Beregningen
+## Matematikken
 
-Der er ingen formel, men der er en pålidelig test til at klassificere en måling:
+Der findes ingen formel, men der findes en pålidelig test til at klassificere et mål:
 
 ```
-Outputtest:  er det optælleligt ved leveringspunktet, sandt
-            selv om modtageren er upåvirket?
-Resultattest: kræver det en før/efter- eller med/uden-
-            sammenligning for at være meningsfuldt?
+Outputtest:   kan det tælles ved leveringen og er sandt, selv om modtageren ikke påvirkes?
+Resultattest: kræver det en sammenligning før/efter eller med/uden for at give mening?
 
-Hvis et tal kan være sandt med nul fordel for nogen, er det
-et output.
+Hvis et tal kan være sandt, uden at nogen har haft gavn af noget, er det et output.
 ```
 
-Dette sidder inden i den bredere [logikmodel](../logikmodel/)-kæde og afhænger af resultatledene defineret i en [forandringsteori](../forandringsteori/); at omdanne et resultat til penge bruger metoderne i [socialt afkast på investering](../socialt-afkast-på-investering/).
+Det indgår i den bredere kæde i [logikmodellen](../logikmodel/) og afhænger af de resultatforbindelser,
+der er defineret i en [forandringsteori](../forandringsteori/); at omsætte et resultat til penge sker med
+metoderne i [socialt afkast af investeringer](../socialt-afkast-af-investeringer/).
 
-## Gennemregnet eksempel
+## Regneeksempel
 
-**Lokal myndighed (beskæftigelsesstøtte)**: output — 500 mennesker deltog i jobsøgningsworkshops. Resultat — ved 12-måneders opfølgning er 140 af disse 500 (28 %) i varig beskæftigelse (6+ måneder). En sammenligningsgruppe med lignende karakteristika, men ingen programadgang, har en 15 % baselinebeskæftigelsesrate over samme periode. Netto resultatforhøjelse: 28 % − 15 % = 13 procentpoint, så en estimeret 500 × 0,13 = 65 yderligere mennesker er i arbejde, der ellers ikke ville have været — det tilskrivbare resultat, distinkt fra enten de 500-deltagelsestal eller det rå 140-beskæftigelsestal.
+**Kommune (beskæftigelsesstøtte)**: output – 500 personer deltog i workshops om jobsøgning. Resultat – ved
+opfølgningen efter 12 måneder er 140 af de 500 (28 %) i varig beskæftigelse (6+ måneder). En
+sammenligningsgruppe med lignende egenskaber, men uden adgang til programmet, har en baseline for
+beskæftigelse på 15 % i samme periode. Nettoløft i resultatet: 28 % − 15 % = 13 procentpoint, så anslået
+500 × 0,13 = 65 flere personer er i arbejde, som ellers ikke ville have været det – det resultat, der kan
+tilskrives programmet, og som adskiller sig fra både fremmødetallet på 500 og det rå antal på 140 i
+beskæftigelse.
 
-**Velgørenhedsorganisation (læsefærdighedsvelgørenhedsorganisation)**: output — 1.200 læsesessioner leveret til 300 børn. Resultat — gennemsnitlig læsealder forbedredes med 8 måneder over en 6-måneders periode, mod en forventet 6-måneders naturlig progression-baseline. Netto resultatgevinst: 8 − 6 = 2 måneders yderligere læsealderforbedring pr. barn tilskrivbar programmet, ikke det fulde 8-måneders-tal.
+**Velgørende organisation (læsefærdigheder)**: output – 1.200 læsesessioner leveret til 300 børn.
+Resultat – den gennemsnitlige læsealder steg med 8 måneder over en periode på 6 måneder mod en forventet
+naturlig fremgang på 6 måneder. Nettogevinst i resultat: 8 − 6 = 2 måneders ekstra forbedring i
+læsealder pr. barn, der kan tilskrives programmet, ikke hele tallet på 8 måneder.
 
-## Forbindelse til softwareudvikling
+## Sammenhængen med softwareudvikling
 
-Hændelseslogge og transaktionssystemer instrumenterer output næsten automatisk — sidevisninger, sessioner, tickets lukket, aftaler booket — fordi de genereres af systemet, der gør sit job. Resultater kræver en datamodel, der fanger samme individ på et senere tidspunkt mod en baseline eller sammenligning, hvilket skal designes bevidst: opfølgningsundersøgelser, linkede administrative registre, eller en sammenligningskohorte. Et rapporteringsredskab, der kun understøtter det førnævnte, vil stilfærdigt styre en organisation mod kun-output-rapportering, uanset hvad finansieren bad om. Se [logikmodel](../logikmodel/) for, hvor resultater sidder i ansvarlighedskæden, [kostpris-pr.-resultat](../kostpris-pr-resultat/) for at omdanne denne distinktion til en enhedskostprismåling, og [KPI'er i den offentlige sektor](../kpier-i-den-offentlige-sektor/) for det bredere mønster af målingsvalg.
+Hændelseslogs og transaktionssystemer instrumenterer output næsten automatisk – sidevisninger,
+sessioner, lukkede sager, bookede aftaler – fordi de genereres af, at systemet gør sit arbejde. Resultater
+kræver en datamodel, der registrerer den samme person på et senere tidspunkt op mod en baseline eller
+sammenligning, og den skal designes bevidst ind: opfølgende spørgeskemaer, sammenkædede administrative
+registre eller en sammenligningsgruppe. Et rapporteringsværktøj, der kun understøtter det første, vil i
+stilhed styre en organisation hen mod rapportering af kun output, uanset hvad bevillingsgiveren bad om.
+Se [logikmodel](../logikmodel/) for, hvor resultaterne står i ansvarskæden,
+[omkostning pr. resultat](../omkostning-pr-resultat/) for at omsætte denne skelnen til et mål for
+enhedsomkostning og [nøgletal i den offentlige sektor](../nøgletal-i-den-offentlige-sektor/) for det bredere mønster i
+valget af mål.
 
 ## Faldgruber
 
-- **At rapportere output, som om de var resultater.** »500 mennesker deltog« antyder fordel uden at demonstrere den; mærk deltagelse eksplicit som et output.
-- **Ingen baseline eller sammenligningsgruppe.** Et resultattal uden en kontrafaktual — se [kontrafaktisk analyse](../kontrafaktisk-analyse/) — kan ikke skille programeffekt fra, hvad der ville have sket alligevel.
-- **At optimere for den finansierede måling.** Når finansiering er knyttet til outputvolumen, maksimerer leveringsteams rationelt deltagelse over varig ændring, en Goodharts-lov-fejltilstand.
-- **Resultathvidvask.** At ommærke en outputmåling med resultat-lydende sprog (»engagementsresultater: 500 deltagere«) uden nogen opfølgningsmåling bag den.
+- **At rapportere output, som om de var resultater.** "500 personer deltog" antyder gavn uden at påvise
+  den; mærk udtrykkeligt fremmøde som et output.
+- **Ingen baseline eller sammenligningsgruppe.** Et resultattal uden kontrafaktisk scenarie – se
+  [kontrafaktisk analyse](../kontrafaktisk-analyse/) – kan ikke adskille programmets effekt fra det, der
+  ville være sket alligevel.
+- **At optimere efter det finansierede mål.** Når finansieringen er knyttet til mængden af output,
+  maksimerer leveranceteams rationelt fremmødet frem for varig forandring – en fejl efter Goodharts lov.
+- **Resultatvask.** At omdøbe et outputmål med resultatklingende sprog ("engagementsresultater: 500
+  deltagere") uden nogen opfølgende måling bag.
 
 ## Kilder
 

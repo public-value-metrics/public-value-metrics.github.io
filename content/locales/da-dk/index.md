@@ -1,93 +1,93 @@
-# Offentlige værdimålinger
+# Målinger af offentlig værdi
 
-En omfattende introduktion til offentlig-værdi-matematik, eksempler, og ræsonnement, skrevet for softwareingeniører, der bygger for statslige og social-sektor-organisationer verdensomspændende, også i Danmark. Hver fil dækker en måling eller koncept: definition, hvorfor det betyder noget, metoden, et gennemregnet eksempel, software-ingeniør-forbindelsen, faldgruber, og kilder.
+En grundig introduktion til matematikken, eksemplerne og ræsonnementerne bag offentlig værdi, skrevet til softwareudviklere, der bygger løsninger til offentlige og sociale organisationer i hele verden. Hver fil behandler ét mål eller begreb: definition, hvorfor det er vigtigt, metoden, et regneeksempel, sammenhængen med softwareudvikling, faldgruber og kilder.
 
-Ny her? Start med [offentlig værdi](locales/da-dk/topics/offentlig-værdi/), [value for money](locales/da-dk/topics/værdi-for-pengene/), og [forandringsteori](locales/da-dk/topics/forandringsteori/) — de tre ideer, alt andet bygger på.
+Ny her? Start med [offentlig værdi](locales/da-dk/topics/offentlig-værdi/), [valuta for pengene](locales/da-dk/topics/valuta-for-pengene/) og [forandringsteori](locales/da-dk/topics/forandringsteori/) — de tre idéer, som alt andet bygger på.
 
-## Fundamentet for offentlig værdi
+## Grundlaget for offentlig værdi
 
-- [Offentlig værdi](locales/en-gb-oxendict/topics/public-value/) — Mark Moores strategiske trekant: legitimitet, mission, og operationel kapacitet som testen af offentlig værd
-- [Værdi for pengene (VFM)](locales/en-gb-oxendict/topics/value-for-money/) — Økonomi, effektivitet, virkning — og den omstridte fjerde E, lighed
-- [Alternativkostning i offentlige udgifter](locales/en-gb-oxendict/topics/opportunity-cost-in-public-spending/) — Hvert pund et departement bruger er et pund ikke brugt på det næst-bedste program
-- [Samfundsmæssig diskonteringsrate](locales/en-gb-oxendict/topics/social-discount-rate/) — Green Books faldende diskonteringsrate, og hvorfor 3,5 % blev et live politisk spørgsmål
-- [Distributionsmæssig vægtning](locales/en-gb-oxendict/topics/distributional-weighting/) — Hvorfor et pund betyder mere for en fattig husholdning — og hvordan Green Book prissætter det
-- [Additionalitet og dødvægt](locales/en-gb-oxendict/topics/additionality-and-deadweight/) — Ville det have sket alligevel? Spørgsmålet, der tømmer de fleste impact-påstande
-- [Forskydning og tilskrivning](locales/en-gb-oxendict/topics/displacement-and-attribution/) — Når din gevinst er en andens tab, og når den ikke fuldt er din at hævde
-- [Kontrafaktisk analyse](locales/en-gb-oxendict/topics/counterfactual-analysis/) — Ingen kontrafaktual, ingen evidens — at konstruere verdenen uden interventionen
+- [Offentlig værdi](locales/en-gb-oxendict/topics/public-value/) — Mark Moores strategiske trekant: legitimitet, formål og driftsmæssig kapacitet som testen af offentlig værdi
+- [Valuta for pengene (VFM)](locales/en-gb-oxendict/topics/value-for-money/) — Sparsommelighed, produktivitet, effektivitet – og det omstridte fjerde E, lighed
+- [Alternativomkostninger ved offentlige udgifter](locales/en-gb-oxendict/topics/opportunity-cost-in-public-spending/) — Hvert pund, et ministerium bruger, er et pund, der ikke bruges på det næstbedste program
+- [Samfundsmæssig diskonteringsrate](locales/en-gb-oxendict/topics/social-discount-rate/) — Green Books faldende diskonteringsrate, og hvorfor 3,5 % blev et levende politisk spørgsmål
+- [Fordelingsvægtning](locales/en-gb-oxendict/topics/distributional-weighting/) — Hvorfor et pund betyder mere for en fattig husstand – og hvordan Green Book prissætter det
+- [Additionalitet og dødvægt](locales/en-gb-oxendict/topics/additionality-and-deadweight/) — Ville det være sket alligevel? Spørgsmålet, der punkterer de fleste påstande om effekt
+- [Fortrængning og tilskrivning](locales/en-gb-oxendict/topics/displacement-and-attribution/) — Når din gevinst er en andens tab, og når den ikke fuldt ud er din at gøre krav på
+- [Kontrafaktisk analyse](locales/en-gb-oxendict/topics/counterfactual-analysis/) — Ingen kontrafaktisk situation, ingen evidens – at konstruere verden uden indsatsen
 
 ## Statslig økonomisk vurdering
 
-- [Green Book-vurdering (femtrins-model)](locales/en-gb-oxendict/topics/green-book-appraisal/) — HM Treasurys fem-sags-model: den strategiske, økonomiske, kommercielle, finansielle, og ledelsesmæssige sag
-- [Samfundsøkonomisk cost-benefit-analyse (SCBA)](locales/en-gb-oxendict/topics/social-cost-benefit-analysis/) — At pengegøre alt, inklusive hvad markeder aldrig prissatte
-- [Kosteffektivitetsanalyse i regeringen](locales/en-gb-oxendict/topics/cost-effectiveness-analysis-in-government/) — Kostpris pr. enhed resultat, når resultater ikke ærligt kan konverteres til penge
-- [Multikriterie-beslutningsanalyse (MCDA)](locales/en-gb-oxendict/topics/multi-criteria-decision-analysis/) — At score muligheder mod vægtede kriterier, når en enkelt måling ville skjule afvejningerne
-- [Velfærdsvurdering (WELLBY)](locales/en-gb-oxendict/topics/wellbeing-valuation/) — WELLBY'er og velvære-justeringen: at prissætte politik i liv-tilfredshed-enheder
-- [Stated preference-vurdering](locales/en-gb-oxendict/topics/stated-preference-valuation/) — At spørge mennesker, hvad de ville betale — kontingent vurdering og dens troværdigheds-problem
-- [Revealed preference-vurdering](locales/en-gb-oxendict/topics/revealed-preference-valuation/) — At udlede værdi fra, hvad mennesker faktisk gør, fra hedonisk prissætning til rejse-kostpris-metoder
-- [Skyggepris](locales/en-gb-oxendict/topics/shadow-pricing/) — At prissætte, hvad ingen markedspris har: kulstof, tid, og ikke-handlede goder
+- [Vurdering efter Green Book (femdelt business case)](locales/en-gb-oxendict/topics/green-book-appraisal/) — HM Treasurys femdelte model: den strategiske, økonomiske, kommercielle, finansielle og ledelsesmæssige del
+- [Samfundsøkonomisk cost-benefit-analyse (SCBA)](locales/en-gb-oxendict/topics/social-cost-benefit-analysis/) — At værdisætte alt i penge, også det, markeder aldrig har prissat
+- [Omkostningseffektivitetsanalyse i den offentlige sektor](locales/en-gb-oxendict/topics/cost-effectiveness-analysis-in-government/) — Omkostning pr. resultatenhed, når resultater ikke ærligt kan omregnes til penge
+- [Multikriterieanalyse (MCDA)](locales/en-gb-oxendict/topics/multi-criteria-decision-analysis/) — At score muligheder efter vægtede kriterier, når ét enkelt mål ville skjule afvejningerne
+- [Trivselsværdisætning (WELLBY)](locales/en-gb-oxendict/topics/wellbeing-valuation/) — WELLBY'er og trivselsjusteringen: at prissætte politik i enheder af livstilfredshed
+- [Værdisætning ud fra udtrykte præferencer](locales/en-gb-oxendict/topics/stated-preference-valuation/) — At spørge folk, hvad de ville betale – betinget værdisætning og dens troværdighedsproblem
+- [Værdisætning ud fra afslørede præferencer](locales/en-gb-oxendict/topics/revealed-preference-valuation/) — At udlede værdi af det, folk faktisk gør, fra hedonisk prissætning til rejseomkostningsmetoder
+- [Skyggepriser](locales/en-gb-oxendict/topics/shadow-pricing/) — At prissætte det, der ikke har nogen markedspris: kulstof, tid og ikke-omsatte goder
 
-## Social værdi og impact-måling
+## Måling af social værdi og effekt
 
-- [Socialt afkast på investering (SROI)](locales/en-gb-oxendict/topics/social-return-on-investment/) — SROI-forholdet, og disciplinen, der holder det fra at blive et marketing-tal
-- [Forandringsteori](locales/en-gb-oxendict/topics/theory-of-change/) — At kortlægge den kausale kæde fra aktivitet til langsigtet resultat, før du måler noget
-- [Logikmodel](locales/en-gb-oxendict/topics/logic-model/) — Input, aktiviteter, output, resultater, impact — ansvarligheds-rygraden af et program
-- [Resultater versus output](locales/en-gb-oxendict/topics/outcomes-vs-outputs/) — Hvorfor »500 mennesker deltog« ikke er samme påstand som »500 menneskers liv forbedredes«
-- [Loven om social værdi](locales/en-gb-oxendict/topics/social-value-act/) — Storbritanniens 2012-pligt til at overveje social værdi i offentligt indkøb
-- [Enhedskostprisdatabaser](locales/en-gb-oxendict/topics/unit-cost-databases/) — HACTs Social Value Bank og Global Value Exchange: forudberegnede proxyer, så ingen starter fra nul
-- [Effektevalueringsmetoder](locales/en-gb-oxendict/topics/impact-evaluation-methods/) — RCT'er, difference-in-differences, og propensity-score-matching for politikker, du ikke kan køre i et laboratorium
-- [Effektevaluering versus procesevaluering](locales/en-gb-oxendict/topics/impact-evaluation-vs-process-evaluation/) — Virkede det, versus skete det som designet — to forskellige spørgsmål, to forskellige metoder
+- [Socialt afkast af investeringer (SROI)](locales/en-gb-oxendict/topics/social-return-on-investment/) — SROI-forholdstallet og den disciplin, der forhindrer det i at blive et markedsføringstal
+- [Forandringsteori](locales/en-gb-oxendict/topics/theory-of-change/) — At kortlægge årsagskæden fra aktivitet til langsigtet resultat, før man måler noget
+- [Logikmodel](locales/en-gb-oxendict/topics/logic-model/) — Input, aktiviteter, output, resultater, effekt – et programs ansvarsrygrad
+- [Resultater versus output](locales/en-gb-oxendict/topics/outcomes-vs-outputs/) — Hvorfor "500 mennesker deltog" ikke er den samme påstand som "500 menneskers liv blev bedre"
+- [Loven om social værdi (Social Value Act)](locales/en-gb-oxendict/topics/social-value-act/) — Storbritanniens pligt fra 2012 til at overveje social værdi i offentlige indkøb
+- [Databaser over enhedsomkostninger](locales/en-gb-oxendict/topics/unit-cost-databases/) — HACT's Social Value Bank og Global Value Exchange: færdigprissatte stedfortrædere, så ingen starter fra nul
+- [Effektevalueringsmetoder](locales/en-gb-oxendict/topics/impact-evaluation-methods/) — RCT'er, forskel-i-forskelle og propensity score matching for politikker, man ikke kan afprøve i et laboratorium
+- [Effektevaluering versus procesevaluering](locales/en-gb-oxendict/topics/impact-evaluation-vs-process-evaluation/) — Virkede det, versus skete det som planlagt – to forskellige spørgsmål, to forskellige metoder
 
-## Statslig præstation og leverings-målinger
+## Mål for offentlig præstation og levering
 
-- [KPI'er i den offentlige sektor](locales/en-gb-oxendict/topics/public-sector-kpis/) — At vælge indikatorer, der overlever Goodharts lov
-- [Offentlig værdi scorecard](locales/en-gb-oxendict/topics/public-value-scorecard/) — At tilpasse Kaplan og Nortons balancerede scorecard for en mission, der ikke er profit
-- [Resultat-baseret ansvarlighed (OBA)](locales/en-gb-oxendict/topics/outcomes-based-accountability/) — Mark Friedmans »Results-Based Accountability«: befolkningsresultater versus præstationsansvarlighed
-- [Betaling-efter-resultater og sociale virkningsobligationer (PbR/SIB'er)](locales/en-gb-oxendict/topics/payment-by-results-and-social-impact-bonds/) — At betale for resultater, ikke aktivitet — og hvorfor incitamentsdesignet er hele spillet
-- [Offentlig tjenesteproduktivitet](locales/en-gb-oxendict/topics/public-service-productivity/) — At måle output-vækst i tjenester uden markedspris, fra ONS-metodologien fremefter
-- [Borgertilfredshedsmålinger](locales/en-gb-oxendict/topics/citizen-satisfaction-metrics/) — Nettotilfredshed, tillidsundersøgelser, og gabet mellem tjenestekvalitet og opfattet værdi
-- [Tjenestestandarder og transaktionsmålinger](locales/en-gb-oxendict/topics/service-standards-and-transaction-metrics/) — GOV.UK-stil-tjenestestandarder: fuldførelsesrate, kostpris pr. transaktion, digital optagelse
-- [Tillids- og legitimitetsmålinger](locales/en-gb-oxendict/topics/trust-and-legitimacy-metrics/) — Hvorfor legitimitet er en af Moores tre tests, og hvordan regeringer forsøger at måle den
+- [Nøgletal i den offentlige sektor](locales/en-gb-oxendict/topics/public-sector-kpis/) — At vælge indikatorer, der overlever Goodharts lov
+- [Scorecard for offentlig værdi](locales/en-gb-oxendict/topics/public-value-scorecard/) — Kaplan og Nortons balanced scorecard tilpasset et formål, der ikke er overskud
+- [Resultatbaseret ansvarlighed (OBA)](locales/en-gb-oxendict/topics/outcomes-based-accountability/) — Mark Friedmans "Results-Based Accountability": resultater for befolkningen versus ansvar for præstationen
+- [Betaling efter resultater og sociale effektobligationer (PbR/SIB'er)](locales/en-gb-oxendict/topics/payment-by-results-and-social-impact-bonds/) — At betale for resultater, ikke aktivitet – og hvorfor designet af incitamenterne er hele spillet
+- [Produktivitet i offentlige tjenester](locales/en-gb-oxendict/topics/public-service-productivity/) — At måle væksten i output fra tjenester uden markedspris, fra ONS' metode og frem
+- [Målinger af borgertilfredshed](locales/en-gb-oxendict/topics/citizen-satisfaction-metrics/) — Nettotilfredshed, tillidsundersøgelser og kløften mellem tjenestens kvalitet og den oplevede værdi
+- [Servicestandarder og transaktionsmålinger](locales/en-gb-oxendict/topics/service-standards-and-transaction-metrics/) — Servicestandarder i GOV.UK-stil: gennemførelsesrate, omkostning pr. transaktion, digital anvendelse
+- [Målinger af tillid og legitimitet](locales/en-gb-oxendict/topics/trust-and-legitimacy-metrics/) — Hvorfor legitimitet er en af Moores tre test, og hvordan regeringer forsøger at måle den
 
-## Social sektor og filantropi-målinger
+## Mål for den sociale sektor og filantropi
 
-- [Kostpris pr. resultat](locales/en-gb-oxendict/topics/cost-per-outcome/) — Enheds-økonomien af en velgørenhedsorganisation: kostpris pr. person meningsfuldt hjulpet, ikke kostpris pr. person rørt
-- [Kostpris pr. modtager](locales/en-gb-oxendict/topics/cost-per-beneficiary/) — En kruderere, hurtigere kusine til kostpris-pr.-resultat, og hvorfor finansiere stadig spørger om den
-- [Blandet værdi](locales/en-gb-oxendict/topics/blended-value/) — Finansiel, social, og miljømæssig afkast som en uskilbar bundlinje
-- [Effektiv altruisme kostpris-effektivitet](locales/en-gb-oxendict/topics/effective-altruism-cost-effectiveness/) — GiveWell-stil kostpris-pr.-liv-reddet-ræsonnement, og dens QALY-formede afstamning
-- [Velgørenhedsorganisations overheadrate](locales/en-gb-oxendict/topics/charity-overhead-ratio/) — Hvorfor »hvor meget går til admin«-spørgsmålet er det forkerte spørgsmål, og finansiere stadig spørger det
-- [Giver-afkast på investering](locales/en-gb-oxendict/topics/donor-return-on-investment/) — Hvad en giver faktisk får tilbage, og hvorfor det ikke er velgørenhedsorganisationens ROI
-- [Tilskudsresultatrapportering (IRIS+)](locales/en-gb-oxendict/topics/grant-outcomes-reporting/) — IRIS+-målinger og standardiseringen af, hvad finansiere ber tilskudsmodtagere rapportere
-- [Frivilligtidsværdi](locales/en-gb-oxendict/topics/volunteer-time-value/) — At prissætte ubetalt arbejde uden enten at udslette det eller inflatere det
+- [Omkostning pr. resultat](locales/en-gb-oxendict/topics/cost-per-outcome/) — En velgørende organisations enhedsøkonomi: omkostning pr. person, der har fået reel hjælp, ikke pr. person, der er blevet berørt
+- [Omkostning pr. modtager](locales/en-gb-oxendict/topics/cost-per-beneficiary/) — En grovere og hurtigere fætter til omkostning pr. resultat, og hvorfor bevillingsgivere stadig beder om den
+- [Blandet værdi](locales/en-gb-oxendict/topics/blended-value/) — Økonomisk, socialt og miljømæssigt afkast som én uadskillelig bundlinje
+- [Omkostningseffektivitet i effektiv altruisme](locales/en-gb-oxendict/topics/effective-altruism-cost-effectiveness/) — Tankegangen om omkostning pr. reddet liv i GiveWell-stil og dens QALY-formede herkomst
+- [Velgørende organisationers administrationsandel](locales/en-gb-oxendict/topics/charity-overhead-ratio/) — Hvorfor spørgsmålet "hvor meget går til administration" er det forkerte spørgsmål, og bevillingsgivere stadig stiller det
+- [Donorers afkast af investeringen](locales/en-gb-oxendict/topics/donor-return-on-investment/) — Hvad en donor faktisk får igen, og hvorfor det ikke er den velgørende organisations ROI
+- [Resultatrapportering for tilskud (IRIS+)](locales/en-gb-oxendict/topics/grant-outcomes-reporting/) — IRIS+-mål og standardiseringen af det, bevillingsgivere beder tilskudsmodtagere om at rapportere
+- [Værdien af frivilligt arbejde](locales/en-gb-oxendict/topics/volunteer-time-value/) — At prissætte ulønnet arbejde uden hverken at udviske det eller puste det op
 
-## Offentlig værdi i digital regering
+## Offentlig værdi i digital forvaltning
 
-- [Digital tjenestestandard](locales/en-gb-oxendict/topics/digital-service-standard/) — GOV.UK's design-principper og tjeneste-vurdering som en offentlig-værdi-port
-- [Kostpris pr. transaktion](locales/en-gb-oxendict/topics/cost-per-transaction/) — Den digitale kanals overskrifts-økonomi, og dens mest almindelige regnskabstrick
-- [Kanalskift-besparelser](locales/en-gb-oxendict/topics/channel-shift-savings/) — Hvad faktisk sker med telefonlinjen og skranken, når en tjeneste går online
-- [Digital inklusion](locales/en-gb-oxendict/topics/digital-inclusion/) — Assisteret digital, den digitale kløft, og værdien tabt, når »digital-som-standard« udelukker
-- [Regering som en platform (GaaP)](locales/en-gb-oxendict/topics/government-as-a-platform/) — Delte komponenter som offentlig infrastruktur: GOV.UK Notify, Pay, og genbrugs-økonomien
-- [Åben-data-værdi](locales/en-gb-oxendict/topics/open-data-value/) — At værdisætte data, der ingen pris har, fra McKinsey-estimaterne til pr.-dataset-casestudier
-- [Statslig cybersikkerhedsværdi](locales/en-gb-oxendict/topics/public-sector-cybersecurity-value/) — At prissætte risikoreduktion for borgerdataen, et brud ville eksponere
-- [AI i regeringsværdi](locales/en-gb-oxendict/topics/ai-in-government-value/) — At vurdere AI-adoption i offentlige tjenester mod samme value-for-money-bar som alt andet
+- [Standarden for digitale tjenester](locales/en-gb-oxendict/topics/digital-service-standard/) — GOV.UK's designprincipper og tjenestevurdering som en port for offentlig værdi
+- [Omkostning pr. transaktion](locales/en-gb-oxendict/topics/cost-per-transaction/) — Den digitale kanals overskriftsøkonomi og dens mest almindelige regnskabskneb
+- [Besparelser ved kanalskift](locales/en-gb-oxendict/topics/channel-shift-savings/) — Hvad der faktisk sker med telefonlinjen og skranken, når en tjeneste går online
+- [Digital inklusion](locales/en-gb-oxendict/topics/digital-inclusion/) — Assisteret digital, den digitale kløft og den værdi, der tabes, når "digital som standard" udelukker
+- [Staten som platform (GaaP)](locales/en-gb-oxendict/topics/government-as-a-platform/) — Fælles komponenter som offentlig infrastruktur: GOV.UK Notify, Pay og genbrugens økonomi
+- [Værdien af åbne data](locales/en-gb-oxendict/topics/open-data-value/) — At værdisætte data, der ikke har nogen pris, fra McKinseys skøn til casestudier af enkelte datasæt
+- [Værdien af cybersikkerhed i den offentlige sektor](locales/en-gb-oxendict/topics/public-sector-cybersecurity-value/) — At prissætte risikoreduktion for de borgerdata, et brud ville blotlægge
+- [Værdien af AI i den offentlige sektor](locales/en-gb-oxendict/topics/ai-in-government-value/) — At vurdere brugen af AI i offentlige tjenester efter samme barre for valuta for pengene som alt andet
 
-## Velvære, lighed, og samfundsindikatorer
+## Trivsel, lighed og samfundsindikatorer
 
-- [BNP-alternativer](locales/en-gb-oxendict/topics/gdp-alternatives/) — Genuine Progress Indicator, Gross National Happiness, og BNP's velkendte blinde pletter
-- [Indeks for menneskelig udvikling (HDI)](locales/en-gb-oxendict/topics/human-development-index/) — Levetidforventning, uddannelse, og indkomst kombineret til et tal — og hvad det flader ud
-- [Multidimensionelt fattigdomsindeks (MPI)](locales/en-gb-oxendict/topics/multidimensional-poverty-index/) — At tælle deprivationer, ikke blot indkomst, over sundhed, uddannelse, og levestandarder
-- [Velvære-justerede-livsår (WELLBY)](locales/en-gb-oxendict/topics/wellbeing-adjusted-life-years/) — WELLBY'en: en QALY-formet enhed for politikker, hvis valuta er liv-tilfredshed, ikke sundhed
-- [Indeks for multipel afsavn (IMD)](locales/en-gb-oxendict/topics/index-of-multiple-deprivation/) — Englands lille-areal-deprivations-rangordning, og hvordan den ruter finansiering og opmærksomhed
-- [Social kapital-målinger](locales/en-gb-oxendict/topics/social-capital-metrics/) — Tillid, netværk, og borgerdeltagelse som et økonomisk aktiv uden en regnskabspost
-- [Naturkapital-regnskab](locales/en-gb-oxendict/topics/natural-capital-accounting/) — At sætte miljøet på balanceregnskabet, fra Storbritanniens 25-Year-Environment-Plan fremefter
-- [Intergenerationel lighed og bæredygtighedsdiskontering](locales/en-gb-oxendict/topics/intergenerational-equity-and-sustainability-discounting/) — Hvorfor diskontering af den fjerne fremtid ved enhver positiv rate kan udslette den fra analysen
+- [Alternativer til BNP](locales/en-gb-oxendict/topics/gdp-alternatives/) — Genuine Progress Indicator, Gross National Happiness og BNP's velkendte blinde vinkler
+- [Human Development Index (HDI)](locales/en-gb-oxendict/topics/human-development-index/) — Forventet levetid, uddannelse og indkomst samlet i ét tal – og hvad det udjævner
+- [Multidimensional Poverty Index (MPI)](locales/en-gb-oxendict/topics/multidimensional-poverty-index/) — At tælle afsavn, ikke kun indkomst, på tværs af sundhed, uddannelse og levestandard
+- [Trivselsjusterede leveår (WELLBY)](locales/en-gb-oxendict/topics/wellbeing-adjusted-life-years/) — WELLBY'en: en QALY-formet enhed for politikker, hvis valuta er livstilfredshed, ikke helbred
+- [Indeks for multipel afsavn (IMD)](locales/en-gb-oxendict/topics/index-of-multiple-deprivation/) — Englands rangordning af afsavn i små områder, og hvordan den styrer finansiering og opmærksomhed
+- [Målinger af social kapital](locales/en-gb-oxendict/topics/social-capital-metrics/) — Tillid, netværk og borgerdeltagelse som et økonomisk aktiv uden en post i regnskabet
+- [Naturkapitalregnskab](locales/en-gb-oxendict/topics/natural-capital-accounting/) — At sætte miljøet på balancen, fra Storbritanniens 25 Year Environment Plan og frem
+- [Lighed mellem generationer og bæredygtig diskontering](locales/en-gb-oxendict/topics/intergenerational-equity-and-sustainability-discounting/) — Hvorfor diskontering af den fjerne fremtid med enhver positiv rate kan viske den ud af analysen
 
-## Softwareudvikling og digital-levering-forbindelse
+## Sammenhængen med softwareudvikling og digital levering
 
-- [Kostpris af forsinkelse i offentlige programmer (CoD)](locales/en-gb-oxendict/topics/cost-of-delay-in-public-programmes/) — £/uge eller WELLBY'er/uge af ikke-levering — master-bro-målingen, importeret fra sundhedsøkonomi
-- [DORA-målinger for offentlig værdi](locales/en-gb-oxendict/topics/dora-metrics-for-public-value/) — Leverings-præstations-målinger, oversat til statslige ansvarligheds-termer
-- [Flowmålinger i statslig levering](locales/en-gb-oxendict/topics/flow-metrics-in-government-delivery/) — Littles Lov, WIP, og flow-effektivitet anvendt på en sagsbehandlings-kø i stedet for et sprint-board
-- [Teknisk gæld som offentlig-værdi-erosion](locales/en-gb-oxendict/topics/technical-debt-as-public-value-erosion/) — Hovedstol og rente, og kronisk-sygdoms-økonomien af et legacy offentligt system
-- [Samlet ejerskabskostpris (TCO) i statslig IT](locales/en-gb-oxendict/topics/total-cost-of-ownership-in-government-it/) — Vedligeholdelse er 50-80 % af regningen; den naive-indkøbs-pris-fejl i offentlig IT
-- [Byg versus køb i regeringen](locales/en-gb-oxendict/topics/build-vs-buy-in-government/) — Risiko-justeret sammenligning med forsinkelses-termen prissat, for en sektor, der largely køber
-- [Fordelsrealisering](locales/en-gb-oxendict/topics/benefits-realization/) — At revidere, at business-casens forecastede fordele faktisk landede, efter go-live
-- [AI-produktivitet i den offentlige sektor](locales/en-gb-oxendict/topics/ai-productivity-in-the-public-sector/) — Hvad AI-udvikler-produktivitets-evidens-basen antyder for statslige ingeniørteams
+- [Omkostningen ved forsinkelse i offentlige programmer (CoD)](locales/en-gb-oxendict/topics/cost-of-delay-in-public-programmes/) — £/uge eller WELLBY'er/uge ved manglende levering – det centrale brobyggende mål, hentet fra sundhedsøkonomien
+- [DORA-målinger for offentlig værdi](locales/en-gb-oxendict/topics/dora-metrics-for-public-value/) — Mål for leveranceevne oversat til den offentlige sektors ansvarsbegreber
+- [Flowmålinger i offentlig levering](locales/en-gb-oxendict/topics/flow-metrics-in-government-delivery/) — Littles lov, WIP og flow-effektivitet anvendt på en sagskø i stedet for en sprinttavle
+- [Teknisk gæld som udhuling af offentlig værdi](locales/en-gb-oxendict/topics/technical-debt-as-public-value-erosion/) — Hovedstol og rente og den kroniske sygdoms økonomi i et gammelt offentligt system
+- [Samlede ejeromkostninger (TCO) for offentlig it](locales/en-gb-oxendict/topics/total-cost-of-ownership-in-government-it/) — Vedligeholdelse er 50–80 % af regningen; fejlen med den naive indkøbspris i offentlig it
+- [Udvikle eller købe i den offentlige sektor](locales/en-gb-oxendict/topics/build-vs-buy-in-government/) — Risikojusteret sammenligning med forsinkelsen prissat, for en sektor, der mest køber
+- [Gevinstrealisering](locales/en-gb-oxendict/topics/benefits-realization/) — At revidere, om business casens forventede gevinster faktisk indtraf efter idriftsættelsen
+- [AI-produktivitet i den offentlige sektor](locales/en-gb-oxendict/topics/ai-productivity-in-the-public-sector/) — Hvad evidensen om AI og udviklerproduktivitet betyder for udviklingsteams i den offentlige sektor
