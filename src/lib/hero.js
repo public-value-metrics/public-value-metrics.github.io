@@ -511,11 +511,11 @@ export const HERO = {
  },
  "sco-001": {
   "tagline": "Public value maths, examples an reasonin for saftware engineers.",
-  "translations": "Translations: "
+  "translations": "Owersets: "
  },
  "sco-gb": {
   "tagline": "Public value maths, examples an reasonin for saftware engineers.",
-  "translations": "Translations: "
+  "translations": "Owersets: "
  },
  "yue-001": {
   "tagline": "專為軟件工程師而設嘅公共價值數學、例子同推理。",
@@ -649,7 +649,7 @@ export const ENDONYMS = {
  "zh-tw": "繁體中文",
  "bg-001": "Български",
  "bg-bg": "Български (България)",
- "bh-001": "भोजपुरी",
+ "bh-001": "बिहारी",
  "bho-001": "भोजपुरी",
  "bho-in": "भोजपुरी (भारत)",
  "eu-001": "Euskara",
