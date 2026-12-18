@@ -10,7 +10,7 @@
  *   2. this file, which lays out the book and styles its prose
  *
  * Everything below is written against the theme's semantic tokens rather than
- * literal colours, so all 45 Lily default themes — including the NHS, GDS,
+ * literal colours, so all Lily default themes — including the NHS, GDS,
  * and USWDS palettes — work without a per-theme branch. The theme's own
  * rules sit in `@layer lily` behind `:where()`, so any plain selector here
  * wins outright.
